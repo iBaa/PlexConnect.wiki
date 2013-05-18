@@ -11,7 +11,7 @@
 ### **Unsupported**
 
 * Windows Home Server (WHS)
-* Windows Home Server 
+* Windows Server (2000-2012)
 * Linux
 * Linux on NAS devices
 * Virtualised operating systems
