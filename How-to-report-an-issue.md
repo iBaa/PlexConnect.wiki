@@ -8,7 +8,7 @@
 
 * The IP address of the device that PlexConnect is installed on:
 
-* Where your media is stores (e.g. internal drive)
+* Where your media is stored (e.g. internal drive)
 
 * The PlexConnect version number (or if using Github source then a time and date of download):
 
