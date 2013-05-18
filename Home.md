@@ -8,8 +8,9 @@ Welcome to the PlexConnect wiki!
 [Frequently asked questions](https://github.com/iBaa/PlexConnect/wiki/FAQ)
 
 
+[Releases](https://github.com/iBaa/PlexConnect/wiki/Releases)
 
-Releases / milestones
+[Roadmap](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
 Known issues
 
