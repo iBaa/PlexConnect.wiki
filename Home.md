@@ -6,7 +6,7 @@ Welcome to the PlexConnect wiki!
 
 [Supported operating systems for application](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install)
 
-[Frequently asked questions](https://github.com/iBaa/PlexConnect/wiki/FAQ)
+[FAQ (frequently asked questions)](https://github.com/iBaa/PlexConnect/wiki/FAQ)
 
 [Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
 
