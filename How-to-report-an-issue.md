@@ -17,4 +17,4 @@ A detailed description of the issue (the clearer you can make this the better):
 A log file (this is located at **xxxxxxx**)
 
 
-**NB Paste the log file to http://www.pastebin.com and paste the link in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
+**NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
