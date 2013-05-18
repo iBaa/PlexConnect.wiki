@@ -1,20 +1,22 @@
 **Before posting an issue please ensure you first read the FAQ to ensure it is not answered there and then provide the following information using this template (without doing this you may get no support from the team):**
 
-Your ATV firmware version (found under the ATV settings > general > about > Apple TV software):
+* Your ATV firmware version (found under the ATV settings > general > about > Apple TV software):
 
-The DNS server set on the ATV (found under the ATV settings > general > network > DNS):
+* The DNS server set on the ATV (found under the ATV settings > general > network > DNS):
 
-The device and operating system (including version number) that PlexConnect is installed on:
+* The device and operating system (including version number) that PlexConnect is installed on:
 
-The IP address of the device that PlexConnect is installed on:
+* The IP address of the device that PlexConnect is installed on:
 
-The PlexConnect version number (or if using Github source then a time and date of download):
+* Where your media is stores (e.g. internal drive)
 
-Detail on the media file if it is an issue related to playing a media file (Google to download the free MediaInfo application to provide this information):
+* The PlexConnect version number (or if using Github source then a time and date of download):
 
-A detailed description of the issue (the clearer you can make this the better):
+* Detail on the media file if it is an issue related to playing a media file (Google to download the free MediaInfo application to provide this information):
 
-A log file (this is located at **xxxxxxx**)
+* A detailed description of the issue (the clearer you can make this the better):
+
+* A log file (this is located at **xxxxxxx**)
 
 
 **NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
