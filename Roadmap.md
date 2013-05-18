@@ -1,4 +1,4 @@
-v0.1.0: no due date
+# **v0.1.0: no due date**
 
 * Initial point release
 * Support for ATV firmwares 5.0-5.2.1
@@ -16,3 +16,28 @@ v0.1.0: no due date
 * Use of GDM to automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
 * iPhoto channel fully working
+
+
+## **v0.x: not yet assigned to point release**
+
+* Configuration screen on ATV rather than users editing settings.py file
+* First run wizard for configuration screen
+* Direct streaming fully working
+* On deck / recently added for TV section
+* On deck / recently added for Movie section
+* Audio track selection (on pre play screen)
+* Subtitles for transcoded media
+* Subtitle selection (on pre play screen)
+* Stacked files working
+* Multiple versions of same movie/episode do not crash app but instead ask the user which they wish to play
+* MyPlex / shared content section
+* Transcoder quality settings choice e.g. force transcoding at a certain level for LAN or WAN
+* Application wrappers for OSX/windows?
+* Multiple ATV's
+* Multiple PMS's
+* Use of Plex's new universal transcoder
+* PlexConnect as Plex client - allowing use of iOS remote control to control or select and start playback
+* Aperture plugin working
+* iTunes music plugin working
+* iTunes video plugin working
+* Channels fully working
