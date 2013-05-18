@@ -11,10 +11,8 @@ The IP address of the device that PlexConnect is installed on:
 The PlexConnect version number (or if using Github source then a time and date of download):
 
 Detail on the media file if it is an issue related to playing a media file (Google to download the free MediaInfo application to provide this information):
-
 A detailed description of the issue (the clearer you can make this the better):
-
-A log file (thiS is located at **xxxxxxx**)
+A log file (this is located at **xxxxxxx**)
 
 
 **NB Paste the log file to http://www.pastebin.com and paste the link in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
