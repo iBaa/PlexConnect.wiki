@@ -6,3 +6,10 @@ Welcome to the PlexConnect wiki!
 
 
 [Frequently asked questions](https://github.com/iBaa/PlexConnect/wiki/FAQ)
+
+
+
+Releases / milestones
+
+Known issues
+
