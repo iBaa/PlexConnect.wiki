@@ -24,4 +24,4 @@ The basic idea is, to:
 * Settings.py - Basic settings collection. This should be the only file to modify.
 
 ### Disclaimer
-The software is provided as is. It might work as expected - or not. Just don't blame me.
+The software is provided as is. It might work as expected - or not. Just don't blame us.
