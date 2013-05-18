@@ -1,6 +1,6 @@
 **PLACEHOLDER**
 
-* Is PlexConnect free?
+* **Is PlexConnect free?:**
 Yes
 
 * Can i use PlexConnect without a jailbreak?
