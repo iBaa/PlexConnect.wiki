@@ -9,6 +9,9 @@ Welcome to the PlexConnect wiki!
 
 [Frequently asked questions](https://github.com/iBaa/PlexConnect/wiki/FAQ)
 
+[Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
+
+[Licensing](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)
 
 [Releases](https://github.com/iBaa/PlexConnect/wiki/Releases)
 
