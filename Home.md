@@ -13,3 +13,4 @@ Releases / milestones
 
 Known issues
 
+[How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
