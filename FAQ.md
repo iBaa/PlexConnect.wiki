@@ -15,8 +15,8 @@ The ATV2 and ATV3. The ATV1 is not supported as none of us have one and so are u
 * **What ATV firmwares do you support (and why not pre 5.0)?:**
 Firmwares 5.0-the current firmware are supported. Pre 5.0 firmwares are not supported as they do not have a dedicated Trailers application. 
 
-* **What is the latest version of PlexConnnect**
-The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases)
+* **What is the latest version of PlexConnect and where can I download it?**
+The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
 
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
