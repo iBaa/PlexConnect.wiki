@@ -1,4 +1,3 @@
-
 ### **v0.1.0: no due date**
 
 * Initial point release
@@ -19,7 +18,7 @@
 * iPhoto channel fully working
 
 
-## **v0.x: not yet assigned to point release**
+### **v0.x: not yet assigned to point release**
 
 * Configuration screen on ATV rather than users editing settings.py file
 * First run wizard for configuration screen
