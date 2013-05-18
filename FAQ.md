@@ -4,7 +4,7 @@
 Yes
 
 * **Can i use PlexConnect without a jailbreak?:**
-Yes as there is no installation required on the ATV. You install PlexConnect on the same device as your media server and then change the ATV's DNS server setting to point to that machine.
+Yes, as there is no installation required on the ATV. Install PlexConnect on the same device as your media server and then change the ATV's DNS server setting to point to that machine.
 
 * **Can i run PlexConnect on my device?:**
 See here for supported devices
