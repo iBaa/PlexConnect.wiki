@@ -1,5 +1,6 @@
 **PLACEHOLDER**
 
+* Is PlexConnect free?
 * Can i use PlexConnect without a jailbreak?
 * Can i run PlexConnect on my device?
 * What ATV generations do you support (and why not the ATV1)?
