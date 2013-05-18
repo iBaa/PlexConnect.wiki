@@ -9,7 +9,7 @@ Welcome to the PlexConnect wiki!
 
 [Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
 
-Known issues
+[Known issues (please read FAQ first)](https://github.com/iBaa/PlexConnect/issues?milestone=1&page=1&state=open)
 
 [How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
 
