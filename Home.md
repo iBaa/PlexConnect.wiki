@@ -5,6 +5,8 @@ Welcome to the PlexConnect wiki!
 
 [Supported Apple TV devices and firmwares](https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)
 
+[Supported operating systems for application install](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install)
+
 [Frequently asked questions](https://github.com/iBaa/PlexConnect/wiki/FAQ)
 
 
