@@ -1,3 +1,3 @@
-[OSX with ATV (5.2 firmware & ethernet internet connection) installation guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-(5.2-firmware-and-ethernet-internet-connection)--
+[OSX with ATV (5.2 firmware & ethernet internet connection) installation guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-(5.2-firmware-and-ethernet-internet-connection)
 
 This guide can also be used with firmwares prior to 5.2 and those with ATV devices on wireless connections, just use some common sense for changing the DNS on the ATV (the screens are slightly different). Specific guides targeting the different firmwares and wireless connections will follow.
