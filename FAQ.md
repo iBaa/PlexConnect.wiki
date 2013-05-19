@@ -77,11 +77,12 @@ You can switch between list and grid view in the 'settings.py' file if you under
 * **I like the actors thumbnails but why do i only get them for some actors?:**
 PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
 
+* **Do i need to install Python?:**
+You do not need to install Python on OSX but you will need to install Python 2.x on Windows.
+
 * **Are there plans for standalone application installers rather than source code?:**
 PLACEHOLDER
 * **Does PlexConnect support DTS audio?:**
-PLACEHOLDER
-* **Do i need to install Python?:**
 PLACEHOLDER
 * **I use a WiFi extender, will PlexConnect still work?:**
 PLACEHOLDER
