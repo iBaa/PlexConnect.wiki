@@ -1,7 +1,7 @@
 ### **Ensure that your PlexConnect machine always has the same IP address**
 
 In order for PlexConnect to work the ATV has to have its DNS server changed to that of the ATV, in order to ensure that the device's IP does not change you need to need to either set a DHCP reservation or static IP in your router for the device and then make a note of it. 
-[Click on here for a Lifehacker guide on how to set this up.](http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again)
+[Click here for a Lifehacker guide on how to set this up.](http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again)
 
 
 ### **Configuring your ATV**
