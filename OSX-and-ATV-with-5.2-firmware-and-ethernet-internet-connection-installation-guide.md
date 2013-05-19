@@ -54,8 +54,12 @@ It should return you to the previous network configuration screen, check that th
 
 1. Open the _"Settings.py"_ file using TextEdit
 
-1. Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with the DNS server that your ATV had originally (you should have noted this down when configuring the ATV)
+1. Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with your DNS server (the one you noted down from the ATV before you changed it)
 
 1. Save the file
+
+1. Open a terminal window and change directory to that of the PlexConnect folder (you can do this by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting enter).
+
+1. 
 
 
