@@ -48,9 +48,9 @@ It should return you to the previous network configuration screen, check that th
 
 ### **Downloading, installing and configuring PlexConnect**
 
-1. We will be releasing point version (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
+1. We will be releasing point versions (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
 
-1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run it on and unzip it.
+1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
 
 1. Open the _"Settings.py"_ file using TextEdit
 
@@ -58,9 +58,9 @@ It should return you to the previous network configuration screen, check that th
 
 1. Save the file
 
-1. Open a terminal window and change directory to that of the PlexConnect folder (you can do this by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting enter).
+1. Open a terminal window and change directory to that of the PlexConnect folder (you can do this by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting return).
 
-1. Type "sudo ./PlexConnet.py", without the quotes.
+1. Type "sudo ./PlexConnect.py", without the quotes and hit return.
 
 1. It will then ask to enter your password for your Mac, so enter this and hit return **(NB it will not show anything as you type!)**.
 
@@ -68,3 +68,6 @@ It should return you to the previous network configuration screen, check that th
 
 1. Open the Trailer application on your ATV and you should see the PlexConnect interface appear.
 
+1. Enjoy
+
+NB if you have any issues please refer to this before posting.
