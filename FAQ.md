@@ -1,5 +1,8 @@
 **PLACEHOLDER**
 
+* **How do i report an issue?:**
+Click [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue).
+
 * **Is PlexConnect free?:**
 Yes
 
