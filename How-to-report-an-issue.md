@@ -16,7 +16,7 @@
 
 * A detailed description of the issue (the clearer you can make this the better):
 
-* A log file (this is located at **xxxxxxx**)
+* A log file (currently this is the output in your terminal window - we are looking to generate a separate log file)
 
 
 **NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
