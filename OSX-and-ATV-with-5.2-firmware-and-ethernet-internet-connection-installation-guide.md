@@ -44,3 +44,18 @@ On the 'configure DNS' screen change the IP address to that of the device that y
 It should return you to the previous network configuration screen, check that the DNS server is set to manual and that the IP address is now that of the machine that you are running PlexConnect on:
 
 ![5.2 check DNS server is now pointing at your PlexConnect device](https://f.cloud.github.com/assets/4106425/523247/300b03ec-c0a3-11e2-8c90-8aedf88e9a21.png)
+
+
+### **Downloading, installing and configuring PlexConnect**
+
+1. We will be releasing point version (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
+
+1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run it on and unzip it.
+
+1. Open the _"Settings.py"_ file using TextEdit
+
+1. Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with the DNS server that your ATV had originally (you should have noted this down when configuring the ATV)
+
+1. Save the file
+
+
