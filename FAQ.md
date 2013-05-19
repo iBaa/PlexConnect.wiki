@@ -65,7 +65,6 @@ This is a known issue.
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
 
-PLACEHOLDER
 * **Can i view the TV section in grid form?:**
 You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
 
