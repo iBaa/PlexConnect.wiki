@@ -15,6 +15,7 @@
 * Actor thumbnails on pre-play screen
 * Use of GDM to automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
+* Supports use of distributed model (PMS and PlexConnect of different machines)
 * iPhoto channel fully working
 
 
