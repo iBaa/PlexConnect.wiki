@@ -1,8 +1,13 @@
+### **Ensure that your PlexConnect machine always has the same IP address**
+
+PLACEHOLDER
+
 ### **Configuring your ATV**
 
 On the main screen of your ATV select the 'settings' button:
 
 ![5.2 main screen](https://f.cloud.github.com/assets/4106425/523242/2ff55326-c0a3-11e2-868e-5f53b80a83b8.png)
+
 
 On the settings screen of your ATV select the 'general' button:
 
@@ -31,4 +36,3 @@ On the 'configure DNS' screen change the IP address to that of the device that y
 It should return you to the previous network configuration screen, check that the DNS server is set to manual and that the IP address is now that of the machine that you are running PlexConnect on:
 
 ![5.2 check DNS server is now pointing at your PlexConnect device](https://f.cloud.github.com/assets/4106425/523247/300b03ec-c0a3-11e2-8c90-8aedf88e9a21.png)
-
