@@ -66,15 +66,28 @@ This is a known issue.
 Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
 
 * **Are there plans for standalone application installers rather than source code?:**
+PLACEHOLDER
 * **Does PlexConnect support DTS audio?:**
+PLACEHOLDER
 * **Do i need to install Python?:**
+PLACEHOLDER
 * **I use a WiFi extender, will PlexConnect still work?:**
+PLACEHOLDER
 * **How can i choose a different audio track?:**
+PLACEHOLDER
 * **Do subtitles work and how do i select them?:**
+PLACEHOLDER
 * **Do stacked files work?:**
+PLACEHOLDER
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?: - check if it does**
+PLACEHOLDER
 * **I have multiple ATV's in my house, will PlexConnect work?:**
+PLACEHOLDER
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
+PLACEHOLDER
 * **Can i view the TV section in grid form?:**
+PLACEHOLDER
 * **Can i view the movie section in list form?:**
+PLACEHOLDER
 * **I like the actors thumbnails but why do i only get them for some actors?:**
+PLACEHOLDER
