@@ -13,7 +13,7 @@
 
 * Windows Server (2000-2012)
 * Linux (if you have Python 2.x installed and edit the firewall it will likely work)
-* Linux on NAS devices (if you have Python 2.x installed, edit the firewall, and ensure any management web server is not on port 80 then it will likely work)
+* Linux on NAS devices (if you have Python 2.x installed, edit the firewall (if present), and ensure any management web server is not on port 80 then it will likely work)
 * Virtualised operating systems
 
 **NB just because an operating system is not officially supported it does not mean it will not work, please let us know if you have success with them.**
