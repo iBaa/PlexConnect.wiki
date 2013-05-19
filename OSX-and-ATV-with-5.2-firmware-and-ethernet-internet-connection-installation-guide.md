@@ -60,6 +60,11 @@ It should return you to the previous network configuration screen, check that th
 
 1. Open a terminal window and change directory to that of the PlexConnect folder (you can do this by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting enter).
 
-1. 
+1. Type "sudo ./PlexConnet.py", without the quotes.
 
+1. It will then ask to enter your password for your Mac, so enter this and hit return **(NB it will not show anything as you type!)**.
+
+1. You should see output in the terminal as PlexConnect starts.
+
+1. Open the Trailer application on your ATV and you should see the PlexConnect interface appear.
 
