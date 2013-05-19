@@ -70,4 +70,4 @@ It should return you to the previous network configuration screen, check that th
 
 1. Enjoy
 
-NB if you have any issues please refer to this before posting.
+NB if you have any issues please refer to [this](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue) before posting.
