@@ -26,7 +26,7 @@ On the network screen of your ATV select the 'ethernet button' (if you are conne
 
 Make a note of the current DNS server (you will need to add this into your PlexConnect settings later) and then click on the 'configure DNS' button:
 
-![https://f.cloud.github.com/assets/4106425/523243/2ffb9ab0-c0a3-11e2-904f-745eb7fcef7a.png](5.2 note current DNS and select configure DNS)
+![5.2 note current DNS and select configure DNS](https://f.cloud.github.com/assets/4106425/523243/2ffb9ab0-c0a3-11e2-904f-745eb7fcef7a.png)
 
 
 On the 'configure DNS' screen click on the 'manually' button:
