@@ -10,7 +10,7 @@
 
 * Where your media is stored (e.g. internal drive)
 
-* The PlexConnect version number (or if using Github source then a time and date of download):
+* The PlexConnect version number (or if using Github source then a time and date of download; look at the creation date of the folder):
 
 * Detail on the media file if it is an issue related to playing a media file (Google to download the free MediaInfo application to provide this information):
 
