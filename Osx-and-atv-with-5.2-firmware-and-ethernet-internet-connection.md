@@ -1,7 +1,7 @@
 PLACEHOLDER
 
 
-![https://f.cloud.github.com/assets/4106425/523242/2ff55326-c0a3-11e2-868e-5f53b80a83b8.png](5.2 main screen settings button)
+![5.2 main screen](https://f.cloud.github.com/assets/4106425/523242/2ff55326-c0a3-11e2-868e-5f53b80a83b8.png)
 
 ![5.2 settings - general button](https://f.cloud.github.com/assets/4106425/523241/2ff2b396-c0a3-11e2-8176-6d14b6e13e6b.png)
 
@@ -16,5 +16,4 @@ PLACEHOLDER
 ![5.2 configure your PlexConnect device IP as the new DNS server value](https://f.cloud.github.com/assets/4106425/523248/300909de-c0a3-11e2-8b09-de46cd91cce1.png)
 
 ![5.2 check DNS server is now pointing at your PlexConnect device](https://f.cloud.github.com/assets/4106425/523247/300b03ec-c0a3-11e2-8c90-8aedf88e9a21.png)
-
 
