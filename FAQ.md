@@ -65,6 +65,16 @@ This is a known issue.
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
 
+PLACEHOLDER
+* **Can i view the TV section in grid form?:**
+You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+
+* **Can i view the movie section in list form?:**
+You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+
+* **I like the actors thumbnails but why do i only get them for some actors?:**
+PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
+
 * **Are there plans for standalone application installers rather than source code?:**
 PLACEHOLDER
 * **Does PlexConnect support DTS audio?:**
@@ -84,10 +94,3 @@ PLACEHOLDER
 * **I have multiple ATV's in my house, will PlexConnect work?:**
 PLACEHOLDER
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
-PLACEHOLDER
-* **Can i view the TV section in grid form?:**
-PLACEHOLDER
-* **Can i view the movie section in list form?:**
-PLACEHOLDER
-* **I like the actors thumbnails but why do i only get them for some actors?:**
-PLACEHOLDER
