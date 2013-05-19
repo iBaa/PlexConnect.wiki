@@ -54,7 +54,7 @@ If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Ch
 This is a limitation of the ATV firmware.
 
 * **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
-Yes this is now supported, Just set the DNS server on your ATV to that of the machine with PlexConnect on..
+We made some code changes to try and make this possible and it is currently undergoing testing, make sure you set the DNS server on your ATV to that of the machine with PlexConnect on.
 
 * **The Aperture plugin does not work:**
 This is a known issue.
