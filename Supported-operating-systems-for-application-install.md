@@ -7,10 +7,10 @@
 * Windows Vista
 * Windows 7
 * Windows 8
+* Windows Home Server 2011 (WHS2011)
 
 ### **Unsupported**
 
-* Windows Home Server (WHS)
 * Windows Server (2000-2012)
 * Linux
 * Linux on NAS devices
