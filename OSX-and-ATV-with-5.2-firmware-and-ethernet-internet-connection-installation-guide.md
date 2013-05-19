@@ -1,19 +1,34 @@
-Pointing the DNS
+### **Configuring your ATV**
 
+On the main screen of your ATV select the 'settings' button:
 
 ![5.2 main screen](https://f.cloud.github.com/assets/4106425/523242/2ff55326-c0a3-11e2-868e-5f53b80a83b8.png)
 
+On the settings screen of your ATV select the 'general' button:
+
 ![5.2 settings - general button](https://f.cloud.github.com/assets/4106425/523241/2ff2b396-c0a3-11e2-8176-6d14b6e13e6b.png)
+
+On the general screen of your ATV select the 'network' button:
 
 ![5.2 general - network button](https://f.cloud.github.com/assets/4106425/523244/2ffc5e82-c0a3-11e2-9183-e0fb560f59da.png)
 
+On the network screen of your ATV select the 'ethernet button' (if you are connected via wireless then select that instead):
+
 ![5.2 select network connection ethernet](https://f.cloud.github.com/assets/4106425/523245/2ffc5e14-c0a3-11e2-82f3-3b588b2698e8.png)
+
+Make a note of the current DNS server (you will need to add this into your PlexConnect settings later) and then click on the 'configure DNS' button:
 
 ![https://f.cloud.github.com/assets/4106425/523243/2ffb9ab0-c0a3-11e2-904f-745eb7fcef7a.png](5.2 note current DNS and select configure DNS)
 
+On the 'configure DNS' screen click on the 'manually' button:
+
 ![5.2 select to configure DNS manually](https://f.cloud.github.com/assets/4106425/523246/3005858e-c0a3-11e2-9524-f0244decdf02.jpg)
 
+On the 'configure DNS' screen change the IP address to that of the device that you are running the PlexConnect application on and then click on the 'done' button (if you are using a firmware prior to 5.2 and it asks you to configure the IP address of your router and the subnet mask leave them as they are):
+
 ![5.2 configure your PlexConnect device IP as the new DNS server value](https://f.cloud.github.com/assets/4106425/523248/300909de-c0a3-11e2-8b09-de46cd91cce1.png)
+
+It should return you to the previous network configuration screen, check that the DNS server is set to manual and that the IP address is now that of the machine that you are running PlexConnect on:
 
 ![5.2 check DNS server is now pointing at your PlexConnect device](https://f.cloud.github.com/assets/4106425/523247/300b03ec-c0a3-11e2-8c90-8aedf88e9a21.png)
 
