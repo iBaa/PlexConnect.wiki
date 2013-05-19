@@ -1,4 +1,4 @@
-PLACEHOLDER
+Pointing the DNS
 
 
 ![5.2 main screen](https://f.cloud.github.com/assets/4106425/523242/2ff55326-c0a3-11e2-868e-5f53b80a83b8.png)
