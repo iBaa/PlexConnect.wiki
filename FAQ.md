@@ -78,7 +78,7 @@ You can switch between list and grid view in the 'settings.py' file if you under
 PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
 
 * **Do i need to install Python?:**
-You do not need to install Python on OSX but you will need to install Python 2.x on Windows.
+Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x.
 
 * **Are there plans for standalone application installers rather than source code?:**
 PLACEHOLDER
