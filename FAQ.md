@@ -1,4 +1,5 @@
-**PLACEHOLDER**
+
+## Misc / unsorted
 
 * **How do i report an issue?:**
 Click [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue).
@@ -25,11 +26,22 @@ NB the first point release has not yet been made but you can grab the source fro
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
-* **Is MyPlex supported:**
-Not currently but we would like this to be a feature too.
+* **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
+We made some code changes to try and make this possible and it is currently undergoing testing, make sure you set the DNS server on your ATV to that of the machine with PlexConnect on.
 
-* **Can i force a certain quality for transcoded media?:**
-Not currently but we would like this to be a feature too.
+* **Do i need to install Python?:**
+Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x.
+
+* **Are there plans for standalone application installers rather than source code?:**
+PLACEHOLDER
+
+* **I use a WiFi extender, will PlexConnect still work?:**
+PLACEHOLDER
+* **I have multiple ATV's in my house, will PlexConnect work?:**
+PLACEHOLDER
+* **I have multiple Plex media servers in my house, will PlexConnect work?:**
+
+## anything DNS
 
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
 Yes, just set your DNS server in PlexConnect to your unblock service rather than your ISP's DNS server.
@@ -37,8 +49,16 @@ Yes, just set your DNS server in PlexConnect to your unblock service rather than
 * **My ATV native applications are working much slower when i use PlexConnect:**
 Change the DNS server setting in PlexConnect to that of your DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications due to masking your geographical location to content delivery networks)
 
-* **Can i play DRM'ed video files i bought with iTunes?:**
-Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes.
+## GUI / look&feel
+
+* **Can i view the TV section in grid form?:**
+You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+
+* **Can i view the movie section in list form?:**
+You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+
+* **I like the actors thumbnails but why do i only get them for some actors?:**
+PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
 
 * **Can i manually change the watched/unwatched status of a file?:**
 Yes, hold down select to do this. This can be done on movies, TV episodes, TV seasons or TV shows.
@@ -53,8 +73,31 @@ If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Ch
 * **Why can i not have wrap around scrolling on the ATV menus:**
 This is a limitation of the ATV firmware.
 
-* **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
-We made some code changes to try and make this possible and it is currently undergoing testing, make sure you set the DNS server on your ATV to that of the machine with PlexConnect on.
+## Playback
+
+* **How can i choose a different audio track?:**
+PLACEHOLDER
+
+* **Does PlexConnect support DTS audio?:**
+PLACEHOLDER
+
+* **Do subtitles work and how do i select them?:**
+PLACEHOLDER
+
+* **Do stacked files work?:**
+PLACEHOLDER
+
+* **Can i force a certain quality for transcoded media?:**
+Not currently but we would like this to be a feature too.
+* **Can i play DRM'ed video files i bought with iTunes?:**
+Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes.
+* **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?: - check if it does**
+PLACEHOLDER
+
+## Plex Plugins / Channels
+
+* **One of my channels i have installed on my Plex Media Server does not work:**
+Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
 
 * **The Aperture plugin does not work:**
 This is a known issue.
@@ -65,35 +108,7 @@ This is a known issue.
 * **The iTunes video plugin does not work:**
 This is a known issue.
 
-* **One of my channels i have installed on my Plex Media Server does not work:**
-Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
+## MyPlex
 
-* **Can i view the TV section in grid form?:**
-You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
-
-* **Can i view the movie section in list form?:**
-You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
-
-* **I like the actors thumbnails but why do i only get them for some actors?:**
-PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
-
-* **Do i need to install Python?:**
-Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x.
-
-* **Are there plans for standalone application installers rather than source code?:**
-PLACEHOLDER
-* **Does PlexConnect support DTS audio?:**
-PLACEHOLDER
-* **I use a WiFi extender, will PlexConnect still work?:**
-PLACEHOLDER
-* **How can i choose a different audio track?:**
-PLACEHOLDER
-* **Do subtitles work and how do i select them?:**
-PLACEHOLDER
-* **Do stacked files work?:**
-PLACEHOLDER
-* **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?: - check if it does**
-PLACEHOLDER
-* **I have multiple ATV's in my house, will PlexConnect work?:**
-PLACEHOLDER
-* **I have multiple Plex media servers in my house, will PlexConnect work?:**
+* **Is MyPlex supported:**
+Not currently but we would like this to be a feature too.
