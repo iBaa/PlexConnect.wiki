@@ -87,14 +87,16 @@ No, ATV's native player does not support this.
 PLACEHOLDER
 
 * **Do stacked files work?:**
-PLACEHOLDER
+Support for stacked files, where a film is split into multiple parts, is not yet available. We do plan to add support for this in a future version.
 
 * **Can i force a certain quality for transcoded media?:**
 Not currently but we would like this to be a feature too.
+
 * **Can i play DRM'ed video files i bought with iTunes?:**
 Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes.
-* **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?: - check if it does**
-PLACEHOLDER
+
+* **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?**
+Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
 
 ## Plex Plugins / Channels
 
