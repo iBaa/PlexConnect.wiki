@@ -6,11 +6,11 @@
 
 * The device and operating system (including version number) that PlexConnect is installed on:
 
-* The IP address of the device that PlexConnect is installed on:
+* The local IP address of the device that PlexConnect is installed on:
 
 * The device and operating system (including version number) that Plex media server (PMS) is installed on:
 
-* The IP address of the device that Plex media server (PMS) is installed on:
+* The local IP address of the device that Plex media server (PMS) is installed on:
 
 * Where your media is stored (e.g. internal drive)
 
