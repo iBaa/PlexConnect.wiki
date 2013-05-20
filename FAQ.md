@@ -4,7 +4,7 @@
 Click [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue).
 
 * **Is PlexConnect free?:**
-Yes
+Yes. Gratifications are welcome, though. Thinking about a beer process.
 
 * **Can i use PlexConnect without a jailbreak?:**
 Yes, as there is no installation required on the ATV. Install PlexConnect on a supported device, configure it and then change the ATV's DNS server setting to point to that machine.
@@ -35,10 +35,13 @@ Python comes preinstalled on OSX but if you are running Windows you will need to
 PLACEHOLDER
 
 * **I use a WiFi extender, will PlexConnect still work?:**
-PLACEHOLDER
+Why not? :-D
+
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-PLACEHOLDER
+It should. With the later code there is no dedicated identification of the aTV any more.
+
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
+No. Currently not supported.
 
 ## anything DNS
 
