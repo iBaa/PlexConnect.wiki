@@ -1,4 +1,4 @@
-Welcome to the PlexConnect wiki!
+## Welcome to the PlexConnect wiki!
 
 [Overview](https://github.com/iBaa/PlexConnect/wiki/Overview)
 
@@ -20,3 +20,6 @@ Welcome to the PlexConnect wiki!
 
 [Licensing](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)
 
+## Developers Corner
+
+[XMLConverter Mini Language](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)
