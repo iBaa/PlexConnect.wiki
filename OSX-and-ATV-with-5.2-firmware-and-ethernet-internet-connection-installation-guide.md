@@ -36,9 +36,9 @@ On the 'configure DNS' screen click on the 'manually' button:
 ![5.2 select to configure DNS manually](https://f.cloud.github.com/assets/4106425/523246/3005858e-c0a3-11e2-9524-f0244decdf02.jpg)
 
 
-On the 'configure DNS' screen change the IP address to that of the device that you are running the PlexConnect application on and then click on the 'done' button (if you are using a firmware prior to 5.2 and it asks you to configure the IP address of your router and the subnet mask leave them as they are):
+On the 'configure DNS' screen change the IP address to that of the local IP of the device that you are running the PlexConnect application on and then click on the 'done' button (if you are using a firmware prior to 5.2 and it asks you to configure the IP address of your router and the subnet mask leave them as they are):
 
-![5.2 configure your PlexConnect device IP as the new DNS server value](https://f.cloud.github.com/assets/4106425/523248/300909de-c0a3-11e2-8b09-de46cd91cce1.png)
+![5.2 configure your PlexConnect device local IP as the new DNS server value](https://f.cloud.github.com/assets/4106425/523248/300909de-c0a3-11e2-8b09-de46cd91cce1.png)
 
 
 It should return you to the previous network configuration screen, check that the DNS server is set to manual and that the IP address is now that of the machine that you are running PlexConnect on:
