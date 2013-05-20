@@ -1,4 +1,3 @@
-
 ## Misc / unsorted
 
 * **How do i report an issue?:**
@@ -47,7 +46,7 @@ PLACEHOLDER
 Yes, just set your DNS server in PlexConnect to your unblock service rather than your ISP's DNS server.
 
 * **My ATV native applications are working much slower when i use PlexConnect:**
-Change the DNS server setting in PlexConnect to that of your DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications due to masking your geographical location to content delivery networks)
+Change the DNS server setting in PlexConnect to that of your DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
 
 ## GUI / look&feel
 
@@ -79,7 +78,10 @@ This is a limitation of the ATV firmware.
 PLACEHOLDER
 
 * **Does PlexConnect support DTS audio?:**
-PLACEHOLDER
+No because the ATV firmware does not natively support it.
+
+* **Does PlexConnect support 24p framerate playback for films**
+No, ATV's native player does not support this.
 
 * **Do subtitles work and how do i select them?:**
 PLACEHOLDER
