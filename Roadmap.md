@@ -42,3 +42,4 @@
 * iTunes music plugin working
 * iTunes video plugin working
 * Channels fully working
+* IPv6 support
