@@ -78,7 +78,7 @@ This is a limitation of the ATV firmware.
 ## Playback
 
 * **How can i choose a different audio track?:**
-PLACEHOLDER
+This is planned for a future release.
 
 * **Does PlexConnect support DTS audio?:**
 No because the ATV firmware does not natively support it.
@@ -87,7 +87,7 @@ No because the ATV firmware does not natively support it.
 No, ATV's native player does not support this.
 
 * **Do subtitles work and how do i select them?:**
-PLACEHOLDER
+This is planned for a future release.
 
 * **Do stacked files work?:**
 Support for stacked files, where a film is split into multiple parts, is not yet available. We do plan to add support for this in a future version.
