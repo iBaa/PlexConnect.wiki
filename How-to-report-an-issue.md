@@ -1,5 +1,7 @@
 **Before [posting an issue on the forum](http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/) please ensure you first read the FAQ to ensure it is not answered there and then provide the following information using this template (without doing this you may get no support from the team):**
 
+* ATV2 or ATV3?:
+
 * Your ATV firmware version (found under the ATV settings > general > about > Apple TV software):
 
 * The DNS server set on the ATV (found under the ATV settings > general > network > DNS):
@@ -8,9 +10,9 @@
 
 * The local IP address of the device that PlexConnect is installed on:
 
-* The device and operating system (including version number) that Plex media server (PMS) is installed on:
+* The device and operating system (including version number) that the Plex media server (PMS) is installed on:
 
-* The local IP address of the device that Plex media server (PMS) is installed on:
+* The local IP address of the device that the Plex media server (PMS) is installed on:
 
 * Where your media is stored (e.g. internal drive)
 
