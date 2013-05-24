@@ -1,4 +1,4 @@
-**Before [posting an issue on the forum](http://forums.plexapp.com/index.php/topic/57831-plex-atv-think-different/page-1) please ensure you first read the FAQ to ensure it is not answered there and then provide the following information using this template (without doing this you may get no support from the team):**
+**Before [posting an issue on the forum](http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/) please ensure you first read the FAQ to ensure it is not answered there and then provide the following information using this template (without doing this you may get no support from the team):**
 
 * Your ATV firmware version (found under the ATV settings > general > about > Apple TV software):
 
