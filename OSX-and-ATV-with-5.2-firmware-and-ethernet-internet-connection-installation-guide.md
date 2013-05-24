@@ -58,7 +58,7 @@ It should return you to the previous network configuration screen, check that th
 
 1. Save the file
 
-1. Open a terminal window and change directory to that of the PlexConnect folder (you can do this by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting return).
+1. Open a terminal window and change its directory to that of the PlexConnect folder (either by typing "cd", without the quotes and then dragging the folder to the terminal window and hitting return or by enabling the really useful ['new terminal at folder' right click command](http://osxdaily.com/2011/12/07/open-a-selected-finder-folder-in-a-new-terminal-window/)).
 
 1. Type "sudo ./PlexConnect.py", without the quotes and hit return.
 
