@@ -48,7 +48,7 @@ It should return you to the previous network configuration screen, check that th
 
 ### **Downloading, installing and configuring PlexConnect**
 
-1. Download Python **2.7.x** from [here](http://www.python.org/getit/) and install it. PlexConnect is not designed to work with Python 3.x.
+1. Download Python **2.7.x** from [here](http://www.python.org/getit/) and install it. NB PlexConnect is not designed to work with Python 3.x. so please ensure you install the correct version.
 
 1. We will be releasing point versions (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
 
