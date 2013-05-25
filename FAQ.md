@@ -12,6 +12,9 @@ Yes, as there is no installation required on the ATV. Install PlexConnect on a s
 * **Can i run PlexConnect on my device?:**
 See here for supported devices
 
+* **Can i run PlexConnect on a different device to my Plex media server?:**
+Yes, this is now supported.
+
 * **What ATV generations do you support?:**
 The ATV2 and ATV3. The ATV1 is not supported as none of us have one and so are unable to even confirm that the same XML structure is used, but feel free to try it and see if it works.
 
@@ -84,7 +87,7 @@ This is planned for a future release.
 No because the ATV firmware does not natively support it.
 
 * **Does PlexConnect support 24p framerate playback for films**
-No, ATV's native player does not support this.
+No, because the ATV's native player does not support this.
 
 * **Do subtitles work and how do i select them?:**
 This is planned for a future release.
