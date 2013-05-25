@@ -17,12 +17,10 @@
 * Supports use of unblock DNS services, such as Unblock-US
 * Supports use of distributed model (PMS and PlexConnect of different machines)
 * iPhoto channel fully working
-
+* Configuration screen on ATV rather than users editing settings.py file
 
 ### **v0.x: not yet assigned to point release**
 
-* Configuration screen on ATV rather than users editing settings.py file
-* First run wizard for configuration screen
 * Direct streaming fully working
 * On deck / recently added for TV section
 * On deck / recently added for Movie section
