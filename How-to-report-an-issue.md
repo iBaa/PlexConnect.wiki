@@ -24,5 +24,6 @@
 
 * A log file (currently this is the output in your terminal window - we are looking to generate a separate log file)
 
+* If you are reporting an issue with a channel then confirmation that you have tested the channel as fully working on one of the desktop clients.
 
 **NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
