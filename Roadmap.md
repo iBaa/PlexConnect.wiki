@@ -40,3 +40,5 @@
 * iTunes music plugin working
 * iTunes video plugin working
 * IPv6 support
+* re-enable apple trailers plugin
+* WebServer to forward "unknown" host requests / move to different port to have master server forward to PlexConnect
