@@ -9,15 +9,16 @@
 * TV section grid view navigation (advanced setting in settings.py)
 * Update of watched/unwatched status working on all ATV supported firmwares (automatically as media is viewed or by the user holding down the select button and selecting the status)
 * Direct play fully working
-* Transcoding working (possibly with some bugs - only currently uses the older PMS transcoder engine)
+* Transcoding working using new universal transcoder
 * Subtitles working for direct played media (not yet working for transcoded media)
-* iTunes DRM'ed video files play (this is not possible with other Plex clients)
-* Actor thumbnails on pre-play screen
-* Use of GDM to automatically determine PMS IP
+* iTunes DRM'ed video files working (this is not possible with other Plex clients)
+* Actor thumbnails on pre-play screen (you can also navigate via these)
+* Automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
-* Supports use of distributed model (PMS and PlexConnect of different machines)
+* Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel fully working
-* Configuration screen on ATV rather than users editing settings.py file
+* Configuration screen on ATV (includes non-volatile storage of settings on ATV)
+* Channels working
 
 ### **v0.x: not yet assigned to point release**
 
@@ -32,12 +33,10 @@
 * MyPlex / shared content section
 * Transcoder quality settings choice e.g. force transcoding at a certain level for LAN or WAN
 * Application wrappers for OSX/windows?
-* Multiple ATV's
-* Multiple PMS's
-* Use of Plex's new universal transcoder
+* Use of multiple ATV's on network
+* Use of multiple PMS's on network
 * PlexConnect as Plex client - allowing use of iOS remote control to control or select and start playback
 * Aperture plugin working
 * iTunes music plugin working
 * iTunes video plugin working
-* Channels fully working
 * IPv6 support
