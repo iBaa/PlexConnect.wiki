@@ -20,7 +20,7 @@
 
 * Detail on the media file if it is an issue related to playing a media file (Google to download the free MediaInfo application to provide this information):
 
-* A detailed description of the issue (the clearer you can make this the better; please include and output in the terminal/command window):
+* A **detailed description of the issue** (the clearer you can make this the better; please include and output in the terminal/command window):
 
 * A log file (currently this is the output in your terminal window - we are looking to generate a separate log file)
 
