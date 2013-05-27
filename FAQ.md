@@ -80,6 +80,9 @@ This is a limitation of the ATV firmware.
 
 ## Playback
 
+* **Since i updated to the latest source code my videos all play back in stereo:**
+This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight.
+
 * **How can i choose a different audio track?:**
 This is planned for a future release.
 
