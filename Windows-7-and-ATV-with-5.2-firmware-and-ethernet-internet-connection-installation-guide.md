@@ -50,6 +50,8 @@ It should return you to the previous network configuration screen, check that th
 
 1. Download Python **2.7.x** from [here](http://www.python.org/getit/) and install it. NB PlexConnect is not designed to work with Python 3.x. so please ensure you install the correct version.
 
+1. If you are running a firewall (Windows or otherwise) ensure that you create a rule for python.exe
+
 1. We will be releasing point versions (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
 
 1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
