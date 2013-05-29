@@ -19,6 +19,7 @@
 * Automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
 * Supports use of distributed model (PMS and PlexConnect on different machines)
+* iPhoto channel working
 * iPhoto channel fully working
 
 
