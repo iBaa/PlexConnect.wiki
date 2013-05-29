@@ -10,13 +10,13 @@ Yes. Gratifications are welcome, though. Thinking about a beer process.
 Yes, as there is no installation required on the ATV. Install PlexConnect on a supported device, configure it and then change the ATV's DNS server setting to point to that machine.
 
 * **Can i run PlexConnect on my device?:**
-See here for supported devices
+See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install) for supported devices
 
 * **Can i run PlexConnect on a different device to my Plex media server?:**
 Yes, this is now supported.
 
 * **What ATV generations do you support?:**
-The ATV2 and ATV3. The ATV1 is not supported as none of us have one and so are unable to even confirm that the same XML structure is used, but feel free to try it and see if it works.
+The ATV2 and ATV3. The ATV1 is not supported as none of us have one and so are unable to even confirm that the same XML structure is used, but feel free to try it and see if it works and let us know!
 
 * **What ATV firmwares do you support (and why not pre 5.0)?:**
 Firmwares 5.0-5.2.1 are supported. Pre 5.0 firmwares are not supported as they do not have a dedicated Trailers application. 
@@ -81,7 +81,7 @@ This is a limitation of the ATV firmware.
 ## Playback
 
 * **Since i updated to the latest source code my videos all play back in stereo:**
-This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight.
+This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight. UPDATE: The latest version for PlexPass users supports multi channel audio again.
 
 * **How can i choose a different audio track?:**
 This is planned for a future release.
@@ -93,7 +93,7 @@ No because the ATV firmware does not natively support it.
 No, because the ATV's native player does not support this.
 
 * **Do subtitles work and how do i select them?:**
-This is planned for a future release.
+Yes, select them on the pre-play screen.
 
 * **Do stacked files work?:**
 Support for stacked files, where a film is split into multiple parts, is not yet available. We do plan to add support for this in a future version.
@@ -102,7 +102,7 @@ Support for stacked files, where a film is split into multiple parts, is not yet
 Not currently but we would like this to be a feature too.
 
 * **Can i play DRM'ed video files i bought with iTunes?:**
-Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes.
+Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes, as it uses the ATV's native media player.
 
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?**
 Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
