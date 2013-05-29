@@ -2,27 +2,30 @@
 
 * Initial point release
 * Support for ATV firmwares 5.0-5.2.1
-* Movie section grid view navigation (minus search)
-* Movie section list view navigation (advanced setting in settings.py)
+* Movie section list view navigation
+* Movie section grid view navigation
 * Movie section pre-play screen
-* TV section with default list view navigation (minus search and folder views)
-* TV section grid view navigation (advanced setting in settings.py)
-* Update of watched/unwatched status working on all ATV supported firmwares (automatically as media is viewed or by the user holding down the select button and selecting the status)
+* More button on Movie pre-play screen gives you access to pivot (navigate via the genres/actors/directors)
+* TV section with list view navigation
+* TV section grid view navigation
+* TV section list or cover-flow navigation for series
+* Settings page
+* Automatic update of watched/unwatched status for media
+* Manual update of watched/unwatched status for media (hold down select button)
 * Direct play working
 * Direct streaming working
 * Transcoding working using new universal transcoder
-* Subtitles working for direct played media (not yet working for transcoded media)
 * iTunes DRM'ed video files working (this is not possible with other Plex clients)
-* Actor thumbnails on pre-play screen (you can also navigate via these)
 * Automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
 * Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel fully working
-* Configuration screen on ATV (includes non-volatile storage of settings on ATV)
+
 * Audio track selection (on pre play screen)
 * Subtitles for transcoded media
 * Subtitle selection (on pre play screen)
 * Application wrappers for OSX/windows?
+
 
 ### **v0.x: not yet assigned to point release**
 
