@@ -1,5 +1,5 @@
 ### **v0.1.0: very soon**
-
+**Complete:**
 * Initial point release
 * Support for ATV firmwares 5.0-5.2.1
 * Movie section list view navigation
@@ -9,7 +9,7 @@
 * TV section with list view navigation
 * TV section grid view navigation
 * TV section list or cover-flow navigation for series
-* Settings page
+* Settings page on the ATV
 * Automatic update of watched/unwatched status for media
 * Manual update of watched/unwatched status for media (hold down select button)
 * Direct play working
@@ -20,9 +20,8 @@
 * Supports use of unblock DNS services, such as Unblock-US
 * Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel working
-* iPhoto channel fully working
 
-
+**Being worked:**
 * Audio track selection (on pre play screen)
 * Subtitles for transcoded media
 * Subtitle selection (on pre play screen)
