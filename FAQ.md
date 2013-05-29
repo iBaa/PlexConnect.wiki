@@ -29,16 +29,16 @@ NB the first point release has not yet been made but you can grab the source fro
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
 * **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
-We made some code changes to try and make this possible and it is currently undergoing testing, make sure you set the DNS server on your ATV to that of the machine with PlexConnect on.
+Yes.
 
 * **Do i need to install Python?:**
 Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x.
 
 * **Are there plans for standalone application installers rather than source code?:**
-PLACEHOLDER
+Yes, we are looking to do this for point releases.
 
 * **I use a WiFi extender, will PlexConnect still work?:**
-Why not? :-D
+Yes.
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
 It should. With the later code there is no dedicated identification of the aTV any more.
@@ -57,10 +57,10 @@ Change the DNS server setting in PlexConnect to that of your DNS server (it is s
 ## GUI / look&feel
 
 * **Can i view the TV section in grid form?:**
-You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+Yes you can switch between list and grid view in the settings screen.
 
 * **Can i view the movie section in list form?:**
-You can switch between list and grid view in the 'settings.py' file if you understand how to comment out the unneeded view. We are looking to incorporate this into a settings screen on the ATV.
+Yes you can switch between list and grid view in the settings screen.
 
 * **I like the actors thumbnails but why do i only get them for some actors?:**
 PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
