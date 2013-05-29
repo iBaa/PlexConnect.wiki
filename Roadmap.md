@@ -21,6 +21,7 @@
 * Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel fully working
 
+
 * Audio track selection (on pre play screen)
 * Subtitles for transcoded media
 * Subtitle selection (on pre play screen)
