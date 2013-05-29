@@ -12,6 +12,7 @@
 ### **Unsupported**
 
 * Windows Server (2000-2012)
+* Unraid [(but see this post)](http://forums.plexapp.com/index.php/topic/57831-plex-atv-think-different/?p=401895)
 * Linux (if you have Python 2.x installed and edit the firewall it will likely work)
 * Linux on NAS devices (if you have Python 2.x installed, edit the firewall (if present), and ensure any management web server is not on port 80 then it will likely work)
 * Virtualised operating systems
