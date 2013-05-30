@@ -14,22 +14,24 @@
 * Manual update of watched/unwatched status for media (hold down select button)
 * Direct play working
 * Direct streaming working
+* Transcoding working
+* Subtitles working (select on pre-play screen)
 * Transcoding working using new universal transcoder
 * iTunes DRM'ed video files working (this is not possible with other Plex clients)
 * Automatically determine PMS IP
 * Supports use of unblock DNS services, such as Unblock-US
 * Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel working
+* Photo section working
 
 **Being worked:**
 * Audio track selection (on pre play screen)
-* Subtitles for transcoded media
-* Subtitle selection (on pre play screen)
 * Application wrappers for OSX/windows?
 
 
 ### **v0.x: not yet assigned to point release**
 
+* Music section working
 * Channels working
 * On deck / recently added for TV section
 * On deck / recently added for Movie section
