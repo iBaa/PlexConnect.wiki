@@ -49,7 +49,7 @@ No. Currently not supported.
 ## anything DNS
 
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
-Yes, just set your DNS server in PlexConnect to your unblock service rather than your ISP's DNS server.
+Yes, just set your DNS server in PlexConnect's "Settings.py" file to your unblock service rather than your ISP's DNS server.
 
 * **My ATV native applications are working much slower when i use PlexConnect:**
 Change the DNS server setting in PlexConnect to that of your DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
