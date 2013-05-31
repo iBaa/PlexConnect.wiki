@@ -3,34 +3,66 @@
 {{command(param:param:...)}}
 ```
 
-### Section 1: modifying XML tree
+### Section 1: defining the source
+
+```sh
+ADDXML(path:id)
+```
+- load additional PMS XML as source for current aTV XML
+
+### Section 2: modifying XML tree
 
 ```sh
 COPY(tag:key:default:convTable)
 ```
-- copies the aTV XML subtree to match the number of occurrences of 'tag' in PMS XML.\n
-- optional key:default:convTable en-/disable the process.
+- copies the aTV XML subtree to match the number of occurrences of 'tag' in PMS XML.
+- optional `key:default:convTable` to en-/disable the copy process.
 
 ```sh
 CUT(key:default:convTable)
 ```
 - cuts the aTV XML subtree
+- `key:default:convTable` to en-/disable the cut.
 
-
-
-### Section 2: (modifying XML elements)
+### Section 3: modifying XML elements
 ```sh
 VAL(key:default:convTable)
 ```
+
 ```sh
 EVAL(key:default:math:format)
 ```
+
+```sh
+SETTING(opt)
+```
+- access aTV setting
+- example: opt=`'movieview'`
+
 ```sh
 ADDPATH(key:default)
 ```
+
 ```sh
 MEDIAPATH(tag)
 ```
+
+```sh
+URL(tag)
+```
+
+```sh
+MEDIAURL(tag)
+```
+
+```sh
+IMAGEURL(tag)
+```
+
+```sh
+BIGIMAGEURL(tag)
+```
+
 ```sh
 ADDR_PMS()
 ```
@@ -41,17 +73,42 @@ episodestring(key:default:key:default:key:default)
 ```
 - short for S{{EVAL(key:00::&col02d)}}E{{EVAL(key:00::&col02d)}}_{{VAL(key:default)}}
 
+```sh
+getPath() - do not use. use ADDPATH() instead
+```
+
+```sh
+getDurationString
+```
 
 ### Parameters
 ```sh
-convTable: old=new|old=new|...
+tag
 ```
+- node named 'tag'
+- tag = `tag` `path/tag` `/path/tag` `@XML/path/key`
+
 ```sh
-math: mathematical function f(x)
+key
 ```
+- value of the given key in PMS XML
+- key = `key` `path/key` `/path/key` `@XML/path/key`
+
 ```sh
-format: see string.format()
+convTable
 ```
+- convTable = `old=new|old=new|...`
+
+```sh
+math
+```
+- mathematical function f(x)
+- math = `min(x,5)`
+
+```sh
+format
+```
+- see string.format()
 
 ### Special Characters
 
