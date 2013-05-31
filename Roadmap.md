@@ -25,6 +25,7 @@
 * Photo section working
 
 **Being worked:**
+* Subtitle size setting
 * Audio track selection (on pre play screen)
 * Application wrappers for OSX/windows?
 
