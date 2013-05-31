@@ -33,10 +33,11 @@
 
 * Music section working
 * Channels working
+* Audio boost setting
 * On deck / recently added for TV section
 * On deck / recently added for Movie section
 * Stacked files working
-* Multiple versions of same movie/episode do not crash app but instead ask the user which they wish to play
+* Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
 * MyPlex / shared content section
 * Transcoder quality settings choice e.g. force transcoding at a certain level for LAN or WAN
 * Use of multiple ATV's on network
@@ -45,6 +46,7 @@
 * Aperture plugin working
 * iTunes music plugin working
 * iTunes video plugin working
+* Unwatched episodes badge
 * IPv6 support
 
 ### **v0.x: not yet assigned to point release and unknown if will be / possible**
