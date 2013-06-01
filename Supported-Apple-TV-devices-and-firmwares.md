@@ -5,7 +5,7 @@
 
 ### **Unsupported**
 
-* The Original Apple TV (ATV2) will not work with PlexConnect.
+* The Original Apple TV (ATV1) will not work with PlexConnect.
 
 
 ![ATV support](http://wiki.plexapp.com/images/3/39/Wiki_ATV_ATVVersionSupported.png)
