@@ -107,7 +107,13 @@ Yes, unlike the other Plex clients, PlexConnect is capable of playing video cont
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?**
 Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
 
-## Plex Plugins / Channels
+## Plex Sections / Plugins / Channels
+
+* **My Plex Music section does not work:**
+This is a known issue.
+
+* **My Plex Home Movies section does not work:**
+This is a known issue.
 
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
