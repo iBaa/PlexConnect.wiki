@@ -33,6 +33,7 @@
 ### **v0.x: not yet assigned to point release**
 
 * Music section working
+* Home movie section working
 * Channels working
 * Audio boost setting
 * On deck / recently added for TV section
