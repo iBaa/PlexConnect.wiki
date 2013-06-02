@@ -1,8 +1,6 @@
 ### **Supported**
 
-* OSX 10.6.x
-* OSX 10.7.x
-* OSX 10.8.x
+* OSX 10.6 through 10.8 (NB if running the server version be sure to disable the inbuilt DNS server)
 * Windows XP
 * Windows Vista
 * Windows 7
