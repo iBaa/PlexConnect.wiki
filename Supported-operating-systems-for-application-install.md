@@ -1,6 +1,6 @@
 ### **Supported**
 
-* OSX 10.6 through 10.8 (NB if running the server version be sure to disable the inbuilt DNS and web servers)
+* OSX 10.6 through 10.8 (client versions)
 * Windows XP
 * Windows Vista
 * Windows 7
