@@ -6,9 +6,10 @@
 ### Section 1: defining the source
 
 ```
-ADDXML(path:id)
+ADDXML(id:path)
 ```
 - load additional PMS XML as source for current aTV XML
+- can be accessed later using `@id`
 
 ```
 VAR(id:key:default:convTable)
