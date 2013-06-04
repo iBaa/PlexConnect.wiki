@@ -113,7 +113,7 @@ Support for choosing which file to play when you have multiple versions of the s
 This is a known issue.
 
 * **My Plex Home Movies section does not work:**
-This is a known issue with the pre-play screen, you can bypass this by pressing the play button rather than select when choosing a home movie.
+There is a known issue with the pre-play screen, you can bypass this by pressing the play button rather than select when choosing a home movie.
 
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
@@ -133,4 +133,5 @@ This is a known issue.
 Not currently but we would like this to be a feature too.
 
 ## Error messages
-* **The iTunes video plugin does not work:**
+* **"WebServer : Failed to connect to port 80 (http): [Errno 48] Address already in use"**
+You have a program already using port 80. The ATV needs to use port 80 so please either disable the program or change the port it uses.
