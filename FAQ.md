@@ -134,4 +134,4 @@ Not currently but we would like this to be a feature too.
 
 ## Error messages
 * **"WebServer : Failed to connect to port 80 (http): [Errno 48] Address already in use"**
-You have a program already using port 80. The ATV needs to use port 80 so please either disable the program or change the port it uses.
+You have a program already using port 80, see [here](https://github.com/iBaa/PlexConnect/wiki/Port-80-already-in-use) for more details.
