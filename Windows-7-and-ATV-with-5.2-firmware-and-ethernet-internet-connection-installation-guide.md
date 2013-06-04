@@ -62,9 +62,7 @@ It should return you to the previous network configuration screen, check that th
 
 1. Save the file
 
-1. Open a command prompt window and change the directory to your PlexConnect folder.
-
-1. Type "PlexConnect.py", without the quotes and hit return.
+1. Double-click the "PlexConnect.py" file to start PlexConnect
 
 1. You should see output in the command window as PlexConnect starts.
 
