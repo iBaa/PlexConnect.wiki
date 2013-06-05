@@ -116,7 +116,8 @@ This is a known issue.
 There is a known issue with the pre-play screen, you can bypass this by pressing the play button rather than select when choosing a home movie.
 
 * **One of my channels i have installed on my Plex Media Server does not work:**
-Channels are not yet supported, although a number of them do work. Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
+Channels are not yet supported, although a number of them do work. 
+Once we get channels working please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
 
 * **The Aperture plugin does not work:**
 This is a known issue.
