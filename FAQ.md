@@ -44,7 +44,7 @@ Yes.
 We want to get this working soon.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
-No. Currently not supported.
+Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
 
 ## anything DNS
 
