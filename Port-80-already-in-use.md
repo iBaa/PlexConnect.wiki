@@ -1,8 +1,13 @@
 A program is already using port 80, you either need to **disable it** or **change the port** it is using.
+
 The likely candidates:
+
 **OSX:** Web server (including Internet sharing being on)
+
 **Windows:** IIS or other web server 
+
 **Linux:** Web server
+
 **NAS:** Web server (often for web management of the NAS; in this case look to change the port it uses)
 
 If you are not aware of a program using port 80 you can find out easily enough:
