@@ -41,7 +41,7 @@ Yes, we are looking to do this for point releases.
 Yes.
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-It should. With the later code there is no dedicated identification of the aTV any more.
+We want to get this working soon.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 No. Currently not supported.
