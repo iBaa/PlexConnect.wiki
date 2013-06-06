@@ -7,7 +7,7 @@
 * Windows 8
 * Windows Home Server 2011 (WHS2011)
 
-### **Supported by 3rd party**
+### **Supported by 3rd party or by end users**
 * Synology NAS devices (a PlexConnect spk for Synology has been released [here](http://synology.mdevries.org/spkrepo/packages))
 
 ### **Unsupported**
