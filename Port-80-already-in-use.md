@@ -4,7 +4,7 @@ The likely candidates:
 
 **OSX:** Web server (including Internet sharing being on)
 
-**Windows:** IIS or other web server 
+**Windows:** IIS or other web server  (NB also check windows activation services in services)
 
 **Linux:** Web server
 
