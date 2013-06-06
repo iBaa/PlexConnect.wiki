@@ -7,9 +7,11 @@
 * Windows 8
 * Windows Home Server 2011 (WHS2011)
 
+### **Supported by 3rd party**
+* Synology NAS devices (a PlexConnect spk for Synology has been released [here](http://synology.mdevries.org/spkrepo/packages))
+
 ### **Unsupported**
 
-* Synology NAS devices (although a PlexConnect spk for Synology has been released [here](http://synology.mdevries.org/spkrepo/packages))
 * Windows Server (2000-2012)
 * OSX server
 * Unraid [(but see this post)](http://forums.plexapp.com/index.php/topic/57831-plex-atv-think-different/?p=401895)
