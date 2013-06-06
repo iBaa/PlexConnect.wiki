@@ -7,7 +7,7 @@
 * Windows 8
 * Windows Home Server 2011 (WHS2011)
 
-### **Supported by 3rd party or working by by end users**
+### **3rd party end user guides/packages**
 * Synology NAS devices - A PlexConnect spk for Synology has been released [here].
 (http://synology.mdevries.org/spkrepo/packages)
 * ReadyNAS NAS devices - An guide on how to install can be found [here].
