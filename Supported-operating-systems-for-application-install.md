@@ -7,12 +7,13 @@
 * Windows 8
 * Windows Home Server 2011 (WHS2011)
 
-### **Supported by 3rd party or by end users**
+### **Supported by 3rd party or working by by end users**
 * Synology NAS devices (a PlexConnect spk for Synology has been released [here](http://synology.mdevries.org/spkrepo/packages))
+* * Windows Server (2000-2012); Users have it working using IIS and the Windows DNS server (see [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/))
 
 ### **Unsupported**
 
-* Windows Server (2000-2012)
+
 * OSX server
 * Unraid [(but see this post)](http://forums.plexapp.com/index.php/topic/57831-plex-atv-think-different/?p=401895)
 * Linux (if you have Python 2.x installed and edit the firewall it will likely work, Ubuntu users may need to disable [dnsmasq](http://www.ubuntugeek.com/how-to-disable-dnsmasq-in-ubuntu-12-04precise.html))
