@@ -56,11 +56,12 @@ It should return you to the previous network configuration screen, check that th
 
 1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
 
-1. Open the _"Settings.py"_ file using notepad.
-
-1. OPTIONAL: edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
-
-1. Save the file
+1. OPTIONAL:
+> Open the _"Settings.py"_ file using notepad.
+>
+> Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
+>
+> Save the file
 
 1. Double-click the "PlexConnect.py" file to start PlexConnect
 
