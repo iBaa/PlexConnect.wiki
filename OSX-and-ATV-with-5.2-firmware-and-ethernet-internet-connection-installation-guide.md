@@ -53,11 +53,10 @@ It should return you to the previous network configuration screen, check that th
 1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
 
 1. OPTIONAL:
-
 > Open the _"Settings.py"_ file using TextEdit
-
+>
 > Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
-
+>
 > Save the file
 
 1. Open a terminal window and change its directory to that of the PlexConnect folder (either by typing "cd", without the quotes, hitting space and then dragging the folder to the terminal window and hitting return or by enabling the really useful ['new terminal at folder' right click command](http://osxdaily.com/2011/12/07/open-a-selected-finder-folder-in-a-new-terminal-window/)).
