@@ -23,3 +23,5 @@
 ## Developers Corner
 
 [XMLConverter Mini Language](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)
+
+**NB Please keep all chat to the forums unless you wish to contribute specific code changes, any other 'issues' opened on Github will be closed.**
