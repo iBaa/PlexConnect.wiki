@@ -16,7 +16,7 @@ See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-
 Yes, this is now supported.
 
 * **What ATV generations do you support?:**
-The ATV2 and ATV3. The ATV1 is not supported as none of us have one and so are unable to even confirm that the same XML structure is used, but feel free to try it and see if it works and let us know!
+The ATV2 and ATV3.
 
 * **What ATV firmwares do you support (and why not pre 5.0)?:**
 Firmwares 5.0-5.2.1 are supported. Pre 5.0 firmwares are not supported as they do not have a dedicated Trailers application. 
@@ -32,7 +32,8 @@ Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 Yes.
 
 * **Do i need to install Python?:**
-Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x.
+Python comes preinstalled on OSX but if you are running Windows you will need to install Python 2.x (minimum 2.5).
+Python 3.x is **not** supported.
 
 * **Are there plans for standalone application installers rather than source code?:**
 Yes, we are looking to do this for point releases.
@@ -41,7 +42,7 @@ Yes, we are looking to do this for point releases.
 Yes.
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-We want to get this working soon.
+We want to get this working soon, at the moment you can only use one at a time.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
@@ -52,7 +53,7 @@ Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and un
 Yes, just set your DNS server in PlexConnect's "Settings.py" file to your unblock service rather than your ISP's DNS server.
 
 * **My ATV native applications are working much slower when i use PlexConnect:**
-Change the DNS server setting in PlexConnect to that of your DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
+Change the DNS server setting in PlexConnect to that of your usual DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
 
 ## GUI / look&feel
 
@@ -63,7 +64,7 @@ Yes you can switch between list and grid view in the settings screen.
 Yes you can switch between list and grid view in the settings screen.
 
 * **I like the actors thumbnails but why do i only get them for some actors?:**
-PlexConnect will download thumbs that are available, for those that are not it uses a generic icon.
+PlexConnect will download thumbs that are available, for those that are not it uses a generic icon. If you are not seeing any try changing the priority for your metadata in PMS.
 
 * **Can i manually change the watched/unwatched status of a file?:**
 Yes, hold down select to do this. This can be done on movies, TV episodes, TV seasons or TV shows.
@@ -84,7 +85,7 @@ This is a limitation of the ATV firmware.
 This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight. UPDATE: The latest version for PlexPass users supports multi channel audio again (ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences).
 
 * **How can i choose a different audio track?:**
-This is planned for a future release.
+Yes, this is possibly on the pre-play screen.
 
 * **Does PlexConnect support DTS audio?:**
 No because the ATV firmware does not natively support it.
@@ -95,11 +96,14 @@ No, because the ATV's native player does not support this.
 * **Do subtitles work and how do i select them?:**
 Yes, select them on the pre-play screen.
 
+* **Can i change the subtitles size?:**
+Yes, you can make them bigger or smaller in the settings screen.
+
 * **Do stacked files work?:**
 Support for stacked files, where a film is split into multiple parts, is not yet available. We do plan to add support for this in a future version.
 
 * **Can i force a certain quality for transcoded media?:**
-Not currently but we would like this to be a feature too.
+Yes, you change this in the settings screen.
 
 * **Can i play DRM'ed video files i bought with iTunes?:**
 Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes, as it uses the ATV's native media player.
@@ -113,7 +117,7 @@ Support for choosing which file to play when you have multiple versions of the s
 This is a known issue.
 
 * **My Plex Home Movies section does not work:**
-There is a known issue with the pre-play screen, you can bypass this by pressing the play button rather than select when choosing a home movie.
+This should now be working if you are on the latest source code.
 
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. 
