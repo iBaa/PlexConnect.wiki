@@ -12,5 +12,7 @@ The Windows guide should be suitable to use for XP, Vista, 7 and 8. WHS requires
 * Windows Server (2000-2012) - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
 * ReadyNAS NAS devices - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
+* QNAP NAS devices - An guide on how to install can be found [here]
+(http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
 * Synology NAS devices - A PlexConnect spk for Synology has been released [here]
 (http://synology.mdevries.org/spkrepo/packages). NB this does not seem to resolve the SemLock issue preventing it from running, hopefully it will be fixed soon.
