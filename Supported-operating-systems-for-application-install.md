@@ -7,13 +7,6 @@
 * Windows 8
 * Windows Home Server 2011 (WHS2011)
 
-### **3rd party end user guides/packages**
-* Synology NAS devices - A PlexConnect spk for Synology has been released [here]
-(http://synology.mdevries.org/spkrepo/packages). NB this does not seem to resolve the SemLock issue preventing it from running, hopefully it will be fixed soon.
-* ReadyNAS NAS devices - An guide on how to install can be found [here]
-(http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
-* Windows Server (2000-2012) - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
-
 ### **Unsupported**
 
 
