@@ -9,13 +9,17 @@
 * TV section with list view navigation
 * TV section grid view navigation
 * TV section list or cover-flow navigation for series
+* Home movie section working
 * Settings page on the ATV
 * Automatic update of watched/unwatched status for media
 * Manual update of watched/unwatched status for media (hold down select button)
 * Direct play working
 * Direct streaming working
 * Transcoding working
+* Transcoder quality settings choice e.g. force transcoding at a certain level for LAN or WAN
+* Audio track selection (on pre play screen)
 * Subtitles working (select on pre-play screen)
+* Subtitle size setting
 * Transcoding working using new universal transcoder
 * iTunes DRM'ed video files working (this is not possible with other Plex clients)
 * Automatically determine PMS IP
@@ -25,15 +29,12 @@
 * Photo section working
 
 **Being worked:**
-* Subtitle size setting
-* Audio track selection (on pre play screen)
+* Ability to run PlexConnect as a daemon on OSX/Linux 
 * Application wrappers for OSX/windows?
 
 
 ### **v0.x: not yet assigned to point release**
-
 * Music section working
-* Home movie section working
 * Channels working
 * Audio boost setting
 * On deck / recently added for TV section
@@ -41,7 +42,6 @@
 * Stacked files working
 * Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
 * MyPlex / shared content section
-* Transcoder quality settings choice e.g. force transcoding at a certain level for LAN or WAN
 * Use of multiple ATV's on network
 * Use of multiple PMS's on network
 * PlexConnect as Plex client - allowing use of iOS remote control to control or select and start playback
