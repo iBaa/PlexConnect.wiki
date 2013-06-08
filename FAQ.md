@@ -13,7 +13,7 @@ Yes, as there is no installation required on the ATV. Install PlexConnect on a s
 See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install) for supported devices
 
 * **Can i run PlexConnect on a different port number?:**
-No, it needs to run on port 80. If you are running a web server already on port 80 then change that instead or look in the forums for some other workarounds.
+No, it needs to run on port 80. If you are running a web server already on port 80 then change that instead or look in the forum for some other workarounds.
 
 * **Can i run PlexConnect on a different device to my Plex media server?:**
 Yes, this is now supported.
