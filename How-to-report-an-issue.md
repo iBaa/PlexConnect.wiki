@@ -1,8 +1,6 @@
-**Before [posting an issue on the forum](http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/) please ensure you first read the FAQ to ensure it is not answered there and then provide the following information using this template (without doing this you may get no support from the team):**
+**Before [posting an issue on the forum](http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/) please ensure you first read the FAQ to ensure it is not answered there and then copy and paste this template, filled in, to the forum (without doing this you may get no support from the team):**
 
-* ATV2 or ATV3?:
-
-* Your ATV firmware version (found under the ATV settings > general > about > Apple TV software):
+* Your ATV model (2 or 3) and firmware version (found under the ATV settings > general > about > Apple TV software):
 
 * The DNS server set on the ATV (found under the ATV settings > general > network > DNS):
 
@@ -14,7 +12,7 @@
 
 * The local IP address of the device that the Plex media server (PMS) is installed on:
 
-* Where your media is stored (e.g. internal drive)
+* Where your media is stored (e.g. internal drive):
 
 * The PlexConnect version number. If using Github source then a time and date of download (look at the creation date of the folder) and if you are using any testing branch e.g. the Elan/PlexInc one.
 
@@ -24,8 +22,6 @@
 
 * A **detailed description of the issue** (the clearer you can make this the better):
 
-* A log file (currently this is the output in your terminal/cmd window - we are looking to generate a separate log file)
-
-* If you are reporting an issue with a channel then confirmation that you have tested the channel as fully working on one of the desktop clients.
+* A log file (currently this is the output in your terminal/cmd window):
 
 **NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
