@@ -55,7 +55,7 @@ It should return you to the previous network configuration screen, check that th
 1. OPTIONAL:
 > Open the _"Settings.py"_ file using TextEdit
 >
-> Edit the line _"return '8.8.8.8'  # google public DNS"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
+> Edit the line _"    'ip_dnsmaster'    :('8.8.8.8',), \"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
 >
 > Save the file
 
