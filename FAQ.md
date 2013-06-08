@@ -35,7 +35,8 @@ Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 Yes.
 
 * **Do i need to install Python?:**
-Python comes preinstalled on OSX but if you are running Windows you will need to install [Python 2.x](http://www.python.org/download/) (minimum 2.5).
+Python comes preinstalled on OSX.
+If you are running Windows you will need to install [Python 2.x](http://www.python.org/download/) (minimum 2.5).
 Python 3.x is **not** supported.
 
 * **Are there plans for standalone application installers rather than source code?:**
