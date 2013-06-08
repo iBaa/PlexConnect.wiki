@@ -50,6 +50,9 @@ We want to get this working soon, at the moment you can only use one at a time.
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
 
+* **I miss being able to use the ATV's trailers application:**
+You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect).
+
 ## anything DNS
 
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
