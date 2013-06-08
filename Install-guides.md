@@ -7,3 +7,10 @@ This guide can also be used with firmwares prior to 5.2 and those with ATV devic
 [Windows 7 and ATV with 5.2 firmware and ethernet internet connection installation guide](https://github.com/iBaa/PlexConnect/wiki/Windows-7-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
 The Windows guide should be suitable to use for XP, Vista, 7 and 8. WHS requires some extra steps and a guide will follow (ensure that you do not have a web server running on port 80 and create a firewall for python.exe)
+
+### **3rd party end user guides/packages**
+* Windows Server (2000-2012) - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
+* ReadyNAS NAS devices - An guide on how to install can be found [here]
+(http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
+* Synology NAS devices - A PlexConnect spk for Synology has been released [here]
+(http://synology.mdevries.org/spkrepo/packages). NB this does not seem to resolve the SemLock issue preventing it from running, hopefully it will be fixed soon.
