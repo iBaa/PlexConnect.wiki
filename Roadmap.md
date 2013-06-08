@@ -37,6 +37,7 @@
 * Music section working
 * Channels working
 * Audio boost setting
+* Localisations
 * On deck / recently added for TV section
 * On deck / recently added for Movie section
 * Stacked files working
