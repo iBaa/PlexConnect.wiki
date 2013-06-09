@@ -1,3 +1,5 @@
+**NB you must have a working Plex Media Server (PMS) already up and running.**
+
 ### **OSX**
 [OSX and ATV (with 5.2 firmware & ethernet internet connection) installation guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
