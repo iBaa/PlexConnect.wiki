@@ -15,6 +15,7 @@ NB WHS requires some extra steps:
 
 ### **3rd party end user guides/packages**
 * Windows Server (2000-2012) - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
+* Tomato router DNS/HTTP redirects - A guide on how to configure your Linux-based Tomato router to do both DNS and HTTP interception resulting in zero-configuration on the ATV and ability to forward requests to PlexConnnect running on any IP/port combination can be found [here](http://forums.plexapp.com/index.php/topic/70767-using-dnsmasqiptables-to-redirect-dnshttp-traffic-on-tomato/).
 * ReadyNAS NAS devices - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
 * QNAP NAS devices - An guide on how to install can be found [here]
