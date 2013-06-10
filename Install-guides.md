@@ -22,5 +22,7 @@ NB WHS requires some extra steps:
 (http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
 * QNAP NAS devices - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
-* Synology NAS devices - A PlexConnect spk for Synology has been released [here]
-(http://synology.mdevries.org/spkrepo/packages). NB this does not seem to resolve the SemLock issue preventing it from running, hopefully it will be fixed soon.
+* Synology NAS devices - A PlexConnect spk for Synology was released [here]
+(http://synology.mdevries.org/spkrepo/packages) but it does not appear to be working for most users. User "ceeekay" has posted a working [how to], using Github source code,(http://forums.plexapp.com/index.php/topic/70340-plexconnect-spk-for-synology-released/?p=408970) in the forum.
+
+
