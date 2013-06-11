@@ -30,4 +30,4 @@ NB WHS requires some extra steps:
 (http://synology.mdevries.org/spkrepo/packages) but it does not appear to be working for most users. User "ceeekay" has posted a working [how to](http://forums.plexapp.com/index.php/topic/70340-plexconnect-spk-for-synology-released/?p=408970) in the forum.
 
 ### **Ubuntu**
-Follow the os x guide, but replace the dns-server in settings.py with 127.0.0.1 (due to dnsmasq in Ubuntu)
+Follow the [os x guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide), but replace the dns-server in settings.py with 127.0.0.1 (due to dnsmasq in Ubuntu)
