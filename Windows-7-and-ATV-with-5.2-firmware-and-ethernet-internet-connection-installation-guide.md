@@ -1,7 +1,7 @@
-### **Ensure that your PlexConnect machine always has the same IP address**
+### **Ensuring that your PlexConnect machine always has the same IP address**
 
-In order for PlexConnect to work the ATV has to have its DNS server changed to that of the ATV, in order to ensure that the device's IP does not change you need to need to either set a DHCP reservation or static IP in your router for the device and then make a note of it. 
-[Click here for a Lifehacker guide on how to set this up.](http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again)
+In order for PlexConnect to work the ATV has to have its DNS server changed to the IP address of the device running the PlexConnect application.
+In order to ensure that the device's IP does not change you need to need to either set a DHCP reservation or static IP in your router for the device and then make a note of it. [Click here for a Lifehacker guide on how to set this up.](http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again)
 
 
 ### **Configuring your ATV**
@@ -26,7 +26,7 @@ On the network screen of your ATV select the 'ethernet button' (if you are conne
 ![5.2 select network connection ethernet](https://f.cloud.github.com/assets/4106425/523245/2ffc5e14-c0a3-11e2-82f3-3b588b2698e8.png)
 
 
-Make a note of the current DNS server (you will need to add this into your PlexConnect settings later) and then click on the 'configure DNS' button:
+Make a note of the current DNS server as this is needed for one of the optional steps in the advanced setup options, then click on the 'configure DNS' button:
 
 ![5.2 note current DNS and select configure DNS](https://f.cloud.github.com/assets/4106425/523243/2ffb9ab0-c0a3-11e2-904f-745eb7fcef7a.png)
 
@@ -36,7 +36,7 @@ On the 'configure DNS' screen click on the 'manually' button:
 ![5.2 select to configure DNS manually](https://f.cloud.github.com/assets/4106425/523246/3005858e-c0a3-11e2-9524-f0244decdf02.jpg)
 
 
-On the 'configure DNS' screen change the IP address to that of the local IP of the device that you are running the PlexConnect application on and then click on the 'done' button (if you are using a firmware prior to 5.2 and it asks you to configure the IP address of your router and the subnet mask leave them as they are):
+On the 'configure DNS' screen change the IP address to that of the local IP of the device that you are running the PlexConnect application on and then click on the 'done' button (if you are using a firmware prior to 5.2 it may ask you to configure the IP address of your router and the subnet mask, leave them unchanged):
 
 ![5.2 configure your PlexConnect device local IP as the new DNS server value](https://f.cloud.github.com/assets/4106425/523248/300909de-c0a3-11e2-8b09-de46cd91cce1.png)
 
@@ -53,15 +53,9 @@ It should return you to the previous network configuration screen, check that th
 1. If you are running a firewall (Windows or otherwise) ensure that you create a rule for python.exe
 
 1. We will be releasing point versions (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
+NB do not expect support on any branches as they are either running test or outdated code.
 
 1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
-
-1. OPTIONAL:
-> Open the _"Settings.py"_ file using notepad.
->
-> Edit the line _"    'ip_dnsmaster'    :('8.8.8.8',), \"_, replacing the _"8.8.8.8"_ with your DNS server, the one you noted down from the ATV before you changed it (if this was your gateway you can instead choose to use your ISP's DNS server).
->
-> Save the file
 
 1. Double-click the "PlexConnect.py" file to start PlexConnect
 
