@@ -1,6 +1,7 @@
 ### **Supported**
 
 * OSX 10.6 through 10.8 (client versions)
+* OSX server [(see here)](https://github.com/iBaa/PlexConnect/wiki/Install-guides#3rd-party-end-user-guidespackages)
 * Windows XP
 * Windows Vista
 * Windows 7
@@ -10,7 +11,6 @@
 ### **Unsupported**
 
 
-* OSX server
 * Windows server: [but see these guides.](https://github.com/iBaa/PlexConnect/wiki/Install-guides#3rd-party-end-user-guidespackages)
 * Unraid [(but see this post)](http://forums.plexapp.com/index.php/topic/57831-plex-atv-think-different/?p=401895)
 * Linux (Ensure Python 2.x is installed, disable or change the ports of any web servers  and make an necessary firewall edits. NB Ubuntu users may need to disable [dnsmasq](http://www.ubuntugeek.com/how-to-disable-dnsmasq-in-ubuntu-12-04precise.html))
