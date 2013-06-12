@@ -38,6 +38,7 @@
 * Channels working
 * Audio boost setting
 * Localisations
+* Block ATV firmware updates option
 * On deck / recently added for TV section
 * On deck / recently added for Movie section
 * Stacked files working
