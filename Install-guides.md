@@ -9,7 +9,7 @@ This guide can also be used with firmwares prior to 5.2 and those with ATV devic
 [Windows 7 and ATV with 5.2 firmware and ethernet internet connection installation guide](https://github.com/iBaa/PlexConnect/wiki/Windows-7-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
 The Windows guide should be suitable to use for XP, Vista, 7 and 8.  
-NB WHS requires some extra steps:
+**NB WHS requires some extra steps:**
 
 1. Go to IIS Manager, under 'sites' make sure there are no sites running on port 80.
 
