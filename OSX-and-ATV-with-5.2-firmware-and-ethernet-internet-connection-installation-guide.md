@@ -70,3 +70,6 @@ or
 1. Enjoy
 
 **NB if you have any issues please refer to [this](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue) before posting.**
+
+### **Advanced settings**
+[How to edit the new advanced settings.](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
