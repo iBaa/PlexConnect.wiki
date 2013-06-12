@@ -12,7 +12,9 @@ This is done through editing a file named settings.cfg, which is created the fir
 ### Manual configuration of the Plex Media Server (PMS) IP and port
 
 You can change the following lines in the settings.cfg file to reflect the IP and port of your PMS:
+
 port_pms = 32400
+
 ip_pms = 192.168.0.69
 
 If GDM then fails (or if you have disabled it; see below) it will then still be able to find your PMS.
