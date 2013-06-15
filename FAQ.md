@@ -89,7 +89,7 @@ This is a limitation of the ATV firmware.
 ## Playback
 
 * **Since i updated to the latest source code my videos all play back in stereo:**
-This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight. UPDATE: The latest version for PlexPass users supports multi channel audio again (ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences).
+This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight. UPDATE: The latest version now supports multi channel audio again (ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences).
 
 * **How can i choose a different audio track?:**
 Yes, this is possibly on the pre-play screen.
