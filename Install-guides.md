@@ -15,6 +15,11 @@ The Windows guide should be suitable to use for XP, Vista, 7 and 8.
 
 2. Go to Windows Firewall and create a new 'Inbound Rule' for python.exe to allow it access to the internet. 
 
+
+### **Ubuntu**
+Follow the [os x guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide). If running the client version of Ubuntu you must disable dnsmasq.
+
+
 ### **3rd party end user guides/packages**
 
 * **OSX Server** - a great guide can be found in this [thread](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/).
@@ -32,8 +37,6 @@ The Windows guide should be suitable to use for XP, Vista, 7 and 8.
 * **Synology NAS devices - A PlexConnect spk for Synology was released** [here]
 (http://synology.mdevries.org/spkrepo/packages) but it does not appear to be working for most users. User "ceeekay" has posted a working [how to](http://forums.plexapp.com/index.php/topic/70340-plexconnect-spk-for-synology-released/?p=408970) in the forum.
 
-### **Ubuntu**
-Follow the [os x guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide). If running the client version of Ubuntu you must disable dnsmasq.
 
 ### **Advanced settings**
 [How to edit the new advanced settings.](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
