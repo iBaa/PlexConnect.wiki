@@ -22,6 +22,8 @@
 
 * A **detailed description of the issue** (the clearer you can make this the better):
 
-* A log file (currently this is the output in your terminal/cmd window):
-
-**NB Paste the log file to http://www.pastebin.com and then paste the link to it in the forum rather than posting the log in the forum (it fills the forum with junk and can often strip characters making it useless for troubleshooting)**
+* Attach **'PlexConnect.log'** from your PlexConnect home directory. If possible, follow these steps to create a "fresh" one:
+ * in 'Settings.cfg', set loglevel to "High"
+ * restart PlexConnect
+ * repeat the issue
+ * close PlexConnect and port log.
