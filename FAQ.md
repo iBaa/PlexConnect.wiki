@@ -115,6 +115,9 @@ Yes, you change this in the settings screen.
 * **Can i play DRM'ed video files i bought with iTunes?:**
 Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes, as it uses the ATV's native media player.
 
+* **Can PlexConnect output 3D content?:**
+Yes, see [this post](http://forums.plexapp.com/index.php/topic/70868-3d-1080ip-sbshbs-possible-with-plexclientconnect-on-atv/) for details.
+
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?**
 Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
 
