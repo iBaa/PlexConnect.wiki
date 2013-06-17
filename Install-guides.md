@@ -1,12 +1,12 @@
 **NB you must have a working Plex Media Server (PMS) already up and running.**
 
 ### **OSX**
-[OSX and ATV (with 5.2 firmware & ethernet internet connection) installation guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
+[**OSX and ATV (with 5.2 firmware & ethernet internet connection) installation guide**](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
 This guide can also be used with firmwares prior to 5.2 and those with ATV devices on wireless connections, just use some common sense for changing the DNS on the ATV and leave the subnet mask and router settings as they are (the screens are slightly different for this bit only). Specific guides targeting the different firmwares and wireless connections will follow.
 
 ### **Windows**
-[Windows 7 and ATV with 5.2 firmware and ethernet internet connection installation guide](https://github.com/iBaa/PlexConnect/wiki/Windows-7-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
+[**Windows 7 and ATV with 5.2 firmware and ethernet internet connection installation guide**](https://github.com/iBaa/PlexConnect/wiki/Windows-7-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
 The Windows guide should be suitable to use for XP, Vista, 7 and 8.  
 **NB WHS requires some extra steps:**
@@ -17,19 +17,19 @@ The Windows guide should be suitable to use for XP, Vista, 7 and 8.
 
 ### **3rd party end user guides/packages**
 
-* OSX Server - a great guide can be found in this [thread](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/).
+* **OSX Server** - a great guide can be found in this [thread](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/).
 
-* Windows Server (2000-2012) - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/). Also see how to edit the new advanced settings [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
+* **Windows Server (2000-2012)** - A guide to how to use it with IIS and the Windows DNS server providing the webserver and DNS services can be found [here](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/). Also see how to edit the new advanced settings [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
 
-* Tomato router DNS/HTTP redirects - A guide on how to configure your Linux-based Tomato router to do both DNS and HTTP interception resulting in zero-configuration on the ATV and ability to forward requests to PlexConnnect running on any IP/port combination can be found [here](http://forums.plexapp.com/index.php/topic/70767-using-dnsmasqiptables-to-redirect-dnshttp-traffic-on-tomato/). Also see how to edit the new advanced settings [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
+* **Tomato router DNS/HTTP redirects** - A guide on how to configure your Linux-based Tomato router to do both DNS and HTTP interception resulting in zero-configuration on the ATV and ability to forward requests to PlexConnnect running on any IP/port combination can be found [here](http://forums.plexapp.com/index.php/topic/70767-using-dnsmasqiptables-to-redirect-dnshttp-traffic-on-tomato/). Also see how to edit the new advanced settings [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
 
-* ReadyNAS NAS devices - An guide on how to install can be found [here]
+* **ReadyNAS NAS devices** - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
 
-* QNAP NAS devices - An guide on how to install can be found [here]
+* **QNAP NAS devices** - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
 
-* Synology NAS devices - A PlexConnect spk for Synology was released [here]
+* **Synology NAS devices - A PlexConnect spk for Synology was released** [here]
 (http://synology.mdevries.org/spkrepo/packages) but it does not appear to be working for most users. User "ceeekay" has posted a working [how to](http://forums.plexapp.com/index.php/topic/70340-plexconnect-spk-for-synology-released/?p=408970) in the forum.
 
 ### **Ubuntu**
