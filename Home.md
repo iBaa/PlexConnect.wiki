@@ -10,6 +10,8 @@
 
 [Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
 
+[Advanced settings](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
+
 [Known issues (please read FAQ first)](https://github.com/iBaa/PlexConnect/wiki/Known-issues)
 
 [How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
