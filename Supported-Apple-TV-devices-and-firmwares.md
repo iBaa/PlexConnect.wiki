@@ -1,7 +1,7 @@
 ### **Supported**
 
-* ATV2: firmwares 5.0 - 5.2.1 (latest public release)
-* ATV3: firmwares 5.0 - 5.2.1 (latest public release)
+* ATV2: firmwares 5.0 - 5.3 (latest public release)
+* ATV3: firmwares 5.0 - 5.3 (latest public release)
 * The latest beta firmwares have also been reported to work.
 
 ### **Unsupported**
