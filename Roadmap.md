@@ -31,6 +31,7 @@
 * Ability to disable GDM and manually specify server
 * Ability to use own DNS server
 * Ability to use own web server
+* Ability to change posters using aTV.
 
 
 **Being worked:**
