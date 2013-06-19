@@ -2,13 +2,13 @@ A program is already using port 80, you either need to **disable it** or **chang
 
 ### The likely candidates:
 
-**OSX:** Web server (including Internet sharing being on)
+* **OSX:** Web server (including Internet sharing being on)
 
-**Windows:** IIS or other web server  (NB also check windows activation services in services)
+* **Windows:** IIS or other web server  (NB also check windows activation services in services)
 
-**Linux:** Web server
+* **Linux:** Web server
 
-**NAS:** Web server (often for web management of the NAS; in this case look to change the port it uses)
+* **NAS:** Web server (often for web management of the NAS; in this case look to change the port it uses)
 
 
 ### Other programs that may cause you problems with port 80:
@@ -19,6 +19,6 @@ A program is already using port 80, you either need to **disable it** or **chang
 
 ### How to find out what program is using port 80:
 
-**OSX:** Enter the following (without the quotes) in the terminal "sudo lsof -i -P" and look to see in the output what is using port 80 
+* **OSX:** Enter the following (without the quotes) in the terminal "sudo lsof -i -P" and look to see in the output what is using port 80 
 
-**Windows:** Use the netstat tool in the windows command prompt to let you know which application is already using port 80.
+* **Windows:** Use the netstat tool in the windows command prompt to let you know which application is already using port 80.
