@@ -27,15 +27,19 @@
 * Supports use of distributed model (PMS and PlexConnect on different machines)
 * iPhoto channel working
 * Photo section working
+* Use of multiple ATV's on network
+
 
 **Being worked:**
 * Ability to run PlexConnect as a daemon on OSX/Linux 
 * Application wrappers for OSX/windows?
+* MyPlex / shared content section
 
 
 ### **v0.x: not yet assigned to point release**
-* Music section working
 * Channels working
+* Use of multiple PMS's on network
+* Music section working
 * Audio boost setting
 * Localisations
 * Block ATV firmware updates option
@@ -43,9 +47,6 @@
 * On deck / recently added for Movie section
 * Stacked files working
 * Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
-* MyPlex / shared content section
-* Use of multiple ATV's on network
-* Use of multiple PMS's on network
 * PlexConnect as Plex client - allowing use of iOS remote control to control or select and start playback
 * Aperture plugin working
 * iTunes music plugin working
