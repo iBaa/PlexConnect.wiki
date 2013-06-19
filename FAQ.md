@@ -46,7 +46,7 @@ Yes, we are looking to do this for point releases.
 Yes.
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-We want to get this working soon, at the moment you can only use one at a time.
+We believe from user testing that this should now be working.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
