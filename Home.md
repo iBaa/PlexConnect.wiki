@@ -12,6 +12,8 @@
 
 [Advanced settings](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
+[Troubleshooting common issues and error messages](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)
+
 [Known issues (please read FAQ first)](https://github.com/iBaa/PlexConnect/wiki/Known-issues)
 
 [How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
