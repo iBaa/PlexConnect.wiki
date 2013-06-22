@@ -106,8 +106,8 @@ Yes, you change this in the settings screen on the ATV.
 * **Can i playback DRM'ed video files i bought with iTunes?:**
 Yes, because it uses the ATV's native media player, PlexConnect is capable of playing video content that you have bought in iTunes.
 
-* **Does PlexConnect support Video_TS playback**
-No.
+* **Does PlexConnect support ISO or Video_TS playback**
+No (most Plex clients do not support this).
 
 * **Does PlexConnect support 24p frame rate playback for films**
 No, because the ATV's native player does not support this.
