@@ -48,7 +48,7 @@ It should return you to the previous network configuration screen, check that th
 
 ### **Downloading, installing and configuring PlexConnect**
 
-1. We will be releasing point versions (e.g. v0.1, v0.2 etc) of PlexConnect but until then you can always download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
+1. PlexConnect 0.1 can be downloaded from [here](https://github.com/iBaa/PlexConnect/archive/v0.1-iOS-pre5.1.zip). If you want to live life on the bleeding edge you can also download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip).
 NB do not expect support on any branches as they are either running test or outdated code.
 
 1. Once you have downloaded the zip file, place it in a directory of your choosing on the machine you wish to run PlexConnect on and unzip it.
