@@ -4,122 +4,119 @@
 Click [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue).
 
 * **Is PlexConnect free?:**
-Yes. Gratifications are welcome, though. Thinking about a beer process.
-
-* **Can i use PlexConnect without a jailbreak?:**
-Yes, as there is no installation required on the ATV. Install PlexConnect on a supported device, configure it and then change the ATV's DNS server setting to point to that machine.
-
-* **Can i run PlexConnect on my device?:**
-See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install) for supported devices
-
-* **Can i run PlexConnect on a different port number?:**
-No, it needs to run on port 80. If you are running a web server already on port 80 then change that instead or look in the forum for some other workarounds.
-
-* **Can i run PlexConnect on a different device to my Plex media server?:**
-Yes, this is now supported.
+Yes, although we are thinking about a beer process for donations as it has been requested by a number of users.
 
 * **What ATV generations do you support?:**
 The ATV2 and ATV3.
 
-* **What ATV firmwares do you support (and why not pre 5.0)?:**
-Firmwares 5.0-5.2.1 are supported. Pre 5.0 firmwares are not supported as they do not have a dedicated Trailers application. 
+* **Can i use PlexConnect without a jailbreak?:**
+Yes, most users only need to install PlexConnect on their supported device, change the ATV's DNS server setting to point to the PlexConnect machine and they are up and running.
 
-* **What is the latest version of PlexConnect and where can I download it?**
-The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
-NB the first point release has not yet been made but you can grab the source from Github.
+* **Will PlexConnect run on my device?:**
+See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install) for supported devices
 
-* **Do you have a roadmap I can see?**
-Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
+* **Can i run PlexConnect on a different port number?:**
+You need to run on port 80, as this is what the ATV expects. If you are already running a web server on port 80 then either:
+(i)   disable it 
+(ii)  change the port number you current web server is using 
+(iii) setup a virtual host and reverse proxy on your current web server
 
 * **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
 Yes.
 
-* **Do i need to install Python?:**
-Python comes preinstalled on OSX.
-If you are running Windows you will need to install [Python 2.x](http://www.python.org/download/) (minimum 2.5).
-Python 3.x is **not** supported.
+* **What ATV firmwares do you support (and why not pre 5.0)?:**
+Firmwares 5.0-5.2.1 are supported (pre 5.0 firmwares are not supported as they do not have a dedicated 'Trailers' application). 
+
+* **What is the latest version of PlexConnect and where can I download it?**
+The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
+NB the first point release has not yet been made but you can grab the [source](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip) from Github.
 
 * **Are there plans for standalone application installers rather than source code?:**
 Yes, we are looking to do this for point releases.
 
-* **I use a WiFi extender, will PlexConnect still work?:**
-Yes.
+* **Do you have a roadmap I can see?**
+Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
+
+* **Do i need to install Python?:**
+On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some metadata issues (it will be automatically installed alongside the preinstalled default).
+If you are running Windows you will need to install [Python 2.x](http://www.python.org/download/) (minimum 2.7).
+**NB Python 3.x is not supported.**
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-We believe from user testing that this should now be working.
+We believe, from user testing and feedback, this now works.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
-Yes (but you may have to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
+Yes (but you may have to specify which PMS to use (see advanced settings guide). You may also need to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
 
 * **I miss being able to use the ATV's trailers application:**
 You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect).
 
+* **Can i use the iOS/Android Plex client to control PlexConnect?:**
+No.
+
 ## anything DNS
 
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
-Yes, just set your DNS server in PlexConnect's "Settings.py" file to your unblock service rather than your ISP's DNS server.
+Yes, just set the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first run) to your unblock service's IP.
 
 * **My ATV native applications are working much slower when i use PlexConnect:**
-Change the DNS server setting in PlexConnect to that of your usual DNS server (it is set to Google's DNS server by default; this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
+Change the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first run) to your ISP's DNS server IP (it is set to Google's DNS server by default; for some users this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
 
 ## GUI / look&feel
 
-* **Can i view the TV section in grid form?:**
-Yes you can switch between list and grid view in the settings screen.
+* **Can i view the TV section in list/grid format?:**
+Yes you can switch between list and grid view in the settings screen on the ATV.
 
-* **Can i view the movie section in list form?:**
-Yes you can switch between list and grid view in the settings screen.
+* **Can i view the movie section in list/grid format?:**
+Yes you can switch between list and grid view in the settings screen on the ATV.
 
 * **I like the actors thumbnails but why do i only get them for some actors?:**
-PlexConnect will download thumbs that are available, for those that are not it uses a generic icon. If you are not seeing any try changing the priority for your metadata in PMS.
+PlexConnect will download thumbs that are available, for those that are not it uses a generic icon. If you are not seeing any try changing the priority for your metadata agents in PMS.
 
 * **Can i manually change the watched/unwatched status of a file?:**
 Yes, hold down select to do this. This can be done on movies, TV episodes, TV seasons or TV shows.
 
-* **Can i use the iOS/Android Plex client to control PlexConnect?:**
-Not currently.
-
 * **Can i change the Trailer icon to a PlexConnect one?:**
 This is only possible if you have a jailbroken ATV.
-If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon)
+If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon).
 
 * **Why can i not have wrap around scrolling on the ATV menus:**
 This is a limitation of the ATV firmware.
 
 ## Playback
 
-* **Since i updated to the latest source code my videos all play back in stereo:**
-This is due to the change to the new Plex universal transcoder. It looks for a profile for your ATV2 or ATV3 on the PMS, which currently does not exist, so falls back to the generic iOS one. The next Plex media server (PMS) release will bring back multi channel audio so hang tight. UPDATE: The latest version now supports multi channel audio again (ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences).
+* **My videos all play back in stereo:**
+Ensure you are running a recent version of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences.
 
-* **How can i choose a different audio track?:**
-Yes, this is possibly on the pre-play screen.
+* **Can i choose between different audio tracks?:**
+Yes, on the pre-play screen.
 
 * **Does PlexConnect support DTS audio?:**
 No because the ATV firmware does not natively support it.
 
-* **Does PlexConnect support 24p framerate playback for films**
-No, because the ATV's native player does not support this.
-
-* **Do subtitles work and how do i select them?:**
-Yes, select them on the pre-play screen.
+* **Can i choose between different subtitles?:**
+Yes, on the pre-play screen.
 
 * **Can i change the subtitles size?:**
 Yes, you can make them bigger or smaller in the settings screen.
 
-* **Do stacked files work?:**
-Support for stacked files, where a film is split into multiple parts, is not yet available. We do plan to add support for this in a future version.
-
 * **Can i force a certain quality for transcoded media?:**
-Yes, you change this in the settings screen.
+Yes, you change this in the settings screen on the ATV.
 
-* **Can i play DRM'ed video files i bought with iTunes?:**
-Yes, unlike the other Plex clients, PlexConnect is capable of playing video content that you have bought in iTunes, as it uses the ATV's native media player.
+* **Can i playback DRM'ed video files i bought with iTunes?:**
+Yes, because it uses the ATV's native media player, PlexConnect is capable of playing video content that you have bought in iTunes.
 
 * **Does PlexConnect support Video_TS playback**
 No.
 
+* **Does PlexConnect support 24p frame rate playback for films**
+No, because the ATV's native player does not support this.
+
 * **Can PlexConnect output 3D content?:**
 Yes, see [this post](http://forums.plexapp.com/index.php/topic/70868-3d-1080ip-sbshbs-possible-with-plexclientconnect-on-atv/) for details.
+
+* **Do stacked files work?:**
+Support for stacked files, where a film is split into multiple parts, is not yet available. We plan to add support for this in the future.
 
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when i try to play one?**
 Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
@@ -127,10 +124,10 @@ Support for choosing which file to play when you have multiple versions of the s
 ## Plex Sections / Plugins / Channels
 
 * **My Plex Music section does not work:**
-This is a known issue.
+Music section support is highly experimental so do not expect it to work at the moment).
 
 * **My Plex Home Movies section does not work:**
-This should now be working if you are on the latest source code.
+Please update to the latest source code, if you are still having an issue then please report it in the forums.
 
 * **One of my channels i have installed on my Plex Media Server does not work:**
 Channels are not yet supported, although a number of them do work. 
