@@ -1,7 +1,7 @@
 ### **Supported**
 
-* OSX 10.6 through 10.8 (client versions)
-* OSX server [(see here)](https://github.com/iBaa/PlexConnect/wiki/Install-guides#3rd-party-end-user-guidespackages)
+* OSX 10.6 through 10.8
+* OSX server 10.6 through 10.8 [(see here for special setup details)](https://github.com/iBaa/PlexConnect/wiki/Install-guides#3rd-party-end-user-guidespackages)
 * Windows XP
 * Windows Vista
 * Windows 7
