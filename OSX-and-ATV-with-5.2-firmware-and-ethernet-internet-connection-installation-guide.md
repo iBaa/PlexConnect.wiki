@@ -55,7 +55,8 @@ NB do not expect support on any branches as they are either running test or outd
 
 1. Open a terminal window and change its directory to that of the PlexConnect folder, either by:
 
-* typing "cd", without the quotes, hitting space and then dragging the folder to the terminal window and hitting return 
+* typing "cd", without the quotes, hitting space, then dragging the folder to the terminal window and hitting the return/enter key 
+
 or 
 * by enabling the really useful ['new terminal at folder' right click command](http://osxdaily.com/2011/12/07/open-a-selected-finder-folder-in-a-new-terminal-window/)) and utilising that.
 
