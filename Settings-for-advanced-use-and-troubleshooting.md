@@ -22,7 +22,7 @@ If GDM then fails or if you have disabled it, see below, it will then still be a
 
 ### Disabling GDM auto discovery protocol
 
-GDM is used to auto discover your PMS server, if you are having issues with it showing the wrong IP **and you know what you are doing** then you can disable this by editing the following line to show 'FALSE':
+GDM is used to auto discover your PMS server, if you are having issues with it showing the wrong IP **and you know what you are doing** then you can disable this by editing the following line to show 'False':
 
 enable_plexgdm = True
 
@@ -41,7 +41,7 @@ Google's server works fine for PlexConnect but if you use the other inbuilt ATV 
 
 ### Disabling the PlexConnect DNS server to use your own
 
-We now have an option for you to disable the PlexConnect DNS server to use your own, e.g. if you are running a server operating system. Please edit the following line and setup the necessary routing for trailers.apple.com in your DNS server:
+We now have an option for you to disable the PlexConnect DNS server to use your own, e.g. if you are running a server operating system. Please edit the following line to show 'False' and setup the necessary routing for trailers.apple.com in your DNS server:
 
 enable_dnsserver = True
 
