@@ -15,9 +15,10 @@ The Windows guide should be suitable to use for XP, Vista, 7 and 8.
 
 2. Go to Windows Firewall and create a new 'Inbound Rule' for python.exe to allow it access to the internet. 
 
+### **Linux (generic)**
+One of our users posted a very good guide [here](http://forums.plexapp.com/index.php/topic/71220-linux-install-for-plex-connect/?hl=linux).
 
-### **Ubuntu**
-Follow the [os x guide](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide). If running the client version of Ubuntu you must disable dnsmasq.
+NB If running the client version of Ubuntu you must disable dnsmasq or configure PlexConnect to use this instead.
 
 
 ### **3rd party end user guides/packages**
