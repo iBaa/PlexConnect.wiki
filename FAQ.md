@@ -48,8 +48,8 @@ We believe, from user testing and feedback, this now works.
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 Yes (but you may have to specify which PMS to use (see advanced settings guide). You may also need to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
 
-* **I miss being able to use the ATV's trailers application:**
-You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect).
+* **I miss being able to use the ATV's trailers application/Can I use PlexConnect with on of the other ATV apps?:**
+You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect). PlexConnect is only designed to reuse the trailers app for a number of reasons, e.g. it supports the playback of iTunes DRM'ed files.
 
 * **Can i use the iOS/Android Plex client to control PlexConnect?:**
 No.
