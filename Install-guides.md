@@ -30,7 +30,7 @@ NB If running the client version of Ubuntu you must disable dnsmasq or configure
 * **Tomato router DNS/HTTP redirects** - A guide on how to configure your Linux-based Tomato router to do both DNS and HTTP interception resulting in zero-configuration on the ATV and ability to forward requests to PlexConnnect running on any IP/port combination can be found [here](http://forums.plexapp.com/index.php/topic/70767-using-dnsmasqiptables-to-redirect-dnshttp-traffic-on-tomato/). Also see how to edit the new advanced settings [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting).
 
 
-* **Synology NAS devices** - Use [this guide (including working SPK)](http://forums.plexapp.com/index.php/topic/72356-plexconnect-on-synology/). NB do not use the SPK on the Synology site as it is out of date ad does not work for a lot of users (we will try and get it replaced with the working one).
+* **Synology NAS devices** - Use [this guide (including working SPK)](http://forums.plexapp.com/index.php/topic/72356-plexconnect-on-synology/). NB do not use the SPK on the Synology site as it is out of date and does not work for a lot of users (we will try and get it replaced with the working one).
 
 
 * **ReadyNAS NAS devices** - An guide on how to install can be found [here]
