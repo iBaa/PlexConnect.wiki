@@ -35,8 +35,7 @@ NB If running the client version of Ubuntu you must disable dnsmasq or configure
 * **QNAP NAS devices** - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
 
-* **Synology NAS devices - A PlexConnect spk for Synology was released** [here]
-(http://synology.mdevries.org/spkrepo/packages) but it does not appear to be working for most users. User "ceeekay" has posted a working [how to](http://forums.plexapp.com/index.php/topic/70340-plexconnect-spk-for-synology-released/?p=408970) in the forum.
+* **Synology NAS devices - Use [this guide (including working SPK)](http://forums.plexapp.com/index.php/topic/72356-plexconnect-on-synology/). NB do not use the SPK on the Synology site as it is out of date ad does not work for a lot of users (we will try and get it replaced with the working one).
 
 
 ### **Advanced settings**
