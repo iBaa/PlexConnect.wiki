@@ -21,7 +21,7 @@ The basic idea is, to:
 * DNSServer.py - This is a small DNS server (hence the name) that is now called whenever aTV needs to resolve an internet address. To hijack the trailer App, we will intercept and re-route all queries to trailers.apple.com. Every other query will be forwarded to the next, your original DNS.
 * WebServer.py - This script provides the directory content of "assets" to aTV. Additionally it will forward aTV's directory requests to PMS and provide a aTV compatible XML back. Every media (video, thumbnails...) is URL-wise connected to PMS, so aTV directly accesses the Plex database.
 * XMLConverter.py This script contains the XML adaption from Plex Media Server's response to valid aTV XML files.
-* Settings.py - Basic settings collection. This should be the only file to modify.
+* Settings.cfg - Configuration file. This should be the only file a user modifies, if any.
 
 ### Disclaimer
 The software is provided as is. It might work as expected - or not. Just don't blame us.
