@@ -10,9 +10,9 @@
 
 * The device and operating system (including version number) that the Plex media server (PMS) is installed on:
 
-* The local IP address of the device that the Plex media server (PMS) is installed on:
+* The Plex media server (PMS) version number you are running (**do not put 'latest'**):
 
-* Where your media is stored (e.g. internal drive):
+* The local IP address of the device that the Plex media server (PMS) is installed on:
 
 * The PlexConnect version number. If using Github source then a time and date of download (look at the creation date of the folder) and if you are using any testing branch e.g. the Elan/PlexInc one.
 
