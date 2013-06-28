@@ -9,8 +9,7 @@
 * Multi user support
 * Now playing support
 * Fix for TS files playback
-* Block ATV firmware updates option to
-
+* Block ATV firmware updates option (for those using PlexConnect's DNS server)
 
 ### Not yet assigned to any point release:
 * Ability to run PlexConnect as a daemon on OSX/Linux
