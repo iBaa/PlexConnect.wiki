@@ -1,1 +1,27 @@
-BEING UPDATED......
+### PlexConnect 0.2
+
+**Complete:**
+* Boost audio option
+
+**Underway:**
+* UI improvements (including 'On Deck' and 'Recently Added' shelves
+* MyPlex / shared content support
+* Multi user support
+* Now playing support
+* Fix for TS files playback
+* Block ATV firmware updates option to
+
+
+**Not yet assigned:**
+* Ability to run PlexConnect as a daemon on OSX/Linux
+* Channels working
+* Unwatched episodes badge
+* Stacked files working
+* Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
+* Application wrappers/helpers
+* Use of multiple PMS's on network (will this come with MyPLex support?)  
+* Localisations  
+* Aperture plugin working  
+* iTunes music plugin working  
+* iTunes video plugin working  
+* Music section working
