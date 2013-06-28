@@ -12,7 +12,7 @@
 * Block ATV firmware updates option to
 
 
-**Not yet assigned:**
+### Not yet assigned to any point release:
 * Ability to run PlexConnect as a daemon on OSX/Linux
 * Channels working
 * Unwatched episodes badge
