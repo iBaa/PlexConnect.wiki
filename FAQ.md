@@ -19,7 +19,7 @@ See [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-
 You need to run on port 80, as this is what the ATV expects. If you are already running a web server on port 80 then either:
 (i)   disable it 
 (ii)  change the port number you current web server is using 
-(iii) setup a virtual host and reverse proxy on your current web server
+(iii) disable the PlexConnect web server then setup a virtual host and reverse proxy on your current web server
 
 * **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
 Yes.
@@ -29,18 +29,18 @@ Firmwares 5.0-5.2.1 are supported (pre 5.0 firmwares are not supported as they d
 
 * **What is the latest version of PlexConnect and where can I download it?**
 The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
-NB the first point release has not yet been made but you can grab the [source](https://github.com/iBaa/PlexConnect/archive/XML_templates.zip) from Github.
 
 * **Are there plans for standalone application installers rather than source code?:**
-Yes, we are looking to do this for point releases.
+Yes, we are looking at the options for this.
 
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
 * **Do i need to install Python?:**
 On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some metadata issues (it will be automatically installed alongside the preinstalled default).
-If you are running Windows you will need to install [Python 2.x](http://www.python.org/download/) (minimum 2.7).
+If you are running Windows you will need to install [the series 2.x version of Python, ensuring it is 2.7+ or greater](http://www.python.org/download/).
 **NB Python 3.x is not supported.**
+
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
 We believe, from user testing and feedback, this now works.
