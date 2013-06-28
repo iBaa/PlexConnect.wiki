@@ -1,6 +1,8 @@
 ## Welcome to the PlexConnect wiki!
 
-[Overview](https://github.com/iBaa/PlexConnect/wiki/Overview)
+**NB Please keep all posting of issues to the forums unless you wish to contribute specific code changes, any other 'issues' opened on Github will be closed.**
+
+**Overview: [here](https://github.com/iBaa/PlexConnect/wiki/Overview)
 
 [Supported Apple TV devices and firmwares](https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)
 
@@ -8,22 +10,20 @@
 
 [FAQ (frequently asked questions) and known issues](https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
 
-[Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
+**Install guides: [here](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
 
-[Advanced settings](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
+**Advanced settings:** [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-[Troubleshooting common issues and error messages](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)
+Troubleshooting common issues and error messages: [here](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)
 
-[How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
+How to report an issue: [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
 
-[Releases](https://github.com/iBaa/PlexConnect/wiki/Releases)
+Releases: [here](https://github.com/iBaa/PlexConnect/wiki/Releases)
 
-[Roadmap](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
+Roadmap: [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
-[Licensing](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)
-
-**NB Please keep all chat to the forums unless you wish to contribute specific code changes, any other 'issues' opened on Github will be closed.**
+Licensing: [here](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)
 
 ## Developers Corner
 
-[XMLConverter Mini Language](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)
+XMLConverter Mini Language: [here](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)
