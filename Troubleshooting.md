@@ -18,4 +18,5 @@ You are already running a DNS server, see [here](https://github.com/iBaa/PlexCon
 # Symptons
 
 **"PlexConnect does not show the posters for your films and may error when trying to play media"**
+
 If you are running VMWare instances with certain network adaptor configurations then PlexConnect auto discovery can get  confused and bind to the wrong IP. In settings.cfg disable GDM auto discovery and hard code the PMS IP and port to resolve this issue.
