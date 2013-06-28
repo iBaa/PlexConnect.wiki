@@ -20,3 +20,11 @@ You are already running a DNS server, see [here](https://github.com/iBaa/PlexCon
 **"PlexConnect does not show the posters for your films and may error when trying to play media"**
 
 If you are running VMWare instances with certain network adaptor configurations then PlexConnect auto discovery can get  confused and bind to the wrong IP. In settings.cfg disable GDM auto discovery and hard code the PMS IP and port to resolve this issue.
+
+**You get trailers unavailable and a "XMLConverter: HTTP response error: 401 Unauthorized" error in the log**
+
+This is due to the fact that MyPlex support is not yet implemented and so it can authenticate. You need to do **one** of the following:
+
+1. Go into Plex web, turn on advanced settings, go into the MyPLex settings section and untick "Require authentication on local networks".
+1. Go to your Media Manager on the server under settings, show advance settings, network, put in the ip of your apple tv in list of networks that are allowed without auth. 
+
