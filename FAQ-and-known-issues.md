@@ -33,10 +33,13 @@ The latest point release can always be found [here](https://github.com/iBaa/Plex
 * **Are there plans for standalone application installers rather than source code?:**
 Yes, we are looking at the options for this.
 
+* **Can i run PlexConnect as a daemon (*nix) or service (windows)?**
+Official support for this is planned but until then there are some workarounds posted by users in the forums.
+
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
-* **Do i need to install Python?:**
+* **Do i need to install Python and what versions are supported?:**
 On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some metadata issues (it will be automatically installed alongside the preinstalled default).
 If you are running Windows you will need to install [the series 2.x version of Python, ensuring it is 2.7+ or greater](http://www.python.org/download/).
 **NB Python 3.x is not supported.**
@@ -47,6 +50,7 @@ We believe, from user testing and feedback, this now works.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
 Yes (but you may have to specify which PMS to use (see advanced settings guide). You may also need to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
+
 
 * **I miss being able to use the ATV's trailers application/Can I use PlexConnect with on of the other ATV apps?:**
 You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect). PlexConnect is only designed to reuse the trailers app for a number of reasons, e.g. it supports the playback of iTunes DRM'ed files.
@@ -59,8 +63,8 @@ No.
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
 Yes, just set the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first run) to your unblock service's IP.
 
-* **My ATV native applications are working much slower when i use PlexConnect:**
-Change the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first run) to your ISP's DNS server IP (it is set to Google's DNS server by default; for some users this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
+* **The other applications on my ATV are working much slower after i setup PlexConnect:**
+Change the "ip_dnsmaster" IP in the "Settings.cfg" file (this is generated on the first clean shutdown of PlexConnect) to your ISP's DNS server IP (it is set to Google's DNS server by default; for some users this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
 
 ## GUI / look&feel
 
@@ -83,10 +87,16 @@ If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Ch
 * **Why can i not have wrap around scrolling on the ATV menus:**
 This is a limitation of the ATV firmware.
 
+* **Is PlexConnect available in my language:**
+PlexConnect is currently only available in English, once the features have stabilised a bit we plan to add the ability to have other languages.
+
 ## Playback
 
 * **My videos all play back in stereo:**
-Ensure you are running a recent version of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences.
+Ensure you are running version 0.9.7.27 or greater of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences.
+
+* **I am unable to playback TS video files:**
+This is a known issue and will be fixed in version 0.2.
 
 * **Can i choose between different audio tracks?:**
 Yes, on the pre-play screen.
@@ -94,11 +104,13 @@ Yes, on the pre-play screen.
 * **Does PlexConnect support DTS audio?:**
 No because the ATV firmware does not natively support it.
 
+
 * **Can i choose between different subtitles?:**
 Yes, on the pre-play screen.
 
 * **Can i change the subtitles size?:**
 Yes, you can make them bigger or smaller in the settings screen.
+NB this only applies to subtitles that get transcoded. For those that get direct played, you will have to wait for the release of iOS 7 for control over their size.
 
 * **Can i force a certain quality for transcoded media?:**
 Yes, you change this in the settings screen on the ATV.
@@ -136,13 +148,22 @@ Once we get channels working please do not report any problems with channels unl
 * **The Aperture plugin does not work:**
 This is a known issue.
 
+* **The Photo plugin does not work on my Linux based device:**
+This is a known issue (it was only configured to work with iPhoto and Windows).
+
 * **The iTunes audio plugin does not work:**
 This is a known issue.
 
 * **The iTunes video plugin does not work:**
 This is a known issue.
 
-## MyPlex
+## Shared content
 
-* **Is MyPlex supported:**
-Not currently but we would like this to be a feature too.
+* **Is MyPlex / shared content supported?:**
+Not currently but we will be implementing support.
+
+* **Is using a PMS that is not on my LAN supported?:**
+Until MyPlex support is implemented the answer is no; there are ways to get it working if you search the forum but it will likely keep breaking if you have a dynamic IP.
+
+* **Content played back using PlexConnect does not show up in the new "now playing feature":**
+Support for this will come with the MyPlex implementation.
