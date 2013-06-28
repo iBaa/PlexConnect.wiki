@@ -6,15 +6,13 @@
 
 [Supported operating systems for application](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install)
 
-[FAQ (frequently asked questions)](https://github.com/iBaa/PlexConnect/wiki/FAQ)
+[FAQ (frequently asked questions) and known issues](https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
 
 [Install guides](https://github.com/iBaa/PlexConnect/wiki/Install-guides)
 
 [Advanced settings](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
 [Troubleshooting common issues and error messages](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)
-
-[Known issues (please read FAQ first)](https://github.com/iBaa/PlexConnect/wiki/Known-issues)
 
 [How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
 
