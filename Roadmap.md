@@ -4,9 +4,10 @@
 * UI improvements (including 'On Deck' and 'Recently Added' shelves
 * Unwatched episodes badge
 * Boost audio option
+* Fix for TS files playback
+* Removal of Music section support
 
 **Underway:**
-* Fix for TS files playback
 * MyPlex / shared content support
 * Multi user support
 * Now playing support
@@ -23,4 +24,4 @@
 * Aperture plugin working  
 * iTunes music plugin working  
 * iTunes video plugin working  
-* Music section working
+* Music section working (unknown if this will ever work)
