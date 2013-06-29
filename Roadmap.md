@@ -1,20 +1,20 @@
 ### PlexConnect 0.2
 
 **Complete:**
+* UI improvements (including 'On Deck' and 'Recently Added' shelves
+* Unwatched episodes badge
 * Boost audio option
 
 **Underway:**
-* UI improvements (including 'On Deck' and 'Recently Added' shelves
+* Fix for TS files playback
 * MyPlex / shared content support
 * Multi user support
 * Now playing support
-* Fix for TS files playback
 * Block ATV firmware updates option (for those using PlexConnect's DNS server)
 
 ### Not yet assigned to any point release:
 * Ability to run PlexConnect as a daemon on OSX/Linux
 * Channels working
-* Unwatched episodes badge
 * Stacked files working
 * Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
 * Application wrappers/helpers
