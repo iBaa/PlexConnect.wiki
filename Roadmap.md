@@ -5,6 +5,7 @@
 * Unwatched episodes badge
 * Boost audio option
 * Fix for TS files playback
+* Clock on player controls
 * Removal of Music section support
 
 **Underway:**
