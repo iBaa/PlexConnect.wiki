@@ -4,14 +4,14 @@ PlexConnect is designed to now work out of the box on most configurations; it wi
 The install guides have been updated to reflect this but there are circumstances where either users want to have more control or need to manually configure settings to prevent issues.
 This is done through editing a file named settings.cfg, which is created the first time that you run and then cleanly shutdown PlexConnect (press enter when the terminal or CMD window is focused and wait for the processes to be stopped and the command prompt to return).
 
-* Do not edit settings.cfg unless you either understand what you are doing or have been instructed to do so (although you can always trash it and a new default one will be automatically generated).
+* Do not edit Settings.cfg unless you either understand what you are doing or have been instructed to do so (although you can always trash it and a new default one will be automatically generated).
 
-* **Do not edit the settings.py file**, with the introduction of settings.cfg this file should not be edited by users any more.
+* **Do not edit the Settings.py file**, with the introduction of Settings.cfg this file should not be edited by users any more.
 
 
 ### Manual configuration of the Plex Media Server (PMS) IP and port
 
-You can change the following lines in the settings.cfg file to reflect the private IP and port of your PMS:
+You can change the following lines in the Settings.cfg file to reflect the private IP and port of your PMS:
 
 port_pms = 32400
 
