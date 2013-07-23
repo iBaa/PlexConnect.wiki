@@ -1,7 +1,7 @@
 ### PlexConnect 0.2 (requires ATV firmware 5.1+)
 
 **Complete:**
-* UI improvements (including 'On Deck' and 'Recently Added' shelves
+* UI improvements (including 'On Deck' and 'Recently Added' shelves)
 * Unwatched episodes badge
 * Boost audio option
 * Fix for TS files playback
