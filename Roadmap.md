@@ -10,12 +10,12 @@
 * Channels working (mostly)
 * Stacked files working
 * multiple PMSs on network
+* Block ATV firmware updates option (for those using PlexConnect's DNS server)
 
 **Underway:**
 * MyPlex / shared content support
 * Multi user support
 * Now playing support
-* Block ATV firmware updates option (for those using PlexConnect's DNS server)
 
 ### Not yet assigned to any point release:
 * Ability to run PlexConnect as a daemon on OSX/Linux
