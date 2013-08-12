@@ -8,6 +8,7 @@
 * Clock on player controls
 * Music section working (experimental, 2nd version)
 * Channels working (mostly)
+* iTunes video plugin working
 * Stacked files working
 * multiple PMSs on network
 * Block ATV firmware updates option (for those using PlexConnect's DNS server)
@@ -25,4 +26,3 @@
 * Localisations  
 * Aperture plugin working  
 * iTunes music plugin working  
-* iTunes video plugin working  
