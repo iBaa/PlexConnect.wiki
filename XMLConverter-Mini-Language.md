@@ -6,9 +6,10 @@
 ### Section 1: defining the source
 
 ```
-ADDXML(id:path)
+ADDXML(id:key:default)
 ```
 - load additional PMS XML as source for current aTV XML
+- `key:default` to evaluate to an PMS XML address, absolute (starting with '/') or relative.
 - can be accessed later using `@id`
 
 ```
