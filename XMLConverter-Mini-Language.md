@@ -25,6 +25,7 @@ COPY(tag:key:default:convTable)
 ```
 - copies the aTV XML subtree to match the number of occurrences of 'tag' in PMS XML.
 - optional `key:default:convTable` to en-/disable the copy process.
+- option: wrap multiple subnodes in virtual node `<__COPY__>...</__COPY__>`.
 
 ```
 CUT(key:default:convTable)
