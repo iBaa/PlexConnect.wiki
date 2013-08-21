@@ -53,10 +53,6 @@ ADDPATH(key:default)
 ```
 
 ```
-MEDIAPATH(tag)
-```
-
-```
 URL(tag)
 ```
 
