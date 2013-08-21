@@ -83,10 +83,6 @@ episodestring(key:default:key:default:key:default)
 - short for S{{EVAL(key:00::&col02d)}}E{{EVAL(key:00::&col02d)}}_{{VAL(key:default)}}
 
 ```
-getPath() - do not use. use ADDPATH() instead
-```
-
-```
 getDurationString
 ```
 
