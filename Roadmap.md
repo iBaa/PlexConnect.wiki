@@ -12,6 +12,7 @@
 * Stacked files working
 * multiple PMSs on network
 * Block ATV firmware updates option (for those using PlexConnect's DNS server)
+* Localisations
 
 **Underway:**
 * MyPlex / shared content support
@@ -23,6 +24,5 @@
 * Ability to run PlexConnect as a service on Windows
 * Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
 * Application wrappers/helpers
-* Localisations  
 * Aperture plugin working  
 * iTunes music plugin working  
