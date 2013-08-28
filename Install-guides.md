@@ -1,5 +1,11 @@
 **NB you must have a working Plex Media Server (PMS) already up and running.**
 
+### **Attention!**
+Since Apple switched from http to https requests for the trailers app (27Aug), installation got a little bit more cumbersome.
+As we are working to fix those hiccups, please refer to...
+- [Plex Forums - When Apple updates Apple TV...] (http://forums.plexapp.com/index.php/topic/79086-when-apple-updates-apple-tv) for more information.
+- [AppleTV + SSL + PlexConnect] (http://langui.sh/2013/08/27/appletv-ssl-plexconnect/) for a detailed walk through. Thanks Paul!
+
 ### **OSX**
 [**OSX and ATV (with 5.2 firmware & ethernet internet connection) installation guide**](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
 
