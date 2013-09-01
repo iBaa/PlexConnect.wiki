@@ -3,7 +3,7 @@
 ### **Attention!**
 Since Apple switched from http to https requests for the trailers app (27Aug), installation got a little bit more cumbersome.
 
-In short:
+In short...
 - you need a recent PlexConnect version - stamped later than 27.Aug
 - you need to generate a certificate for PlexConnect and aTV
 - you need to install the certificate on your aTV to make it trust your PlexConnect server
@@ -12,6 +12,8 @@ As we are working to fix those hiccups, please refer to...
 - [Plex Forums - When Apple updates Apple TV...] (http://forums.plexapp.com/index.php/topic/79086-when-apple-updates-apple-tv) for general information.
 - [Plex Forums - Windows specific instructions...] (http://forums.plexapp.com/index.php/topic/79540-windows-specific-instructions-for-creating-and-installing-the-ssl-cert/) for an installation run down on a Windows machine.
 - [AppleTV + SSL + PlexConnect] (http://langui.sh/2013/08/27/appletv-ssl-plexconnect/) for a detailed walk through the "certification process". Thanks Paul!
+
+**And, please, don't post your certificate file anywhere. It is meant to be secure, private, whatever. Don't do it. Never. No!**
 
 ### **OSX**
 [**OSX and ATV (with 5.2 firmware & ethernet internet connection) installation guide**](https://github.com/iBaa/PlexConnect/wiki/OSX-and-ATV-with-5.2-firmware-and-ethernet-internet-connection-installation-guide)
