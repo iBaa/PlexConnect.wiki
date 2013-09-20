@@ -6,7 +6,7 @@
 - 5.1 with limitation: aTV doesn't support ```<stash>``` so the PrePlayScreen is broken. Workaround: directly PLAY form movie list.
 - 5.2
 - 5.3
-- 5.4beta (beta1-3 are reported to work, beta4 has issues around trailers app)
+- 6.0
 
 ### Supported devices
 
