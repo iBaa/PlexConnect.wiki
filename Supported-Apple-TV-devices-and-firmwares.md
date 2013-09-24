@@ -1,4 +1,4 @@
-### Supported firmwares
+### Currently supported firmwares
 
 [The latest build](https://github.com/iBaa/PlexConnect/archive/master.zip) supports ATV firmwares...
 - 5.1 with limitation: aTV doesn't support ```<stash>``` so the PrePlayScreen is broken. Workaround: directly PLAY form movie list.
