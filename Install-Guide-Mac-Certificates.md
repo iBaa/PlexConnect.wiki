@@ -39,4 +39,4 @@ First, plug AC power into the AppleTV. Next, connect your AppleTV to your comput
 ### Add the Certificate to PlexConnect
 
 Place the trailers.pem file into the following folder:
-<your plexconnect install folder>/assets/certificates/trailers.pem
+&lt your plexconnect install folder &gt /assets/certificates/trailers.pem
