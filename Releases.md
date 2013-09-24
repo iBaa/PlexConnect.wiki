@@ -1,12 +1,28 @@
-### PlexConnect v0.1
+**Now working towards v0.3 - for beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+
+### [PlexConnect v0.2](https://github.com/iBaa/PlexConnect/releases/tag/v0.2)
+
+**High level changelog:**
+
+* UI improvements (including 'On Deck' and 'Recently Added' shelves)
+* Unwatched episodes badge
+* Boost audio option
+* Fix for TS files playback
+* Clock on player controls
+* Channels working (mostly)
+* iTunes video plugin working
+* Music section working (experimental, 2nd version)
+* iTunes music plugin working (experimental as above)
+* Stacked files working
+* multiple PMSs on network
+* Block ATV firmware updates option (for those using PlexConnect's DNS server)
+* Localisation with about 10 languages (thanks for the translations!)
+
+### [PlexConnect v0.1](https://github.com/iBaa/PlexConnect/releases/tag/v0.1)
 
 **Deprecated: v0.1 does not feature the SSL enhancement, that Apple forced on aTV 27Aug. This release is of no use any more...**
 
-**We are working on polishing v0.2 - in the mean time, grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
-
-
-The release can be downloaded [here](https://github.com/iBaa/PlexConnect/archive/v0.1-iOS-pre5.1.zip).
-The PlexConnect 0.1 series will be, the last release to support firmwares 5.01 and 5.02 (only one small update is planned for this to support proper resuming on these firmwares).
+The PlexConnect 0.1 series will be the last release to support firmwares 5.01 and 5.02 (only one small update is planned for this to support proper resuming on these firmwares).
 
 **High level changelog:**
 * Initial point release
@@ -41,6 +57,5 @@ The PlexConnect 0.1 series will be, the last release to support firmwares 5.01 a
 * Ability to use own DNS server
 * Ability to use own web server
 * Ability to change posters using aTV.
-
 
 
