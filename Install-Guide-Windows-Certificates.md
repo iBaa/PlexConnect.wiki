@@ -2,7 +2,7 @@ This guide is used with the permission of Paul Kehrer. See the original [blog he
 
 Apple uses both HTTP and HTTPS traffic for the official Trailers application. For PlexConnect to function we must generate and install a certificate on both the AppleTV and the PlexConnect server.
 
-This guide shows only the iPhone Configuration Utility method. This method is the only one compatible for Windows.
+This guide shows only the iPhone Configuration Utility method that is compatible with Windows.
 
 ***
 
