@@ -3,7 +3,7 @@
 2. Create Certificates and install them on the AppleTV
 3. Install PlexConnect
 
-> I'm a blockquote!
+`I'm code!`
 
 ### **Downloading, installing and configuring PlexConnect**
 
