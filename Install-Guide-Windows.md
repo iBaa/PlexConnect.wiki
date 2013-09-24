@@ -2,6 +2,7 @@
 1. Install Python
 2. Create Certificates and install them on the AppleTV
 3. Install and run PlexConnect
+4. Configure and test your AppleTV
 
 ***
 
