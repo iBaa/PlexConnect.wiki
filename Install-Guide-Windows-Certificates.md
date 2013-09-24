@@ -43,4 +43,4 @@ IMAGE HERE
 ### Add the Certificate to PlexConnect
 
 Place the trailers.pem file into the following folder:
-<your plexconnect install folder>\assets\certificates\trailers.pem
+&lt;your plexconnect install folder&gt;\assets\certificates\trailers.pem
