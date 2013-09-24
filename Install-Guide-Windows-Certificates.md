@@ -27,7 +27,7 @@ And finally run this (the word “type” is part of the command, paste this ent
 
 ### iPhone Configuration Utility
 First, double click the trailers.der file and then click "Install Certificate" to install it to your local certificate store. 
-Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.cer”. At this point you’ll have something that looks like this:
+Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.apple.com” certificate (or if you named it differently pick appropriately. At this point you’ll have something that looks like this:
 
 IMAGE HERE
 
