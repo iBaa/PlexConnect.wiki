@@ -1,1 +1,46 @@
-Placeholder
+This guide is used with the permission of Paul Kehrer. See the original [blog here] (http://langui.sh/2013/08/27/appletv-ssl-plexconnect/).
+
+Apple uses both HTTP and HTTPS traffic for the official Trailers application. For PlexConnect to function we must generate and install a certificate on both the AppleTV and the PlexConnect server.
+
+This guide shows only the iPhone Configuration Utility method. To see the Apple Configurator method follow the link to the original blog above.
+
+***
+
+### Download and install the iPhone Configuration Utility
+[iPhone configuration Utility for Windows 3.6.2] (http://support.apple.com/kb/DL1466)
+
+### Create the Certificate
+Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html). Then run the following commands in a cmd prompt window. This will work with a default OpenSSL win32 install, but you need to run cmd with administrator privileges (right click run as administrator):
+`C:\OpenSSL-Win32\bin\openssl.exe req -new -nodes -newkey rsa:2048 -out C:\trailers.pem -keyout C:\trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com" -config C:\OpenSSL-Win32\bin\openssl.cfg
+`
+Next run this:
+`C:\OpenSSL-Win32\bin\openssl.exe x509 -in C:\trailers.pem -outform der -out C:\trailers.der
+`
+
+And finally run this (the word “type” is part of the command, paste this entire command into your cmd prompt)
+`type C:\trailers.key >> C:\trailers.pem
+`
+
+3 files should now be in the root of your C: drive (trailers.pem, trailers.key, and trailers.der). We’ll be using them shortly.
+
+***
+
+### iPhone Configuration Utility
+First, double click the trailers.der file and install it to your local certificate store. 
+Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.cer”. At this point you’ll have something that looks like this:
+
+IMAGE HERE
+
+***
+
+### Install the profile on the AppleTV
+First, plug AC power into the AppleTV. Next, connect your AppleTV to your computer using the microUSB cable. You must have the AppleTV plugged into power when you do this or else it will enter recovery mode. Once it sees the device click on it on the left, then click the Configuration Profiles tab, and finally click install next to the configuration profile you want to install.
+
+IMAGE HERE
+
+***
+
+### Add the Certificate to PlexConnect
+
+Place the trailers.pem file into the following folder:
+<your plexconnect install folder>\assets\certificates\trailers.pem
