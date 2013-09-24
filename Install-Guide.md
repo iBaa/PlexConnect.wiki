@@ -17,5 +17,6 @@ Find your guide below...
 ***
 
 ### Advanced Options
+Extra features
 - Stuff
 - More cool stuff
