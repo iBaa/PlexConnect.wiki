@@ -11,12 +11,12 @@ This guide shows only the iPhone Configuration Utility method. To see the Apple 
 
 ### Create the Certificate
 Open a terminal window (Terminal.app on Mac) and run the following command
-`openssl req -new -nodes -newkey rsa:2048 -out ~/Desktop/trailers.pem -keyout ~/Desktop/trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com"
-`
+> openssl req -new -nodes -newkey rsa:2048 -out ~/Desktop/trailers.pem -keyout ~/Desktop/trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com"
+
 
 This will create two files on your desktop: trailers.key and trailers.pem. Next run this:
-`openssl x509 -in ~/Desktop/trailers.pem -outform der -out ~/Desktop/trailers.cer && cat ~/Desktop/trailers.key >> ~/Desktop/trailers.pem
-`
+> openssl x509 -in ~/Desktop/trailers.pem -outform der -out ~/Desktop/trailers.cer && cat ~/Desktop/trailers.key >> ~/Desktop/trailers.pem
+
 
 3 files should now be on your desktop (trailers.pem, trailers.key, and trailers.cer). We’ll be using them shortly.
 
@@ -39,4 +39,4 @@ First, plug AC power into the AppleTV. Next, connect your AppleTV to your comput
 ### Add the Certificate to PlexConnect
 
 Place the trailers.pem file into the following folder:
-&lt; your plexconnect install folder &gt; /assets/certificates/trailers.pem
+> &lt;your plexconnect install folder&gt; /assets/certificates/trailers.pem
