@@ -11,7 +11,7 @@
 1. Download Python 2.7.X Windows Installer [here](http://www.python.org/download/) and install it.
 **NOTE:** Python 2.7 is the minimum version. PlexConnect will not work with Python 3.X.X. Please ensure the correct version is installed.
 
-2. Generate the SSL Certificates by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates)
+2. Generate the SSL Certificates by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
 
 3. Extract the PlexConnect archive you downloaded from the [Preflight Checklist] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide).
 
