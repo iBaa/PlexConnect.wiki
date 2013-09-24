@@ -1,19 +1,7 @@
-### PlexConnect 0.2 (requires ATV firmware 5.1+)
+### PlexConnect 0.3
 
 **Complete:**
-* UI improvements (including 'On Deck' and 'Recently Added' shelves)
-* Unwatched episodes badge
-* Boost audio option
-* Fix for TS files playback
-* Clock on player controls
-* Music section working (experimental, 2nd version)
-* Channels working (mostly)
-* iTunes video plugin working
-* iTunes music plugin working
-* Stacked files working
-* multiple PMSs on network
-* Block ATV firmware updates option (for those using PlexConnect's DNS server)
-* Localisations
+* well. no.
 
 **Underway:**
 * MyPlex / shared content support
