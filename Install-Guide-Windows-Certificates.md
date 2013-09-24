@@ -10,7 +10,7 @@ This guide shows only the iPhone Configuration Utility method. This method is th
 [iPhone configuration Utility for Windows 3.6.2] (http://support.apple.com/kb/DL1466)
 
 ### Create the Certificate
-Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html). Then run the following commands in a cmd prompt window. This will work with a default OpenSSL win32 install, but you need to run cmd with administrator privileges (right click run as administrator):
+Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (Choose the Win32 Light version). Then run the following commands in a cmd prompt window. This will work with a default OpenSSL win32 install, but you need to run cmd with administrator privileges (right click run as administrator):
 `C:\OpenSSL-Win32\bin\openssl.exe req -new -nodes -newkey rsa:2048 -out C:\trailers.pem -keyout C:\trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com" -config C:\OpenSSL-Win32\bin\openssl.cfg
 `
 Next run this:
