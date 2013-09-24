@@ -8,5 +8,5 @@ Before you begin...
 ### Installation Guides
 Find your guide below...
 - Windows
-- Mac 
+- [Mac] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac) 
 - Linux
