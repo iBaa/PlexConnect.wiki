@@ -7,7 +7,6 @@ Before you begin...
 
 ***
 
-
 ### Installation Guides
 Find your guide below...
 - [Windows] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
