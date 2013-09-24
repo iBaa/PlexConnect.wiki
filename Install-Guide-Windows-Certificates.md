@@ -27,14 +27,14 @@ And finally run this (the word “type” is part of the command, paste this ent
 
 ### iPhone Configuration Utility
 First, double click the trailers.der file and then click "Install Certificate" to install it to your local certificate store. 
-Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.apple.com” certificate (or if you named it differently pick appropriately. At this point you’ll have something that looks like this:
+Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.apple.com” certificate (or if you named it differently pick appropriately. At this point you’ll have something that looks like this (Mac images shown, workflow is identical):
 
 ![iPhone Configuration Utility](https://f.cloud.github.com/assets/5504298/1203908/5f874e24-255b-11e3-9fc5-c22627f67bf7.png)
 
 ***
 
 ### Install the profile on the AppleTV
-First, plug AC power into the AppleTV. Next, connect your AppleTV to your computer using the microUSB cable. You must have the AppleTV plugged into power when you do this or else it will enter recovery mode. Once it sees the device click on it on the left, then click the Configuration Profiles tab, and finally click install next to the configuration profile you want to install.
+First, plug AC power into the AppleTV. Next, connect your AppleTV to your computer using the microUSB cable. You must have the AppleTV plugged into power when you do this or else it will enter recovery mode. Once it sees the device click on it on the left, then click the Configuration Profiles tab, and finally click install next to the configuration profile you want to install. (Mac images shown, workflow is identical)
 
 ![iPhone Configuration Utility](https://f.cloud.github.com/assets/5504298/1203907/5f81b3ba-255b-11e3-992e-0cc74e47009d.png)
 
