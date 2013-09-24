@@ -44,3 +44,5 @@ First, plug AC power into the AppleTV. Next, connect your AppleTV to your comput
 
 Place the trailers.pem file into the following folder:
 > &lt;your plexconnect install folder&gt;\assets\certificates\trailers.pem
+
+[Return to the Windows Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
