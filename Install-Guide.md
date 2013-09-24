@@ -7,6 +7,11 @@ Before you begin...
 
 ### Installation Guides
 Find your guide below...
-- Windows
+- [Windows] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
 - [Mac] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac) 
-- Linux
+- [Linux] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Linux)
+- Additional Guides and Reference
+
+### Advanced Options
+- Stuff
+- More cool stuff
