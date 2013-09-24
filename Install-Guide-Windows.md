@@ -20,11 +20,12 @@
 
 5. Follow the AppleTV configuration guide to complete the installation.
 
-
-
 ***
 
+### Troubleshooting
+
 INCOMPLETE**
+
 If you are running a firewall (Windows or otherwise) ensure that you create a rule for python.exe
 
 1. PlexConnect 0.1 can be downloaded from [here](https://github.com/iBaa/PlexConnect/archive/v0.1-iOS-pre5.1.zip). If you want to live life on the bleeding edge and have aTV firmware 5.1 or newer you can download the latest zip from Github [here](https://github.com/iBaa/PlexConnect/archive/master.zip).
