@@ -16,7 +16,7 @@ Find your guide below...
 
 ***
 
-### Advanced Options
-Extra features
-- Stuff
-- More cool stuff
+### Troubleshooting
+Common issues...
+- Ah crap
+- Stuff ain't working!
