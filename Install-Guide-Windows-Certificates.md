@@ -10,7 +10,7 @@ This guide shows only the iPhone Configuration Utility method. This method is th
 [iPhone configuration Utility for Windows 3.6.2] (http://support.apple.com/kb/DL1466)
 
 ### Create the Certificate
-Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (Choose the Win32 Light version). Then run the following commands in a cmd prompt window. This will work with a default OpenSSL win32 install, but you need to run cmd with administrator privileges (right click run as administrator):
+Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (choose the Win32 Light version). Then run the following commands in a cmd prompt window. This will work with a default OpenSSL win32 install, but you need to run cmd with administrator privileges (right click run as administrator):
 > C:\OpenSSL-Win32\bin\openssl.exe req -new -nodes -newkey rsa:2048 -out C:\trailers.pem -keyout C:\trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com" -config C:\OpenSSL-Win32\bin\openssl.cfg
 
 Next run this:
@@ -26,7 +26,7 @@ And finally run this (the word “type” is part of the command, paste this ent
 ***
 
 ### iPhone Configuration Utility
-First, double click the trailers.der file and install it to your local certificate store. 
+First, double click the trailers.der file and then click "Install Certificate" to install it to your local certificate store. 
 Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.cer”. At this point you’ll have something that looks like this:
 
 IMAGE HERE
