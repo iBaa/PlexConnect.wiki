@@ -1,3 +1,4 @@
+![Mac](https://f.cloud.github.com/assets/5504298/1209642/be6264be-25ed-11e3-8ec5-d111547a50b3.png)
 ### Overview
 1. Extract PlexConnect
 2. Create Certificates and install them on the AppleTV and PlexConnect server
