@@ -10,15 +10,15 @@
 
 ### Guide
 
-1. Download Python 2.7.X Windows Installer [here](http://www.python.org/download/) and install it.
+1. **Download Python** 2.7.X Windows Installer [here](http://www.python.org/download/) and install it.
 
    **NOTE:** Python 2.7 is the minimum version. PlexConnect will not work with Python 3.X.X. Please ensure the correct version is installed.
 
-2. Extract the PlexConnect archive you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting it to "C:\Program Files" or "C:\Program Files (x86)" on x64 systems.
+2. **Extract the PlexConnect archive** you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting it to "C:\Program Files" or "C:\Program Files (x86)" on x64 systems.
 
-3. Generate the SSL Certificates by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
+3. **Generate the SSL Certificates** by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
 
-4. Run PlexConnect by double-clicking "PlexConnect.py" from your installed folder.
+4. **Run PlexConnect** by double-clicking "PlexConnect.py" from your installed folder.
    Upon first run, Windows will prompt you for firewall exceptions - Click "Allow Access"
 
    ![Windows Firewall](https://f.cloud.github.com/assets/5504298/1209554/ff6cbd30-25eb-11e3-93ce-a839ea124879.png)
@@ -31,7 +31,7 @@
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-5. Configure the AppleTV for PlexConnect
+5. **Configure the AppleTV** for PlexConnect
 
    ![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
 
