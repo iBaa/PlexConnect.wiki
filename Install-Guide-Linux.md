@@ -15,7 +15,7 @@
    Use the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
 
 3. Run PlexConnect by first opening a terminal window, cd to your install path, then type the following: 
-> sudo .PlexConnect.py
+> sudo ./PlexConnect.py
 
    Provide your Administrator password to complete PlexConnect startup.
 
