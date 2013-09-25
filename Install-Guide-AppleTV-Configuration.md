@@ -1,1 +1,9 @@
-This is where setting the DNS stuff on the ATV will be placed
+Now that PlexConnect is started and running it's time to complete the installation by configuring the AppleTV.
+
+### Ethernet Configuration
+1. Select Settings
+2. 
+
+### Wifi Configuration
+1. Select Settings
+2. 
