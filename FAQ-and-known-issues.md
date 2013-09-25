@@ -25,7 +25,7 @@ No. You need to run on port 80, as this is what the ATV sends its request data o
 Yes.
 
 * **What ATV firmwares do you support (and why not pre 5.0)?:**
-Firmwares 5.0-5.2.1 are supported (pre 5.0 firmwares are not supported as they do not have a dedicated 'Trailers' application). 
+[See the official support page] (https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)
 
 * **What is the latest version of PlexConnect and where can I download it?**
 The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
