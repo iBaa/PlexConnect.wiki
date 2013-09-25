@@ -14,7 +14,7 @@
 
 * **FAQ (frequently asked questions) and known issues:** [here](https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
 
-* **Install guides:** [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
+* **Install Guide:** [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
 
 * **Advanced settings:** [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
