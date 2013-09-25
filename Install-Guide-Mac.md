@@ -27,3 +27,7 @@
 ***
 
 ### Troubleshooting
+Common Errors
+
+***
+[Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
