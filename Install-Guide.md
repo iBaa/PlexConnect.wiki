@@ -20,5 +20,6 @@ Find your guide below...
 
 ### Troubleshooting
 Common issues...
-- Ah crap
-- Stuff ain't working!
+- [Port ### already in use] (https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use)
+- [Failed to access certificate] (dead.link)
+- [PlexGDM - no PMS found] (dead.link)
