@@ -5,8 +5,8 @@ Now that PlexConnect is started and running it's time to complete the installati
 
 ### Ethernet Configuration
 1. Select Settings
-2. 
+2. General
 
 ### Wifi Configuration
 1. Select Settings
-2. 
+2. General
