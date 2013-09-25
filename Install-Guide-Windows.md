@@ -10,7 +10,8 @@
 ### Guide
 
 1. Download Python 2.7.X Windows Installer [here](http://www.python.org/download/) and install it.
-**NOTE:** Python 2.7 is the minimum version. PlexConnect will not work with Python 3.X.X. Please ensure the correct version is installed.
+
+   **NOTE:** Python 2.7 is the minimum version. PlexConnect will not work with Python 3.X.X. Please ensure the correct version is installed.
 
 2. Extract the PlexConnect archive you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting it to "C:\Program Files" or "C:\Program Files (x86)" on x64 systems.
 
