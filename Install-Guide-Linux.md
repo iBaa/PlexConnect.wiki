@@ -27,6 +27,7 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
    You can now minimize the Terminal window.
 
 4. Configure the AppleTV for PlexConnect
+
    -[AppleTV Ethernet Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet)
 
    -[AppleTV Wi-Fi Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
