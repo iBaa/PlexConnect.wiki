@@ -27,6 +27,10 @@
 
    ![Windows PlexConnect](https://f.cloud.github.com/assets/5504298/1209555/ff72bbea-25eb-11e3-9085-5ed1b1fad265.png)
 
+   You can now minimize the CMD window.
+
+   For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
+
 5. Configure the AppleTV for PlexConnect
 
    ![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
