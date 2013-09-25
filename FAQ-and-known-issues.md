@@ -93,7 +93,7 @@ PlexConnect is currently only available in English, once the features have stabi
 ## Playback
 
 * **My videos all play back in stereo:**
-Ensure you are running version 0.9.7.27 or greater of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences.
+Ensure you are running version 0.9.7.27 or greater of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences. Also ensure Dolby Digital is set to "On" rather than "Auto" in your AppleTV settings menu.
 
 * **I am unable to playback TS video files:**
 This is a known issue and will be fixed in version 0.2.
