@@ -6,10 +6,13 @@ Now that PlexConnect is started and running it's time to complete the installati
 ### Ethernet Configuration
 1. Choose **Settings > General > Network > Ethernet**
    ![EthernetSettings](https://f.cloud.github.com/assets/5504298/1212705/f6fea948-261c-11e3-9e2a-a7dccaed1067.png)
+
 2. Change the DNS setting from **"Automatic" to "Manual".**
    ![EthernetDNS](https://f.cloud.github.com/assets/5504298/1212709/f70926b6-261c-11e3-96bf-fc603abc0026.png)
+
 3. Enter the **IP of your PlexConnect server** as the DNS.
    ![DNSIP](https://f.cloud.github.com/assets/5504298/1212708/f702d05e-261c-11e3-8f8d-0da04399c623.png)
+
 4. Open **Trailers** and confirm your Plex library displays
    
    ![Trailers](https://f.cloud.github.com/assets/5504298/1212813/ab9d7306-261e-11e3-84cf-fff857536f61.png)
