@@ -1,3 +1,4 @@
+![Win](https://f.cloud.github.com/assets/5504298/1209640/be5c06c8-25ed-11e3-85a4-5e577f2c4fd6.png)
 ### Overview
 1. Install Python 2.7.X
 2. Extract and run PlexConnect
