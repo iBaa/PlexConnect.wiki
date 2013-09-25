@@ -1,4 +1,4 @@
-Try changing the files below and let us know the results:
+On Jailbroken AppleTVs you can change the default Trailers application icon and name. 
 
 Icon: ./System/Library/PrivateFrameworks/AppleTV.framework/movie-trailers@720.png
  
