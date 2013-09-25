@@ -18,7 +18,7 @@
 
 4. Run PlexConnect by double-clicking "PlexConnect.py" from your installed folder.
 
-5. Follow the AppleTV configuration guide to complete the installation.
+5. Follow the [AppleTV configuration guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Configuration) to complete the installation.
 
 ***
 
