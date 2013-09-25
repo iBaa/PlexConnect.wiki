@@ -1,1 +1,34 @@
 ![Linux](https://f.cloud.github.com/assets/5504298/1209641/be5c9304-25ed-11e3-9a6b-fa397d523dc7.png)
+### Overview
+1. Extract PlexConnect
+2. Create Certificates and install them on the AppleTV and PlexConnect server
+3. Run PlexConnect
+4. Configure and test your AppleTV
+
+***
+
+### Guide
+
+1. Extract the PlexConnect archive you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). Place the folder in a location of your choosing.
+
+2. Generate the SSL Certificates. Certificates can be generated on the Linux host but you must use a Mac or Windows guide to actually install the certificate on the AppleTV as there is no Linux tools available.  
+   Use the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
+
+3. Run PlexConnect by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
+> sudo "/Applications/PlexConnect-master/PlexConnect.py"
+
+   Provide your Administrator password to complete PlexConnect startup.
+
+   You should now see messages like these in the terminal window:
+![PlexConnect Terminal](https://f.cloud.github.com/assets/5504298/1209300/0e290d66-25e6-11e3-9aa4-5cb8809e3958.png)
+   You can now minimize the Terminal window.
+
+4. Follow the [AppleTV configuration guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Configuration) to complete the installation.
+
+***
+
+### Troubleshooting
+Common Errors
+
+***
+[Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
