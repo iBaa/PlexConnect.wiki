@@ -14,6 +14,8 @@ Now that PlexConnect is started and running it's time to complete the installati
    
    ![Trailers](https://f.cloud.github.com/assets/5504298/1212813/ab9d7306-261e-11e3-84cf-fff857536f61.png)
 
+***
+
 ### Wifi Configuration
 1. Choose **Settings > General > Network > Wi-Fi. Then Choose your Wi-Fi network Name**
    ![WifiSettings](https://f.cloud.github.com/assets/5504298/1212707/f6ff1694-261c-11e3-9a3f-329361501594.png)   
@@ -24,3 +26,6 @@ Now that PlexConnect is started and running it's time to complete the installati
 4. Open **Trailers** and confirm your Plex library displays
    
    ![Trailers](https://f.cloud.github.com/assets/5504298/1212813/ab9d7306-261e-11e3-84cf-fff857536f61.png)
+
+***
+[Return to Home] (https://github.com/iBaa/PlexConnect/wiki)
