@@ -9,6 +9,8 @@ This guide shows only the iPhone Configuration Utility method. To see the Apple 
 ### Download and install the iPhone Configuration Utility
 [iPhone configuration Utility for Mac 3.5] (http://support.apple.com/kb/DL1465)
 
+***
+
 ### Create the Certificate
 Open a terminal window (Terminal.app on Mac) and run the following command
 > openssl req -new -nodes -newkey rsa:2048 -out ~/Desktop/trailers.pem -keyout ~/Desktop/trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com"
