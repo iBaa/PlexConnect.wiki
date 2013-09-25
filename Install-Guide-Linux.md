@@ -30,8 +30,4 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 
 ***
 
-### Troubleshooting
-Common Errors
-
-***
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
