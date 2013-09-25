@@ -9,11 +9,11 @@
 
 ### Guide
 
-1. Extract the PlexConnect archive you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting the folder, then dragging the extracted folder to "Applications".
+1. **Extract the PlexConnect archive** you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting the folder, then dragging the extracted folder to "Applications".
 
-2. Generate the SSL Certificates by following the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
+2. **Generate the SSL Certificates** by following the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
-3. Run PlexConnect by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
+3. **Run PlexConnect** by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
 > sudo "/Applications/PlexConnect-master/PlexConnect.py"
 
    Provide your Administrator password to complete PlexConnect startup.
@@ -24,7 +24,7 @@
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-4. Configure the AppleTV for PlexConnect
+4. **Configure the AppleTV** for PlexConnect
 
    ![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
 
