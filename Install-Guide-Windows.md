@@ -27,7 +27,11 @@
 
    ![Windows PlexConnect](https://f.cloud.github.com/assets/5504298/1209555/ff72bbea-25eb-11e3-9085-5ed1b1fad265.png)
 
-5. Follow the [AppleTV configuration guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Configuration) to complete the installation.
+5. Configure the AppleTV for PlexConnect
+
+   -[AppleTV Ethernet Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet)
+
+   -[AppleTV Wi-Fi Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
 
 ***
 
