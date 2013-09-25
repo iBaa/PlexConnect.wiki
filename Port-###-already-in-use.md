@@ -31,3 +31,7 @@ A program is already using port 80, you either need to **disable it** or **chang
 
 ### Port 443
 A process is bound to port 443. You need to find the process disable it.
+
+***
+
+[Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
