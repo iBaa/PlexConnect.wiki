@@ -12,7 +12,7 @@
 
 2. Generate the SSL Certificates by following the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
-3. Run PlexConnect by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following:
+3. Run PlexConnect by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: (You'll need to provide your Administrator password)
 > sudo "/Applications/PlexConnect-master/PlexConnect.py"
 
 You should now see messages like these in the terminal window:
