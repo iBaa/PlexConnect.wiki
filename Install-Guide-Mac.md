@@ -20,6 +20,8 @@ Provide your Administrator password to complete PlexConnect startup.
 You should now see messages like these in the terminal window:
 ![PlexConnect Terminal](https://f.cloud.github.com/assets/5504298/1209300/0e290d66-25e6-11e3-9aa4-5cb8809e3958.png)
 
+You can now minimize the Terminal window.
+
 4. Follow the [AppleTV configuration guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Configuration) to complete the installation.
 
 ***
