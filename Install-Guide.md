@@ -19,7 +19,16 @@ Find your guide below...
 ***
 
 ### Troubleshooting
+FAQ and known issues...
+- [Frequently Asked Questions] (https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
+
 Common issues...
 - [Port ### already in use] (https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use)
 - [Failed to access certificate] (dead.link)
 - [PlexGDM - no PMS found] (dead.link)
+
+Submitting issues...
+- [Report an issue] (https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
+
+Community help...
+- [The PlexConnect forum] (http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/)
