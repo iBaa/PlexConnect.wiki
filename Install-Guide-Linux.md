@@ -24,6 +24,8 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 
    You should now see messages like these in the terminal window: (Mac images shown, Linux will be similar)
 ![PlexConnect Terminal](https://f.cloud.github.com/assets/5504298/1209300/0e290d66-25e6-11e3-9aa4-5cb8809e3958.png)
+   Write down the **IP_Self: ###.###.###.###** address as you will need it for the next step.
+   
    You can now minimize the Terminal window.
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
