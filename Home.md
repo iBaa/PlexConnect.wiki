@@ -15,8 +15,6 @@
 * **[Troubleshooting common issues and error messages](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)**
 * **[How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)** 
 
-> **NOTE** Issue reporting is for code changes. For general help issues please use the [PlexConnect forum] (http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/)
-
 ### Developers
 * **[XMLConverter Mini Language Reference](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)**
 * **[Roadmap](https://github.com/iBaa/PlexConnect/wiki/Roadmap)**
