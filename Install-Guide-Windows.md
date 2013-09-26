@@ -26,6 +26,7 @@
    You should now see messages like these in the CMD window: 
 
    ![Windows PlexConnect](https://f.cloud.github.com/assets/5504298/1209555/ff72bbea-25eb-11e3-9085-5ed1b1fad265.png)
+   
    Write down the **IP_Self: ###.###.###.###** address as you will need it for the next step.
    
    You can now minimize the CMD window.
