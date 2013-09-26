@@ -1,29 +1,23 @@
-## Welcome to the PlexConnect wiki!
+![PlexConnect](https://f.cloud.github.com/assets/5504298/1217734/a2c3d316-26ae-11e3-9b52-9277847e2b0d.png)
 
-**NB Please keep all posting of issues to the forums unless you wish to contribute specific code changes, any other 'issues' opened on Github will be closed.**
+### Documentation
+* **[Overview](https://github.com/iBaa/PlexConnect/wiki/Overview)**
+* **[Release Notes](https://github.com/iBaa/PlexConnect/wiki/Releases)** 
 
-* **Overview:** [here](https://github.com/iBaa/PlexConnect/wiki/Overview)
+### Installation
+* **[Install Guide](https://github.com/iBaa/PlexConnect/wiki/Install-Guide)** 
+* **[Supported Apple TV devices and firmwares](https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)**
+* **[Supported operating systems](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install)**
+* **[Advanced settings](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)**
 
-* **Supported Apple TV devices and firmwares:** [here](https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)
+### Troubleshooting
+* **[FAQ & known issues](https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)**
+* **[Troubleshooting common issues and error messages](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)**
+* **[How to report an issue](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)** 
 
-* **Supported operating systems for application:** [here](https://github.com/iBaa/PlexConnect/wiki/Supported-operating-systems-for-application-install)
+> **NOTE** Issue reporting is for code changes. For general help issues please use the [PlexConnect forum] (http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/)
 
-* **How to report an issue:** [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
-
-* **Releases:** [here](https://github.com/iBaa/PlexConnect/wiki/Releases)
-
-* **FAQ (frequently asked questions) and known issues:** [here](https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
-
-* **Install Guide:** [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
-
-* **Advanced settings:** [here](https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
-
-* **Troubleshooting common issues and error messages:** [here](https://github.com/iBaa/PlexConnect/wiki/Troubleshooting)
-
-* **Roadmap:** [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
-
-* **Licensing:** [here](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)
-
-## Developers Corner
-
-XMLConverter Mini Language: [here](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)
+### Developers
+* **[XMLConverter Mini Language Reference](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)**
+* **[Roadmap](https://github.com/iBaa/PlexConnect/wiki/Roadmap)**
+* **[License](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)**
