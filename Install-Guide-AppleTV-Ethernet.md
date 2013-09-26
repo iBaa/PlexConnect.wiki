@@ -10,7 +10,12 @@ Now that PlexConnect is started and running it's time to complete the installati
 2. Change the DNS setting from **"Automatic" to "Manual".**
    ![EthernetDNS](https://f.cloud.github.com/assets/5504298/1212709/f70926b6-261c-11e3-96bf-fc603abc0026.png)
 
-3. Enter the **IP of your PlexConnect server** as the DNS.
+3. Enter the **IP of your PlexConnect server** as the DNS. 
+  - Find your PlexConnect IP from the terminal/CMD window.
+   
+   ![SelfIP](https://f.cloud.github.com/assets/5504298/1218082/f3cc6fe2-26b4-11e3-9ab9-a8c475614992.png)
+   - Then set the AppleTV's DNS to the PlexConnect IP.
+   
    ![DNSIP](https://f.cloud.github.com/assets/5504298/1212708/f702d05e-261c-11e3-8f8d-0da04399c623.png)
 
 4. Open **Trailers** and confirm your Plex library displays
