@@ -50,3 +50,5 @@ Place the trailers.pem file into the following folder:
 ***
 
 [Return to the Mac Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac)
+
+© 2013 PlexConnect Team
