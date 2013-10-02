@@ -24,3 +24,5 @@ Now that PlexConnect is started and running it's time to complete the installati
 
 ***
 [Return to Home] (https://github.com/iBaa/PlexConnect/wiki)
+
+© 2013 PlexConnect Team
