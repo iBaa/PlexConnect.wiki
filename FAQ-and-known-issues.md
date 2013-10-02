@@ -166,3 +166,5 @@ Until MyPlex support is implemented the answer is no; there are ways to get it w
 
 * **Content played back using PlexConnect does not show up in the new "now playing feature":**
 Support for this will come with the MyPlex implementation.
+
+© 2013 PlexConnect Team
