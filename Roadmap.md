@@ -14,3 +14,5 @@
 * Multiple versions of same movie/episode present present a dialogue and ask the user which they wish to play
 * Application wrappers/helpers
 * Aperture plugin working
+
+© 2013 PlexConnect Team
