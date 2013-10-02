@@ -28,3 +28,4 @@ This is due to the fact that MyPlex support is not yet implemented and so it can
 1. Go into Plex web, turn on advanced settings, go into the MyPLex settings section and untick "Require authentication on local networks".
 1. Go to your Media Manager on the server under settings, show advance settings, network, put in the ip of your apple tv in list of networks that are allowed without auth. 
 
+© 2013 PlexConnect Team
