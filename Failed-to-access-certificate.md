@@ -10,3 +10,5 @@ Check to see if the trailers.pem file is in the correct path
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
+
+© 2013 PlexConnect Team
