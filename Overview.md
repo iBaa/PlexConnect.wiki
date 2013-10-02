@@ -25,3 +25,5 @@ The basic idea is, to:
 
 ### Disclaimer
 The software is provided as is. It might work as expected - or not. Just don't blame us.
+
+© 2013 PlexConnect Team
