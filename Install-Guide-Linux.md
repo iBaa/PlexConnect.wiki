@@ -41,3 +41,5 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
+
+© 2013 PlexConnect Team
