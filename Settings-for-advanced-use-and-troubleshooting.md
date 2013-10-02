@@ -74,3 +74,5 @@ Modify the logging behavior with - increase logging depth or change the path to 
 loglevel = Normal
 
 logpath = .
+
+© 2013 PlexConnect Team
