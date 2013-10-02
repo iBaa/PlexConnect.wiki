@@ -54,3 +54,5 @@ Place the trailers.pem file into the following folder:
 ***
 
 [Return to the Windows Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
+
+© 2013 PlexConnect Team
