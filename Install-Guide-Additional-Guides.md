@@ -5,7 +5,7 @@
 * **UnRAID** - A guide on how to install can be found [here](http://forums.plexapp.com/index.php/topic/70272-plexconnect-on-unraid/).
 
 
-* **NAS4Free** - A guide on how to install can be found [here]
+* **Readynas** - A guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70190-plexconnect-on-a-nas-drive-readynas/?p=406097)
 
 
@@ -18,5 +18,5 @@
 * **QNAP NAS devices** - A guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
 
-* **QNAP NAS devices** - A guide on how to install can be found [here]
+* **NAS4Free** - A guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/80919-help-getting-plexconnect-to-work-on-nas4free/)
