@@ -69,9 +69,11 @@ port_webserver = 80
 ## Misc
 ### Log & Debug
 
-Modify the logging behavior with - increase logging depth or change the path to PlexConnect.log.
+Modify the logging behavior or change the path to PlexConnect.log (note that the loglevel setting is case sensitive).
 
 loglevel = Normal
+loglevel = High
+loglevel = Off
 
 logpath = .
 
