@@ -1,1 +1,1 @@
-placeholder
+placeholder, in the meantime please see [here](http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/).
