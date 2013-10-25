@@ -29,8 +29,20 @@ Place the trailers.pem file into the following folder:
 ![PEM-Mac](https://f.cloud.github.com/assets/5504298/1211779/b24ad85c-260e-11e3-96b8-3fdadfe8432e.png)
 
 ***
+## Depending on your version you can add the certificate to your AppleTV in two ways:
 
-### Download and install the iPhone Configuration Utility
+### Option 1 - Adding Certificate through AppleTV Settings Page
+[Original instructions post](http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/)
+
+1. Go to the AppleTV Settings app
+1. Select “General” then scroll the cursor down to highlight “Send Data To Apple”
+1. Set "send data to apple" to NO
+1. This time press “Play” (not the normal “Select” button) and you will be prompted to add a profile
+1. Enter the URL for the .cer file: http://yourIPaddress/trailers.cer (don’t forget to add http:// and use your PlexConnect IP address)
+
+### Option 2 - Copy the certificate directly into the AppleTV through USB
+
+###Download and install the iPhone Configuration Utility
 [iPhone configuration Utility for Mac 3.5] (http://support.apple.com/kb/DL1465)
 
 ***
