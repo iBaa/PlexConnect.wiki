@@ -30,6 +30,8 @@ Alternatively, you can serve the Certificate directly to the AppleTV through its
 1. This time press “Play” (not the normal “Select” button) and you will be prompted to add a profile
 1. Enter the URL for the .cer file: http://yourIPaddress/trailers.cer (don’t forget to add http:// and use your PlexConnect IP address)
 
+***
+
 3. **Run PlexConnect** by first opening a terminal window, cd to your install path, then type the following: 
 > sudo ./PlexConnect.py
 
