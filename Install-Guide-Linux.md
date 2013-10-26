@@ -18,6 +18,18 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 2. **Generate the SSL Certificates**. Certificates can be generated using Linux but you must use the [network method](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Network) to actually install the certificate on the AppleTV as there is no native Apple Configurator tool available for Linux.  
    Use the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
+Alternatively, you can serve the Certificate directly to the AppleTV through its Settings Page and the built-in WebServer in PlexConnect.
+
+[Original instructions post](http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/)
+
+1. Copy all three certificate files to default directory (.cer, .pem and .key to assets/certificates)
+1. Complete AppleTV configuration steps in the Install Guide (steps 3 & 4 in [Mac](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac) and [Linux](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Linux) guides, 4 & 5 in [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows) guide)
+1. Go to the AppleTV Settings app
+1. Select “General” then scroll the cursor down to highlight “Send Data To Apple”
+1. Set "send data to apple" to NO
+1. This time press “Play” (not the normal “Select” button) and you will be prompted to add a profile
+1. Enter the URL for the .cer file: http://yourIPaddress/trailers.cer (don’t forget to add http:// and use your PlexConnect IP address)
+
 3. **Run PlexConnect** by first opening a terminal window, cd to your install path, then type the following: 
 > sudo ./PlexConnect.py
 
