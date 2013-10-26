@@ -4,7 +4,20 @@ This guide is used with the permission of Paul Kehrer. See the original [blog he
 
 Apple uses both HTTP and HTTPS traffic for the official Trailers application. For PlexConnect to function we must generate and install a certificate on both the AppleTV and the PlexConnect server.
 
-This guide shows only the iPhone Configuration Utility method that is compatible with Windows.
+## Depending on your version you can add the certificate to your AppleTV in two ways:
+
+### Option 1 - Adding Certificate through AppleTV Settings Page
+[Original instructions post](http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/)
+
+1. Copy all three certificate files to default directory (.cer, .pem and .key to assets/certificates)
+1. Complete AppleTV configuration steps in the Install Guide (steps 3 & 4 in [Mac](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac) and [Linux](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Linux) guides, 4 & 5 in [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows) guide)
+1. Go to the AppleTV Settings app
+1. Select “General” then scroll the cursor down to highlight “Send Data To Apple”
+1. Set "send data to apple" to NO
+1. This time press “Play” (not the normal “Select” button) and you will be prompted to add a profile
+1. Enter the URL for the .cer file: http://yourIPaddress/trailers.cer (don’t forget to add http:// and use your PlexConnect IP address)
+
+### Option 2 - Copy the certificate directly into the AppleTV through USB
 
 ***
 
