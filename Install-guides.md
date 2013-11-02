@@ -56,6 +56,9 @@ NB If running the client version of Ubuntu you must disable dnsmasq or configure
 * **QNAP NAS devices** - An guide on how to install can be found [here]
 (http://forums.plexapp.com/index.php/topic/70373-plexconnect-running-on-a-qnap-nas)
 
+* **NAS4Free** - An guide on how to install can be found [here]
+(http://forums.plexapp.com/index.php/topic/80919-help-getting-plexconnect-to-work-on-nas4free/)
+
 
 
 
