@@ -3,10 +3,21 @@
 ### Download and install the iPhone Configuration Utility
 [iPhone configuration Utility for Mac 3.5] (http://support.apple.com/kb/DL1465)
 
+[iPhone configuration Utility for Windows 3.6.2] (http://support.apple.com/kb/DL1466)
+
+***
+
+### Install the certificate to your local certificate store (Windows only)
+Double click the trailers.cer file and then click "Install Certificate" to install it to your local certificate store.
+
 ***
 
 ### iPhone Configuration Utility
-Open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.cer”. At this point you’ll have something that looks like this:
+1. Open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. 
+
+2. Mac users: Click Configure and add the “trailers.cer”. Windows users: Click Configure and add the “trailers.apple.com” certificate (or if you named it differently pick appropriately.
+
+3. At this point you’ll have something that looks like this:
 
 ![iPhone Configuration Utility](https://f.cloud.github.com/assets/5504298/1203908/5f874e24-255b-11e3-9fc5-c22627f67bf7.png)
 
