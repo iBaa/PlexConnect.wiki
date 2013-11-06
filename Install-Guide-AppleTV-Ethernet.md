@@ -29,7 +29,7 @@ If you followed the USB installation instructions from the certificate page this
 1. Go to the AppleTV settings menu. 
 2. Select “General” then scroll the cursor down to highlight “Send Data To Apple” and set to "No".
 3. With "Send Data To Apple" highlighted, press “Play” (not the normal “Select” button) and you will be prompted to add a profile.
-4. Enter: "http://**IP of your PlexConnect server**/trailers.cer".
+4. Enter: "http://**IP of your PlexConnect server**/trailers.cer"
 
 ***
 
