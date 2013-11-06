@@ -29,7 +29,7 @@ And finally run this (the word “type” is part of the command, paste this ent
 Place the **trailers.pem** and **trailers.cer** files into the following folder:
 > &lt;your plexconnect install folder&gt;\assets\certificates\trailers.pem
 
-![PEM-Win](https://f.cloud.github.com/assets/5504298/1211735/20ae2188-260e-11e3-8109-0c98ebd28b8e.PNG)
+![PEM-Win](https://f.cloud.github.com/assets/5504298/1488014/d1e93b80-473e-11e3-9b0d-3cce1b8e7304.png)
 
 ***
 
