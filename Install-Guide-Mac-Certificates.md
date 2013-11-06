@@ -23,7 +23,7 @@ This will create two files on your desktop: trailers.key and trailers.pem. Next 
 
 ### Add the Certificate files to PlexConnect
 
-Place the **trailers.pem** and **trailers.cer** file into the following folder:
+Place the **trailers.pem** and **trailers.cer** files into the following folder:
 > &lt;your plexconnect install folder&gt; /assets/certificates/trailers.pem
 
 ![PEM-Mac](https://f.cloud.github.com/assets/5504298/1211779/b24ad85c-260e-11e3-96b8-3fdadfe8432e.png)
