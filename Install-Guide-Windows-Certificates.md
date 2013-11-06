@@ -31,7 +31,7 @@ Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) 
 > C:\OpenSSL-Win32\bin\openssl.exe req -new -nodes -newkey rsa:2048 -out C:\trailers.pem -keyout C:\trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com" -config C:\OpenSSL-Win32\bin\openssl.cfg
 
 Next run this:
-> C:\OpenSSL-Win32\bin\openssl.exe x509 -in C:\trailers.pem -outform der -out C:\trailers.der
+> C:\OpenSSL-Win32\bin\openssl.exe x509 -in C:\trailers.pem -outform der -out C:\trailers.cer
 
 
 And finally run this (the word “type” is part of the command, paste this entire command into your cmd prompt)
