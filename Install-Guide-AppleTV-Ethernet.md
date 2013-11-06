@@ -18,7 +18,24 @@ Now that PlexConnect is started and running it's time to complete the installati
    
    ![DNSIP](https://f.cloud.github.com/assets/5504298/1212708/f702d05e-261c-11e3-8f8d-0da04399c623.png)
 
-4. Open **Trailers** and confirm your Plex library displays
+***
+
+### Install the certificate to your AppleTV
+
+If you followed the USB installation instructions from the certificate page this step is not necessary.
+
+[Original Instructions Post] (http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/)
+
+1. Go to the AppleTV Settings app
+2. Select “General” then scroll the cursor down to highlight “Send Data To Apple” and set to "No"
+3. With "Send Data To Apple" highlighted, press “Play” (not the normal “Select” button) and you will be prompted to add a profile.
+4. Enter: "http://**IP of your PlexConnect server**/trailers.cer"
+
+***
+
+### Test PlexConnect
+
+Open **Trailers** and confirm your Plex library displays
    
    ![Trailers](https://f.cloud.github.com/assets/5504298/1212813/ab9d7306-261e-11e3-84cf-fff857536f61.png)
 
