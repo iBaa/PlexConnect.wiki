@@ -38,12 +38,12 @@ And finally run this (the word “type” is part of the command, paste this ent
 > type C:\trailers.key >> C:\trailers.pem
 
 
-3 files should now be in the root of your C: drive (trailers.pem, trailers.key, and trailers.der). We’ll be using them shortly.
+3 files should now be in the root of your C: drive (trailers.pem, trailers.key, and trailers.cer). We’ll be using them shortly.
 
 ***
 
 ### iPhone Configuration Utility
-First, double click the trailers.der file and then click "Install Certificate" to install it to your local certificate store. 
+First, double click the trailers.cer file and then click "Install Certificate" to install it to your local certificate store. 
 Next, open the iPhone Configuration Utility and click Configuration Profiles on the left, then click new. Fill in the Name and Identifier with whatever names you want and then scroll down on the left pane and choose Credentials. Click Configure and add the “trailers.apple.com” certificate (or if you named it differently pick appropriately. At this point you’ll have something that looks like this: (Mac images shown, workflow is identical in Windows)
 
 ![iPhone Configuration Utility](https://f.cloud.github.com/assets/5504298/1203908/5f874e24-255b-11e3-9fc5-c22627f67bf7.png)
