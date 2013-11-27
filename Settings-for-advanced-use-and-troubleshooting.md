@@ -26,7 +26,7 @@ port_pms = 32400
 ## DNSServer
 ### Disabling the PlexConnect DNS server to use your own
 
-We now have an option for you to disable the PlexConnect DNS server to use your own, e.g. if you are running a server operating system. Please edit the following line to show 'False' and setup the necessary routing for trailers.apple.com in your DNS server:
+We now have an option for you to disable the PlexConnect DNS server to use your own, e.g. if you are running a server operating system. Please edit the following line to show 'False' and setup the necessary routing for "trailers.apple.com" and "atv.plexconnect" in your DNS server:
 
 enable_dnsserver = True
 
