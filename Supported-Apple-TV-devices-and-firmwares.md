@@ -4,7 +4,7 @@
 - 5.1 with limitation: aTV doesn't support ```<stash>``` so the PrePlayScreen is broken. Workaround: directly PLAY form movie list.
 - 5.2
 - 5.3
-- 6.0.X
+- 6.0.x
 
 ### Supported devices
 
