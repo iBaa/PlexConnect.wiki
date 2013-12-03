@@ -42,8 +42,10 @@ On OSX you can run PlexConnect as a [daemon](http://en.wikipedia.org/wiki/Daemon
 1. First, stop the running instance of PlexConnect if you have one open (CTRL-C)
 2. Open a terminal window (Applications -> Utilities -> Terminal), then type the following: 
 
-> sudo "./Applications/PlexConnect-master/support/OSX/install.bash"
- 
+> cd "/Applications/PlexConnect-master/support/OSX"
+
+> sudo ./install.bash
+
 Provide your Administrator password to complete PlexConnect startup.
 This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect.
 
