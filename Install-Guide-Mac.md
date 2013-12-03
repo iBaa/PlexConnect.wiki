@@ -37,7 +37,7 @@
 ***
 
 ### Post Install
-On OSX you can run PlexConnect as a Daemon, which will automatically start on boot and run in the background.
+On OSX you can run PlexConnect as a [daemon](http://en.wikipedia.org/wiki/Daemon_(computing)), which will automatically start on boot and run as a background process.
 
 1. First, stop the running instance of PlexConnect if you have one open (CTRL-C)
 2. Open a terminal window (Applications -> Utilities -> Terminal), then type the following: 
