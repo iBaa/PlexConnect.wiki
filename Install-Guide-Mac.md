@@ -36,6 +36,28 @@
 
 ***
 
+### Post Install
+On OSX you can run PlexConnect as a Daemon, which will automatically start on boot and run in the background.
+
+1. First, stop the running instance of PlexConnect if you have one open (CTRL-C)
+2. Open a terminal window (Applications -> Utilities -> Terminal), then type the following: 
+
+> sudo "./Applications/PlexConnect-master/support/OSX/install.bash"
+ 
+Provide your Administrator password to complete PlexConnect startup.
+This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect.
+
+
+This will install a PlexConnect plist in /Library/LaunchDaemon (for the forthcoming boots) and start the PlexConnect daemon
+
+####Additional Commands
+- sudo ./remove.bash will shut down the daemon and uninstall it - (removes the plist).
+- launchctl unload /Library/LaunchDaemon/com/plex/plexconnect.com will unload or stop the service for this boot.
+- launchctl load /Library/LaunchDaemon/com/plex/plexconnect.com will restart the process.
+- launchctl list | grep com.plex.plexconnect.com indicates whether the process is running (first number - PID) and (if neccessary) an error number.
+
+***
+
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
 
 © 2013 PlexConnect Team
