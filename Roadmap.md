@@ -8,10 +8,11 @@
 * Ability to run PlexConnect as a daemon on Linux
 * Use 'iMovie Theatre' or WSJ app instead of 'Trailers' app
 * Use PlexConnect to add SSL cert to ATV
+* Ability to run PlexConnect as a daemon on OSX (includes script to auto install and generate certs)
 
 
 **Underway:**
-* Ability to run PlexConnect as a daemon on OSX
+* Ability to run PlexConnect as a daemon on Jailbroken ATV (includes script to auto install and add PlexConnect "app" to home screen, avoiding the need to hijack one of the Apple apps)
 * GUI improvements
 
 ### Not yet assigned to any point release:
