@@ -5,10 +5,11 @@
 * Multi user support
 * Now playing support
 * Trailers for movies
-* Ability to run PlexConnect as a daemon on Linux
 * Use 'iMovie Theatre' or WSJ app instead of 'Trailers' app
 * Use PlexConnect to add SSL cert to ATV
+* Ability to run PlexConnect as a daemon on Linux
 * Ability to run PlexConnect as a daemon on OSX (includes script to auto install and generate certs)
+* Cloud synch supported
 
 
 **Underway:**
