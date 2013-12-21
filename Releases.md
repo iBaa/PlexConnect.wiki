@@ -1,4 +1,18 @@
-**Now working towards v0.3 - for beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+**Now working towards v0.4 - for beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+
+### [PlexConnect v0.3](https://github.com/iBaa/PlexConnect/releases/tag/v0.3)
+
+**High level changelog:**
+
+* MyPlex / shared content support
+* Multi user support
+* Now playing support
+* Trailers for movies
+* Use 'iMovie Theatre' or WSJ app instead of 'Trailers' app
+* Use PlexConnect to add SSL cert to ATV
+* Ability to run PlexConnect as a daemon on Linux
+* Ability to run PlexConnect as a daemon on OSX (includes script to auto install and generate certs)
+* Cloud synch supported
 
 ### [PlexConnect v0.2](https://github.com/iBaa/PlexConnect/releases/tag/v0.2)
 
