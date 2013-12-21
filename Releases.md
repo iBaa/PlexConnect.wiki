@@ -10,8 +10,7 @@
 * Trailers for movies
 * Use 'iMovie Theatre' or WSJ app instead of 'Trailers' app
 * Use PlexConnect to add SSL cert to ATV
-* Ability to run PlexConnect as a daemon on Linux
-* Ability to run PlexConnect as a daemon on OSX (includes script to auto install and generate certs)
+* PlexConnect daemon for Linux, OSX, aTV (jailbroken)
 * Cloud synch supported
 
 ### [PlexConnect v0.2](https://github.com/iBaa/PlexConnect/releases/tag/v0.2)
