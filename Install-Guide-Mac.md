@@ -50,13 +50,13 @@ Provide your Administrator password to complete PlexConnect startup.
 This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect.
 
 
-This will install a PlexConnect plist in /Library/LaunchDaemon (for the forthcoming boots) and start the PlexConnect daemon
+This will install a PlexConnect plist in /Library/LaunchDaemons (for the forthcoming boots) and start the PlexConnect daemon
 
 ####Additional Commands
 - sudo ./uninstall.bash will shut down the daemon and uninstall it - (removes the plist).
-- launchctl unload /Library/LaunchDaemon/com/plex/plexconnect.com will unload or stop the service for this boot.
-- launchctl load /Library/LaunchDaemon/com/plex/plexconnect.com will restart the process.
-- launchctl list | grep com.plex.plexconnect.com indicates whether the process is running (first number - PID) and (if neccessary) an error number.
+- sudo launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.com will unload or stop the service for this boot.
+- sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.com will restart the process.
+- sudo launchctl list | grep com.plex.plexconnect.com indicates whether the process is running (first number - PID) and (if neccessary) an error number.
 
 ***
 
