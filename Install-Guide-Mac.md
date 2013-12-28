@@ -56,9 +56,9 @@ sudo ./install.bash
 
 ####Additional Commands
 - ``sudo ./uninstall.bash`` will shut down the daemon and uninstall it - (removes the plist).
-- ``sudo launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.com`` will unload or stop the service for this boot.
-- ``sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.com`` will restart the process.
-- ``sudo launchctl list | grep com.plex.plexconnect.com`` indicates whether the process is running (first number - PID) and (if neccessary) an error number.
+- ``sudo launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.bash.plist`` will unload or stop the service for this boot.
+- ``sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.bash.plist`` will restart the process.
+- ``sudo launchctl list | grep plexconnect`` indicates whether the process is running (first number - PID) and (if neccessary) an error number.
 
 ***
 
