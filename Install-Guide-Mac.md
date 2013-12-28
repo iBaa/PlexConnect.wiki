@@ -14,8 +14,9 @@
 2. **Generate the SSL Certificates** by following the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
 3. **Run PlexConnect** by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
-> sudo "/Applications/PlexConnect-master/PlexConnect.py"
-
+```
+sudo "/Applications/PlexConnect-master/PlexConnect.py"
+```
    Provide your Administrator password to complete PlexConnect startup.
 
    You should now see messages like these in the terminal window:
@@ -34,29 +35,30 @@
 
    -[AppleTV Wi-Fi Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
 
+> This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
+
 ***
 
-### Post Install
+### Optional: Run PlexConnect as launchctl daemon
+
 On OSX you can run PlexConnect as a [daemon](http://en.wikipedia.org/wiki/Daemon_%28computing%29), which will automatically start on boot and run as a background process.
 
 1. First, stop the running instance of PlexConnect if you have one open (CTRL-C)
 2. Open a terminal window (Applications -> Utilities -> Terminal), then type the following: 
+```
+cd "/Applications/PlexConnect-master/support/OSX"
+sudo ./install.bash
+```
+   Provide your Administrator password to complete PlexConnect startup.
+   A PlexConnect plist will be installed to /Library/LaunchDaemons (for the forthcoming boots) and the PlexConnect daemon will be started.
 
-> cd "/Applications/PlexConnect-master/support/OSX"
-
-> sudo ./install.bash
-
-Provide your Administrator password to complete PlexConnect startup.
-This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect.
-
-
-This will install a PlexConnect plist in /Library/LaunchDaemons (for the forthcoming boots) and start the PlexConnect daemon
+> Again, this assumes you copied the PlexConnect-master folder to the /Applications...
 
 ####Additional Commands
-- sudo ./uninstall.bash will shut down the daemon and uninstall it - (removes the plist).
-- sudo launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.com will unload or stop the service for this boot.
-- sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.com will restart the process.
-- sudo launchctl list | grep com.plex.plexconnect.com indicates whether the process is running (first number - PID) and (if neccessary) an error number.
+- ``sudo ./uninstall.bash`` will shut down the daemon and uninstall it - (removes the plist).
+- ``sudo launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.com`` will unload or stop the service for this boot.
+- ``sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.com`` will restart the process.
+- ``sudo launchctl list | grep com.plex.plexconnect.com`` indicates whether the process is running (first number - PID) and (if neccessary) an error number.
 
 ***
 
