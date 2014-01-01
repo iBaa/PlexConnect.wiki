@@ -8,7 +8,7 @@
 
 ### Supported devices
 
-![ATV support](http://wiki.plexapp.com/images/3/39/Wiki_ATV_ATVVersionSupported.png)
+![ATV support](http://oldwiki.plexapp.com/images/3/39/Wiki_ATV_ATVVersionSupported.png)
 
 
 ### Older firmwares
