@@ -11,7 +11,7 @@ Now that PlexConnect is started and running it's time to complete the installati
    ![EthernetDNS](https://f.cloud.github.com/assets/5504298/1212709/f70926b6-261c-11e3-96bf-fc603abc0026.png)
 
 3. Enter the **IP of your PlexConnect server** as the DNS. 
-  - Find your PlexConnect IP from the terminal/CMD window.
+  - Find your PlexConnect IP from the terminal/CMD window that you are using to run PlexConnect.
    
    ![SelfIP](https://f.cloud.github.com/assets/5504298/1218082/f3cc6fe2-26b4-11e3-9ab9-a8c475614992.png)
    - Then set the AppleTV's DNS to the PlexConnect IP.
@@ -24,12 +24,11 @@ Now that PlexConnect is started and running it's time to complete the installati
 
 If you followed the USB installation instructions from the certificate page this step is not necessary.
 
-[Original Instructions Post] (http://forums.plexapp.com/index.php/topic/82597-how-to-transfer-trailerscer-using-plexconnect-no-usb/)
 
 1. Go to the AppleTV settings menu. 
 2. Select “General” then scroll the cursor down to highlight “Send Data To Apple” and set to "No".
 3. With "Send Data To Apple" highlighted, press “Play” (not the normal “Select” button) and you will be prompted to add a profile.
-4. Enter: "http://**IP of your PlexConnect server**/trailers.cer"
+4. Enter (without the quotes): "http://trailers.apple.com/trailers.cer"
 
 ***
 
