@@ -53,6 +53,11 @@ As long as you keep the ATV's DNS server setting pointed at PlexConnect this wil
 prevent_atv_update = True
 
 
+
+
+
+## WebServer
+
 ### Manual Override to PlexConnect's IP
 
 In some environments PlexConnect is unable to figure out the local IP address of its host system. You can disable the auto detect feature by editing the following lines, specifying your local IP address.
@@ -63,8 +68,6 @@ enable_plexconnect_autodetect = False
 
 ip_plexconnect = 0.0.0.0
 
-
-## WebServer
 
 ### Disabling the PlexConnect web server to use your own
 
