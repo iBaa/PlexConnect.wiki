@@ -70,9 +70,9 @@ ip_plexconnect = 0.0.0.0
 
 We now have an option for you to disable the PlexConnect web server to use your own, e.g. Apache or IIS. Please edit the following lines and then configure your web server accordingly (check the forum for the stickies on [OSX server](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/) and [Windows server](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/)):
 
-ip_webserver = 0.0.0.0
-
 port_webserver = 80
+enable_webserver_ssl = True
+port_ssl = 443
 
 
 ## Misc
