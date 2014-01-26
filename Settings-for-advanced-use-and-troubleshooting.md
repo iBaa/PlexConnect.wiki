@@ -19,19 +19,20 @@ GDM auto discovery is may get confused if you are running VmWare (or similar) or
 NB if GDM is not disabled it will override any hard coded PMS IP. 
 A sample configuration is shown below (note the capital 'F'):
 
+```
 enable_plexgdm = False
-
 ip_pms = 192.168.178.10
-
 port_pms = 32400
-
+```
 
 ## DNSServer
 ### Disabling the PlexConnect DNS server to use your own
 
-You can also disable the PlexConnect DNS server to do the DNS redirection for 'trailers.apple.com' using your own DNS server or router. Please edit the following line to show 'False' (note the capital 'F') and setup the necessary routing for "trailers.apple.com":
+You can disable the PlexConnect DNS server to do the DNS redirection for 'trailers.apple.com' using your own DNS server or router. Please edit the following line to show 'False' (note the capital 'F') and setup the necessary routing for "trailers.apple.com" externally:
 
+```
 enable_dnsserver = True
+```
 
 
 ### Using your ISP's, Gateway's or geo-unblocker service DNS server on the ATV
@@ -42,18 +43,27 @@ Alternatively may also wish to change this setting to make use of a DNS geo-unbl
 
 This can be changed to e.g. your ISP DNS server by editing the following line:
 
+```
 ip_dnsmaster = 8.8.8.8
+```
 
+
+### Manual Override of used DNS Port
+
+When running in parallel to another DNS, e.g. on a NAS, you might want to push PlexConnect's DNS to another port. You can do so - just remember to install the correct port forwarding rules externally.
+
+```
+port_dnsserver = 53
+```
 
 
 ### Prevent automatic aTV iOS updates
 
 As long as you keep the ATV's DNS server setting pointed at PlexConnect this will prevent the aTV calling home to check for updates:
 
+```
 prevent_atv_update = True
-
-
-
+```
 
 
 ## WebServer
@@ -64,18 +74,30 @@ In some environments PlexConnect is unable to figure out the local IP address of
 
 NB if you do not disable the auto detect then it will override any IP that you have hard coded in settings.cfg.
 
+```
 enable_plexconnect_autodetect = False
-
 ip_plexconnect = 0.0.0.0
+```
 
+### Manual override of used WebServer Port
 
-### Disabling the PlexConnect web server to use your own
+Your aTV will request data from ports 80 (http) as well as 443 (https). Change to port configuration of PlexConnect only if you have other means of handling the requests or port forwarding rules in place.
+See also the forum for the stickies on [OSX server](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/) and [Windows server](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
 
-We now have an option for you to disable the PlexConnect web server to use your own, e.g. Apache or IIS. Please edit the following lines and then configure your web server accordingly (check the forum for the stickies on [OSX server](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/) and [Windows server](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/)):
-
+```
 port_webserver = 80
+```
+
+
+### Configure PlexConnect's SSL WebServer
+
+Parameters related to the SSL web server. If disabled, or the port is modified, aTVs requests need to be handled externally.
+
+```
 enable_webserver_ssl = True
 port_ssl = 443
+certfile = ./assets/certificates/trailers.pem
+```
 
 
 ## Misc
@@ -83,10 +105,9 @@ port_ssl = 443
 
 Modify the logging behavior or change the path to PlexConnect.log (note that the loglevel setting is case sensitive).
 
-loglevel = Normal
-loglevel = High
-loglevel = Off
-
+```
+loglevel = Normal [High, Off]
 logpath = .
+```
 
 © 2013 PlexConnect Team
