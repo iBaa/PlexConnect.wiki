@@ -1,14 +1,55 @@
+If you are a Python developer and want to contribute code then the roadmap below may help you identify specific areas for pull requests.
+
 ### PlexConnect 0.4
 
 **Complete:**
 * Channels working in MyPlex
 * Refresh sections on servers via the ATV (hold select down when in the section)
+* Validation of settings.cfg file (incorrect settings revert to default)
+* Flatten seasons if only one is present 
+
 
 **Underway:**
-* GUI improvements
+* GUI improvements (possibly including fanart if the bugs can be worked out)
 * Subtitle renderer
+* Create a more relevant template for Home videos sections as opposed to reusing the Movies template e.g. browse by folder being top level option
+
+
+**Not yet started:**
+* Fix stacked files support
+* Option to show numbers (e.g. 8/10) instead of stars for ratings
+* Ability to play files from a section or from season one after the other (sequentially or randomly)
+* Handle broken channel messages (https://github.com/iBaa/PlexConnect/issues/213)
+* Support Plex dialogue boxes
+* Explanations in the settings.cfg file for config options
+* Save settings.cfg at periodic intervals
+
+
+
+### PlexConnect 0.5 (tentative)
+
+* Ability to delete files from PMS
+* Support indexed media files for fwd/rwd previews
+* Add "view transcoderstate" at start of playing (/resuming?) media file - similar to clock or end time
+* Fling media to PlexConnect (if it can be done well)
+* Pseudo random selection on pivot screens for genres (this would be better served based at the PMS end)
+* Pressing the play button on a season of a TV show will automatically play the first partially watched / unwatched episode
+
 
 ### Not yet assigned to any point release:
-Under construction ;)
+
+
+* Global on deck section (aggregated local sections) at root of menu
+* MyPlex fast user switching
+* Utilise GZIP communication PMS->PlexConnect; enable/disable it depending on processor power vs network speed (LAN/WAN)
+* Implement log rotation based on date and/or size
+* Aperture plugin working
+* Music sections working (not sure if this is possible)
+* Audio offset option
+* Built in update mechanism
+* Ability to run PlexConnect as a service on Windows (there are currently a few methods to achieve similar to this in forum threads)
+* Native helper applications for OSX/Win/Linux
+* Python 3 support
+
 
 © 2013 PlexConnect Team
