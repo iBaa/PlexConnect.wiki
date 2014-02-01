@@ -1,10 +1,10 @@
 ## Misc / unsorted
 
-* **How do I report an issue?:**
+* **How do I report an issue or get help?:**
 Click [here](https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue).
 
 * **Is PlexConnect free?:**
-Yes, although we are thinking about a beer process for donations as it has been requested by a number of users.
+Yes, although due to demand we have now put in place a way in which you can [donate through Paypal](https://forums.plex.tv/index.php/topic/80675-donations-donations/) if you love PlexConnect.
 
 * **What ATV generations do you support?:**
 The ATV2 and ATV3.
@@ -34,7 +34,7 @@ The latest point release can always be found [here](https://github.com/iBaa/Plex
 Yes, we are looking at the options for this.
 
 * **Can I run PlexConnect as a daemon (*nix) or service (windows)?**
-Official support for this is planned but until then there are some workarounds posted by users in the forums.
+Daemon mode is officially supported on Linux and OSX but until then there are some workarounds for Windows posted in the forums.
 
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
