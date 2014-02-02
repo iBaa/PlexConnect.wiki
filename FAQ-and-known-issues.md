@@ -24,36 +24,40 @@ No. You need to run on port 80, as this is what the ATV sends its request data o
 * **Can i run PlexConnect on a different machine to the one running my Plex media server (PMS)?:**
 Yes.
 
-* **What ATV firmwares do you support (and why not pre 5.0)?:**
+* **What ATV firmwares do you support?:**
 [See the official support page] (https://github.com/iBaa/PlexConnect/wiki/Supported-Apple-TV-devices-and-firmwares)
 
 * **What is the latest version of PlexConnect and where can I download it?**
-The latest point release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
+The latest stable release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
+The latest code can always be downloaded from [here](https://github.com/iBaa/PlexConnect/archive/master.zip).
 
 * **Are there plans for standalone application installers rather than source code?:**
 Yes, we are looking at the options for this.
 
 * **Can I run PlexConnect as a daemon (*nix) or service (windows)?**
-Daemon mode is officially supported on Linux and OSX but until then there are some workarounds for Windows posted in the forums.
+Running PlexConnect as a daemon is officially supported on Linux and OSX. Running as a windows service is not officially supported but there are some methods posted in the forums for doing this or similar.
 
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
 * **Do I need to install Python and what versions are supported?:**
-On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some metadata issues (it will be automatically installed alongside the preinstalled default).
+On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some pre play screen issues (it will be automatically installed alongside the preinstalled default).
 If you are running Windows you will need to install [the series 2.x version of Python, ensuring it is 2.7+ or greater](http://www.python.org/download/).
 **NB Python 3.x is not supported.**
 
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
-We believe, from user testing and feedback, this now works.
+Yes, PlexConnect will also save individual settings for each ATV.
 
 * **I have multiple Plex media servers in my house, will PlexConnect work?:**
-Yes (but you may have to specify which PMS to use (see advanced settings guide). You may also need to go to PlexMedia Server web -> Settings -> myPlex and uncheck "Require authentication on local networks" if you find you have problems - at least until MyPlex support is added).
+Yes.
 
 
 * **I miss being able to use the ATV's trailers application/Can I use PlexConnect with on of the other ATV apps?:**
-You can always install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS (it is one of the channels that is currently working with PlexConnect). PlexConnect is only designed to reuse the trailers app for a number of reasons, e.g. it supports the playback of iTunes DRM'ed files.
+You have two options:
+1.  Install the [IMDB trailers channel](http://forums.plexapp.com/index.php/topic/69555-channels-whats-required-to-make-them-work/?p=406126) on your PMS to have a trailers application within PlexConnect.
+2. Use the iMovies Theater app or the WSJ app by following [these instructions](https://forums.plex.tv/index.php/topic/86012-how-to-use-imovie-theater-instead-of-the-trailers-app/).
+
 
 * **Can I use the iOS/Android Plex client to control PlexConnect?:**
 No.
@@ -61,7 +65,7 @@ No.
 ## anything DNS
 
 * **I use services such as Unblock-US to access regionally restricted content, will PlexConnect still work?:**
-Yes, just set the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first run) to your unblock service's IP.
+Yes, just set the "ip_dnsmaster" IP in the "Settings.cfg" file (generated on first clean shutdown of PlexConnect) to your unblock service's IP.
 
 * **The other applications on my ATV are working much slower after I setup PlexConnect:**
 Change the "ip_dnsmaster" IP in the "Settings.cfg" file (this is generated on the first clean shutdown of PlexConnect) to your ISP's DNS server IP (it is set to Google's DNS server by default; for some users this may cause slowness on the other native applications as it masks your geographical location to content delivery networks)
@@ -69,42 +73,45 @@ Change the "ip_dnsmaster" IP in the "Settings.cfg" file (this is generated on th
 ## GUI / look&feel
 
 * **Can I view the TV section in list/grid format?:**
-Yes you can switch between list and grid view in the settings screen on the ATV.
+Yes you can switch between list, detailed list and grid view in the settings screen on the ATV.
 
 * **Can I view the movie section in list/grid format?:**
-Yes you can switch between list and grid view in the settings screen on the ATV.
+Yes you can switch between list, detailed list and grid view in the settings screen on the ATV.
 
 * **I like the actors thumbnails but why do i only get them for some actors?:**
 PlexConnect will download thumbs that are available, for those that are not it uses a generic icon. If you are not seeing any try changing the priority for your metadata agents in PMS.
 
-* **Can I manually change the watched/unwatched status of a file?:**
-Yes, hold down select to do this. This can be done on movies, TV episodes, TV seasons or TV shows.
+* **Can I manually change the watched/unwatched status of a file or TV show season?:**
+Yes, press and hold select to bring up the contextual menu with this option; this can be done on movies, TV episodes, TV seasons or TV shows.
+
+* **Can I manually change the artwork for a movie or TV show?:**
+Yes, press and hold select to bring up the contextual menu with this option.
 
 * **Can I change the Trailer icon to a PlexConnect one?:**
-This is only possible if you have a jailbroken ATV.
-If you want to try then click [here](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon).
+Yes see [this page](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon) for details.
 
 * **Why can I not have wrap around scrolling on the ATV menus:**
 This is a limitation of the ATV firmware.
 
 * **Is PlexConnect available in my language:**
-PlexConnect is currently only available in English, once the features have stabilised a bit we plan to add the ability to have other languages.
+Hopefully! PlexConnect should be available in your language **if** your language is available in the native ATV settings menu; you can help with gaps or corrections by updating the localisation file [here](http://www.getlocalization.com/PlexConnect/). If your language is not one of those natively available on the ATV then you can still manually add support to PlexConnect by creating an MO file and overwriting the language file in "assets/locales/en" (or whatever language you have the ATV set to).
+
 
 ## Playback
 
 * **My videos all play back in stereo:**
-Ensure you are running version 0.9.7.27 or greater of the Plex media server (PMS) and ensure you enable "Dolby Digital during AirPlay" under the PMS advanced preferences. Also ensure Dolby Digital is set to "On" rather than "Auto" in your AppleTV settings menu.
+Ensure you are running Plex media server (PMS) 0.9.7.27 or greater, that you enable "Enable Dolby Digital on Apple TV" under the PMS advanced transcoder preferences and that Dolby Digital is set to "On" rather than "Auto" in your ATV's settings menu.
 
 * **I am unable to playback TS video files:**
-This is a known issue and will be fixed in version 0.2.
+If these are folder structures of a DVD then they are not supported.
 
-* **Can I choose between different audio tracks?:**
+* **How can i choose which audio track to use?:**
 Yes, on the pre-play screen.
 
 * **Does PlexConnect support DTS audio?:**
-No because the ATV firmware does not natively support it.
+No because the ATV firmware does not natively support it, other multichannel audio is supported.
 
-* **Can I choose between different subtitles?:**
+* **How can i choose which subtitle track to use?:**
 Yes, on the pre-play screen.
 
 * **Can I change the subtitles size?:**
