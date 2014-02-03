@@ -6,10 +6,8 @@ Before you begin...
 - Ensure the machine running PlexConnect always has the same IP with this [Lifehacker Guide] (http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again).
 - Ensure [Plex Media Server] (http://www.plexapp.com) is installed and running.
 
-***
 
-### Installation Guides
-Find your guide below...
+### Setup your Host
 
 | Mac        | Windows           | Linux           |
 |:-------------:|:-------------:|:-------------:|
@@ -18,7 +16,13 @@ Find your guide below...
 - [Additional Guides and Reference] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Additional-Guides)
 - [Advanced Settings] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-***
+
+### Setup your aTV
+
+![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
+
+- DNS Configuration: [AppleTV on Ethernet] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet) or [AppleTV Wi-Fi] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
+- Certificate Installation: Network via PlexConnect (preferred) (todo: add guide/link) or [USB / iPhone Configuration Utility] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-USB)
 
 ### Troubleshooting
 FAQ and known issues...
