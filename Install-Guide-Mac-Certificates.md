@@ -30,14 +30,6 @@ Place the **trailers.pem** and **trailers.cer** files into the following folder:
 
 ***
 
-### Install the certificate to AppleTV via USB (Optional)
-
-The certificate can be installed directly to the AppleTV using a micro-usb cable. This step is optional as we will show how to install the certificate over your network later in the guide.
-
-[Install Guide Certificate via USB] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-USB)
-
-***
-
 ### You're now finished generating the SSL certificates. 
 
 [Return to the Mac Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac)
