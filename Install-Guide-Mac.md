@@ -1,13 +1,6 @@
 ![Mac](https://f.cloud.github.com/assets/5504298/1209642/be6264be-25ed-11e3-8ec5-d111547a50b3.png)
-### Overview
-1. Extract PlexConnect
-2. Create Certificates and install them on the AppleTV and PlexConnect server
-3. Run PlexConnect
-4. Configure and test your AppleTV
 
-***
-
-### Guide
+### Basic Setup
 
 1. **Extract the PlexConnect archive** you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/master.zip). We recommend extracting the folder, then dragging the extracted folder to "Applications".
 
@@ -27,15 +20,7 @@ sudo "/Applications/PlexConnect-master/PlexConnect.py"
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-4. **Configure the AppleTV** for PlexConnect
-
-   ![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
-
-   -[AppleTV Ethernet Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet)
-
-   -[AppleTV Wi-Fi Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
-
-> This assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
+> This guide assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
 
 ***
 
