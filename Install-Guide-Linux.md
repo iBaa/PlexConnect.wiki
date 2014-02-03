@@ -6,7 +6,6 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 1. Extract PlexConnect
 2. Create Certificates and install them on the AppleTV and PlexConnect server
 3. Run PlexConnect
-4. Configure and test your AppleTV
 
 ***
 
@@ -29,14 +28,6 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
    You can now minimize the Terminal window.
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
-
-4. **Configure the AppleTV** for PlexConnect
-
-   ![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
-
-   -[AppleTV Ethernet Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet)
-
-   -[AppleTV Wi-Fi Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
 
 ***
 
