@@ -1,5 +1,9 @@
 **Now working towards v0.4 - for beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
 
+### [PlexConnect v0.3.1](https://github.com/iBaa/PlexConnect/releases/tag/v0.3.1)
+
+* Fix: MyPlex moved from plexapp.com to [plex.tv] (http://plex.tv)
+
 ### [PlexConnect v0.3](https://github.com/iBaa/PlexConnect/releases/tag/v0.3)
 
 **High level changelog:**
