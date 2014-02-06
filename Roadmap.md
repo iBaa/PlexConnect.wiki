@@ -4,7 +4,7 @@ If you are a Python developer and want to contribute code then the roadmap below
 
 **Complete:**
 * Channels working in MyPlex
-* Refresh sections on servers via the ATV (hold select down when in the section)
+* Refresh sections on servers via the ATV (press and hold select when the sections highlighted)
 * Validation of settings.cfg file (incorrect settings revert to default)
 * Flatten seasons if only one is present 
 
