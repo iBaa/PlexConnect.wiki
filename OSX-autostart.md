@@ -19,6 +19,4 @@ A PlexConnect plist will be installed to /Library/LaunchDaemons (for the forthco
 
 ***
 
-[Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
-
 © 2013 PlexConnect Team
