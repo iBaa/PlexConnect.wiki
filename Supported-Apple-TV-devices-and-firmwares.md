@@ -6,12 +6,14 @@
 - 5.3
 - 6.0.x
 
+**Note the 5.3 firmware is still being signed and has an untethered jailbreak so there is no reason to not move to this.**
+
 ### Supported devices
 
 ![ATV support](http://oldwiki.plexapp.com/images/3/39/Wiki_ATV_ATVVersionSupported.png)
 
 
 ### Older firmwares
-[PlexConnect 0.1](https://github.com/iBaa/PlexConnect/archive/v0.1-iOS-pre5.1.zip) is the only release to support ATV firmwares 5.0 to 5.02. -> now [non-functioning](https://github.com/iBaa/PlexConnect/wiki/Releases#plexconnect-v01) due to Apple's changes to the Trailers app.
+[PlexConnect 0.1](https://github.com/iBaa/PlexConnect/archive/v0.1-iOS-pre5.1.zip) is the only release to support ATV firmwares 5.0 to 5.02. -> now [non-functioning](https://github.com/iBaa/PlexConnect/wiki/Releases#plexconnect-v01) due to Apple's changes to the Trailers app. The 5.3 firmware is still being signed and has an untethered jailbreak so there is no reason to not move to this.
 
 © 2013 PlexConnect Team
