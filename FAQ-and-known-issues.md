@@ -31,11 +31,11 @@ Yes.
 The latest stable release can always be found [here](https://github.com/iBaa/PlexConnect/wiki/Releases).
 The latest code can always be downloaded from [here](https://github.com/iBaa/PlexConnect/archive/master.zip).
 
+* **Can PlexConnect automatically start when i turn on my device**
+Yes, you can run PlexConnect as a daemon ([OSX](https://github.com/iBaa/PlexConnect/wiki/OSX-autostart)/[*nix](https://github.com/iBaa/PlexConnect/wiki/nix-autostart)) or as a [windows service](https://github.com/iBaa/PlexConnect/wiki/Win-autostart).
+
 * **Are there plans for standalone application installers rather than source code?:**
 Yes, we are looking at the options for this.
-
-* **Can I run PlexConnect as a daemon (*nix) or service (windows)?**
-Running PlexConnect as a daemon is officially supported on Linux and OSX. Running as a windows service is not officially supported but there are some methods posted in the forums for doing this or similar.
 
 * **Do you have a roadmap I can see?**
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
