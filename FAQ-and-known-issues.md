@@ -116,7 +116,7 @@ Yes, on the pre-play screen.
 
 * **Can I change the subtitles size?:**
 Yes, you can make them bigger or smaller in the settings screen.
-NB this only applies to subtitles that get transcoded. For those that get direct played, you will have to wait for the release of iOS 7 for control over their size.
+NB this only applies to subtitles that get transcoded or that use PlexConnect's own renderer. For those that get direct played, you will have to wait for the release of iOS 7 for control over their size.
 
 * **Can I force a certain quality for transcoded media?:**
 Yes, you change this in the settings screen on the ATV.
@@ -134,7 +134,8 @@ No, because the ATV's native player does not support this.
 Yes, see [this post](http://forums.plexapp.com/index.php/topic/70868-3d-1080ip-sbshbs-possible-with-plexclientconnect-on-atv/) for details.
 
 * **Do stacked files work?:**
-Support for stacked files, where a film is split into multiple parts, is not yet available. We plan to add support for this in the future.
+We do provide limited support for stacked files, where a film is split into multiple parts.
+PlexConnect will play the files but resume support on the ATV will not work after the first part has played (the time stamp is recorded at the PMS end so other client will resume properly but we are unable to get the ATV's built in player to play nice).
 
 * **I have multiple versions of the same episode or film, why does this make PlexConnect crash when I try to play one?**
 Support for choosing which file to play when you have multiple versions of the same film/episode is not yet available, testing shows that currently it is a bit hit or miss as to whether the file will play. We do plan to add support for selecting the file as on the desktop client.
@@ -144,12 +145,9 @@ Support for choosing which file to play when you have multiple versions of the s
 * **My Plex Music section does not work:**
 Music section support is highly experimental so do not expect it to work at the moment).
 
-* **My Plex Home Movies section does not work:**
-Please update to the latest source code, if you are still having an issue then please report it in the forums.
-
 * **One of the channels I have installed on my Plex Media Server does not work:**
-Channels are not yet supported, although a number of them do work. 
-Once we get channels working please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client first.
+Channels are supported, although dialogue boxes are still to be implemented. 
+Please do not report any problems with channels unless you have tested that they work fully on the Plex desktop client and preferably on the mobile iOS client first.
 
 * **The Aperture plugin does not work:**
 This is a known issue.
@@ -166,12 +164,10 @@ This is a known issue.
 ## Shared content
 
 * **Is MyPlex / shared content supported?:**
-Not currently but we will be implementing support.
+Yes
 
 * **Is using a PMS that is not on my LAN supported?:**
-Until MyPlex support is implemented the answer is no; there are ways to get it working if you search the forum but it will likely keep breaking if you have a dynamic IP.
+Yes but you will still need to run an instance of PlexConnect on the same LAN as the ATV you are using to access the remote PMS.
 
-* **Content played back using PlexConnect does not show up in the new "now playing feature":**
-Support for this will come with the MyPlex implementation.
 
 © 2013 PlexConnect Team
