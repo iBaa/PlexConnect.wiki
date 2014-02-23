@@ -1,6 +1,6 @@
 ### **Supported**
 
-* OSX 10.6 through 10.8 [(if you are running OSX server see here)](https://github.com/iBaa/PlexConnect/wiki/Install-guides#3rd-party-end-user-guidespackages)
+* OSX 10.6 through 10.9
 * Windows XP, Vista, 7 and 8
 * Windows Home Server 2011 (WHS2011)
 * iOS running on a jailbroken ATV2
