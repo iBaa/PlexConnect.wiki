@@ -8,19 +8,19 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Validation of settings.cfg file (incorrect settings revert to default)
 * Flatten seasons if only one is present 
 * Ability to run PlexConnect as a service on Windows (see support/Win folder - note requires install of pyWin32 for your specific version of Python)
+* Create a more relevant template for Home videos sections as opposed to reusing the Movies template
 
 
 **Underway:**
 * GUI improvements (possibly including fanart if the bugs can be worked out)
 * Subtitle renderer
-* Create a more relevant template for Home videos sections as opposed to reusing the Movies template e.g. browse by folder being top level option
 * Fix stacked files support
+* Support Plex dialogue boxes
 
 **Not yet started:**
 * Option to show numbers (e.g. 8/10) instead of stars for ratings
 * Ability to play files from a section or from season one after the other (sequentially or randomly)
 * Handle broken channel messages (https://github.com/iBaa/PlexConnect/issues/213)
-* Support Plex dialogue boxes
 * Explanations in the settings.cfg file for config options
 * Save settings.cfg at periodic intervals
 
@@ -39,6 +39,8 @@ If you are a Python developer and want to contribute code then the roadmap below
 ### Not yet assigned to any point release:
 
 
+* Built in update mechanism
+* Native helper applications for OSX/Win/Linux
 * Global on deck section (aggregated local sections) at root of menu
 * MyPlex fast user switching
 * Utilise GZIP communication PMS->PlexConnect; enable/disable it depending on processor power vs network speed (LAN/WAN)
@@ -46,8 +48,6 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Aperture plugin working
 * Music sections working (not sure if this is possible)
 * Audio offset option
-* Built in update mechanism
-* Native helper applications for OSX/Win/Linux
 * Python 3 support
 
 
