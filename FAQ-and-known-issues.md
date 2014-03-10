@@ -41,9 +41,9 @@ Yes, we are looking at the options for this.
 Yes click [here](https://github.com/iBaa/PlexConnect/wiki/Roadmap)
 
 * **Do I need to install Python and what versions are supported?:**
-On OSX Python comes preinstalled, although if running Snow Leopard please install Python 2.x (minimum 2.7) to avoid some pre play screen issues (it will be automatically installed alongside the preinstalled default).
-If you are running Windows you will need to install [the series 2.x version of Python, ensuring it is 2.7+ or greater](http://www.python.org/download/).
-**NB Python 3.x is not supported.**
+On OSX Python comes pre-installed, although if running Snow Leopard please install Python 2.7.x to avoid some pre play screen issues (it will be automatically installed alongside the pre-installed default).
+If you are running Windows you will need to install [the 2.7.x version of Python](http://www.python.org/download/).
+**NB Python 3.x is not currently supported.**
 
 
 * **I have multiple ATV's in my house, will PlexConnect work?:**
