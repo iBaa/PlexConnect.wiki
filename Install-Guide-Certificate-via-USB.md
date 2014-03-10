@@ -30,8 +30,6 @@ First, plug AC power into the AppleTV. Next, connect your AppleTV to your comput
 
 ***
 
-[Return to the Mac Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac)
-
-[Return to the Windows Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
+[Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
 
 © 2013 PlexConnect Team
