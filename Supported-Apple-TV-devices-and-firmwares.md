@@ -5,6 +5,7 @@
 - 5.2
 - 5.3
 - 6.0.x
+- 6.1.x
 
 **Note the 5.3 firmware is still being signed and has an untethered jailbreak so there is no reason to not move to this.**
 
