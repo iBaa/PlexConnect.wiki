@@ -31,6 +31,9 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
+
+   If you wish to run PlexConnect as a daemon then please see [this page](https://github.com/iBaa/PlexConnect/wiki/nix-autostart).
+
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
