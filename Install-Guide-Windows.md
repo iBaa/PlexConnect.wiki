@@ -30,6 +30,8 @@
    
    You can now minimize the CMD window.
 
+   To shut PlexConnect down cleanly use CTRL-C (do not just close the Terminal window).
+
 If you wish to run PlexConnect as a service, so that it automatically starts at boot, see [here](https://github.com/iBaa/PlexConnect/wiki/Win-autostart).
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
