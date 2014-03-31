@@ -27,6 +27,8 @@ A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/i
    
    You can now minimize the Terminal window.
 
+   To shut PlexConnect down cleanly use CTRL-C (do not just close the Terminal window).
+
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
 ***
