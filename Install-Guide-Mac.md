@@ -18,6 +18,8 @@ sudo "/Applications/PlexConnect-master/PlexConnect.py"
    
    You can now minimize the Terminal window.
 
+   To shut PlexConnect down cleanly use CTRL-C (do not just close the Terminal window).
+
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
 > This guide assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
