@@ -9,13 +9,12 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Flatten seasons if only one is present 
 * Ability to run PlexConnect as a service on Windows (see support/Win folder - note requires install of pyWin32 for your specific version of Python)
 * Create a more relevant template for Home videos sections as opposed to reusing the Movies template
-
+* Support Plex dialogue boxes
 
 **Underway:**
 * GUI improvements (possibly including fanart if the bugs can be worked out)
 * Subtitle renderer
 * Fix stacked files support
-* Support Plex dialogue boxes
 
 **Not yet started:**
 * Option to show numbers (e.g. 8/10) instead of stars for ratings
@@ -40,7 +39,7 @@ If you are a Python developer and want to contribute code then the roadmap below
 
 
 * Built in update mechanism
-* Native helper applications for OSX/Win/Linux
+* Helper application(s) for OSX/Win/Linux
 * Global on deck section (aggregated local sections) at root of menu
 * MyPlex fast user switching
 * Utilise GZIP communication PMS->PlexConnect; enable/disable it depending on processor power vs network speed (LAN/WAN)
