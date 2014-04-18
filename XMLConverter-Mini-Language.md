@@ -57,7 +57,7 @@ URL(tag)
 ```
 
 ```
-MEDIAURL(tag)
+VIDEOURL(tag)
 ```
 
 ```
@@ -65,13 +65,8 @@ IMAGEURL(tag)
 ```
 
 ```
-BIGIMAGEURL(tag)
+MUSICURL(tag)
 ```
-
-```
-ADDR_PMS()
-```
-- returns host address of PMS, ie. '192.168.178.20:32400'
 
 ```
 episodestring(key:default:key:default:key:default)
