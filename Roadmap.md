@@ -42,6 +42,7 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Helper application(s) for OSX/Win/Linux
 * Global on deck section (aggregated local sections) at root of menu
 * MyPlex fast user switching
+* Separate media profiles for the ATV2 and ATV3 (reduce probability of transcoding on ATV3
 * Utilise GZIP communication PMS->PlexConnect; enable/disable it depending on processor power vs network speed (LAN/WAN)
 * Implement log rotation based on date and/or size
 * Aperture plugin working
