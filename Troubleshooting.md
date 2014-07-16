@@ -15,7 +15,7 @@ You are already running a DNS server, see [here](https://github.com/iBaa/PlexCon
 1. Disable you existing DNS server 
 1. If you understand what you are doing disable the PlexConnect DNS server (in settings.cfg) and configure your existing DNS server to redirect trailers.apple.com to PlexConnect
 
-# Symptons
+# Symptoms
 
 **"PlexConnect does not show the posters for your films and may error when trying to play media"**
 
