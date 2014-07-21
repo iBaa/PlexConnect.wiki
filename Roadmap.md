@@ -7,22 +7,24 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Refresh sections on servers via the ATV (press and hold select when the sections highlighted)
 * Validation of settings.cfg file (incorrect settings revert to default)
 * Flatten seasons if only one is present 
-* Ability to run PlexConnect as a service on Windows (see support/Win folder - note requires install of pyWin32 for your specific version of Python)
+* Ability to run PlexConnect as a service on Windows (see support/Win folder - note: requires install of pyWin32 for your specific version of Python)
 * Create a more relevant template for Home videos sections as opposed to reusing the Movies template
 * Support Plex dialogue boxes
 * Subtitle renderer
+* Stacked files: notify PMS of correct time to resume on other client
+* GUI: library view options for Grid, Bookcase
 
-**Underway:**
-* GUI improvements (possibly including fanart if the bugs can be worked out)
-* Fix stacked files support
+**Known issues:**
+* Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
+* Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
 
 **Not yet started:**
+* GUI improvements (possibly including fanart if the bugs can be worked out)
 * Option to show numbers (e.g. 8/10) instead of stars for ratings
 * Ability to play files from a section or from season one after the other (sequentially or randomly)
 * Handle broken channel messages (https://github.com/iBaa/PlexConnect/issues/213)
 * Explanations in the settings.cfg file for config options
 * Save settings.cfg at periodic intervals
-
 
 
 ### PlexConnect 0.5 (tentative)
