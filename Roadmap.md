@@ -10,10 +10,10 @@ If you are a Python developer and want to contribute code then the roadmap below
 * Ability to run PlexConnect as a service on Windows (see support/Win folder - note requires install of pyWin32 for your specific version of Python)
 * Create a more relevant template for Home videos sections as opposed to reusing the Movies template
 * Support Plex dialogue boxes
+* Subtitle renderer
 
 **Underway:**
 * GUI improvements (possibly including fanart if the bugs can be worked out)
-* Subtitle renderer
 * Fix stacked files support
 
 **Not yet started:**
