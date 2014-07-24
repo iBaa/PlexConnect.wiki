@@ -1,4 +1,23 @@
-**Now working towards v0.4 - for beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+**Now working towards v0.5 - are we? For beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+
+### [PlexConnect v0.4](https://github.com/iBaa/PlexConnect/releases/tag/v0.4)
+
+**High level changelog:**
+* Channels working in MyPlex
+* Refresh sections on servers via the ATV (press and hold select when the sections highlighted)
+* Validation of settings.cfg file (incorrect settings revert to default)
+* Flatten seasons if only one is present 
+* Ability to run PlexConnect as a service on Windows (see support/Win folder - note: requires install of pyWin32 for your specific version of Python)
+* Create a more relevant template for Home videos sections as opposed to reusing the Movies template
+* Support Plex dialogue boxes
+* Subtitle renderer
+* Stacked files: notify PMS of correct time to resume on other client
+* GUI: library view options for Grid, Bookcase
+
+**Known issues:**
+* Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
+* Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
+* Audio replay: only one song in a row. :-(
 
 ### [PlexConnect v0.3.1](https://github.com/iBaa/PlexConnect/releases/tag/v0.3.1)
 
@@ -7,7 +26,6 @@
 ### [PlexConnect v0.3](https://github.com/iBaa/PlexConnect/releases/tag/v0.3)
 
 **High level changelog:**
-
 * MyPlex / shared content support
 * Multi user support
 * Now playing support
@@ -20,7 +38,6 @@
 ### [PlexConnect v0.2](https://github.com/iBaa/PlexConnect/releases/tag/v0.2)
 
 **High level changelog:**
-
 * UI improvements (including 'On Deck' and 'Recently Added' shelves)
 * Unwatched episodes badge
 * Boost audio option
