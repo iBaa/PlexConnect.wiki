@@ -8,7 +8,7 @@
 - 6.1.x
 - 6.2
 
-**Note the 5.3 firmware is still being signed and has an untethered jailbreak so there is no reason to not move to this.**
+**Note the 5.3 firmware is still being signed for and has an untethered jailbreak, unless you have the 2013 revision of the ATV3.**
 
 ### Supported devices
 
