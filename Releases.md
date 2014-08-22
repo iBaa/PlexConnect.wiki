@@ -18,6 +18,7 @@
 * Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
 * Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
 * Audio replay: only one song in a row. :-(
+* Portuguese localisation - fixed in commit [6c00e3b](https://github.com/iBaa/PlexConnect/commit/6c00e3b0036a99ddcb0a3fad6827d0404265597c#diff-d41d8cd98f00b204e9800998ecf8427e).
 
 ### [PlexConnect v0.3.1](https://github.com/iBaa/PlexConnect/releases/tag/v0.3.1)
 
