@@ -2,11 +2,9 @@
 
 [The latest build](https://github.com/iBaa/PlexConnect/archive/master.zip) supports ATV firmwares...
 - 5.1 (Jan 2nd 2013 commit or later, although the audio/subs button on the pre-play screen does not appear)
-- 5.2
-- 5.3
-- 6.0.x
-- 6.1.x
-- 6.2
+- 5.2 / 5.3
+- 6.x
+- 7.0
 
 **The 5.3 firmware has an untethered jailbreak and is still being signed for on the ATV2 and ATV3 (original), although strangely not on the 2013 revision of the ATV3**
 
