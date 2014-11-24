@@ -24,7 +24,7 @@
 
 * Ensure you post your **'PlexConnect.log'** file to pastebin and post the link ('PlexConnect.log' is located in your PlexConnect folder). If possible, follow these steps to create a "more detailed fresh" one:
  * shutdown PlexConnect
- * in 'Settings.cfg', set loglevel to "High"
+ * in 'Settings.cfg', set loglevel to "High" (note the capital 'H')
  * delete the existing log file
  * restart PlexConnect
  * repeat the issue
