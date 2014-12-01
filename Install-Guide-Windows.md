@@ -39,5 +39,3 @@ If you wish to run PlexConnect as a service, so that it automatically starts at 
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
-
-© 2013 PlexConnect Team
