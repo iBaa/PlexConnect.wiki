@@ -168,6 +168,3 @@ Yes
 
 * **Is using a PMS that is not on my LAN supported?:**
 Yes but you will still need to run an instance of PlexConnect on the same LAN as the ATV you are using to access the remote PMS.
-
-
-© 2013 PlexConnect Team
