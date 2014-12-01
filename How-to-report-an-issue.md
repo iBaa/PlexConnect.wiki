@@ -30,5 +30,3 @@
  * repeat the issue
  * immediately close PlexConnect and post the log.
  * in 'Settings.cfg', set the loglevel back to "Normal"
-
-© 2013 PlexConnect Team
