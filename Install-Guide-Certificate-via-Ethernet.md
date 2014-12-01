@@ -10,5 +10,3 @@
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
-
-© 2013 PlexConnect Team
