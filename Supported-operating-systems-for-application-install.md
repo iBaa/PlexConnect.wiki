@@ -16,5 +16,3 @@
 * Virtualised operating systems
 
 **NB just because an operating system is not officially supported it does not mean it will not work, please let us know if you have success with them.**
-
-© 2013 PlexConnect Team
