@@ -109,5 +109,3 @@ Modify the logging behavior or change the path to PlexConnect.log (note that the
 loglevel = Normal [High, Off]
 logpath = .
 ```
-
-© 2013 PlexConnect Team
