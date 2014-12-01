@@ -137,5 +137,3 @@ PlexConnect escape characters
 &ocb; {  - opening curly brace
 &ccb; }  - closeing curly brace
 ```
-
-© 2013 PlexConnect Team
