@@ -19,5 +19,3 @@
 * **[XMLConverter Mini Language Reference](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)**
 * **[Roadmap](https://github.com/iBaa/PlexConnect/wiki/Roadmap)**
 * **[License](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)**
-
-© 2013 PlexConnect Team
