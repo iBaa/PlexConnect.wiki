@@ -24,5 +24,3 @@ Setups involving VMWare instances, VPN's or multiple subnets can cause PlexConne
 **Native apps on the ATV work much slower than before**
 
 The standard settings.cfg file uses Google (8.8.8.8) as the external DNS lookup, which can mask your location from the content delivery networks. Fix this by replacing the 8.8.8.8 in your settings.cfg file with the DNS server of you ISP.
-
-© 2013 PlexConnect Team
