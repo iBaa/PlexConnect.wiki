@@ -37,5 +37,3 @@ Place the **trailers.pem** and **trailers.cer** files into the following folder:
 ### You're now finished generating the SSL certificates. 
 
 [Return to the Windows Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows)
-
-© 2013 PlexConnect Team
