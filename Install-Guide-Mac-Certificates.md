@@ -33,5 +33,3 @@ Place the **trailers.pem** and **trailers.cer** files into the following folder:
 ### You're now finished generating the SSL certificates. 
 
 [Return to the Mac Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac)
-
-© 2013 PlexConnect Team
