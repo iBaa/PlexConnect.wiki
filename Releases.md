@@ -92,5 +92,3 @@ The PlexConnect 0.1 series will be the last release to support firmwares 5.01 an
 * Ability to use own DNS server
 * Ability to use own web server
 * Ability to change posters using aTV.
-
-© 2013 PlexConnect Team
