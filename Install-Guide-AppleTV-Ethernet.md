@@ -21,5 +21,3 @@ Now that PlexConnect is started and running it's time to complete the installati
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
-
-© 2013 PlexConnect Team
