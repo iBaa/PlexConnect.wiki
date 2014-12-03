@@ -2,6 +2,7 @@
 
 ### Documentation
 * **[Overview](https://github.com/iBaa/PlexConnect/wiki/Overview)**
+* **[Features & Limitations](https://github.com/iBaa/PlexConnect/wiki/Features-&-Limitations)**
 * **[Release Notes](https://github.com/iBaa/PlexConnect/wiki/Releases)** 
 
 ### Installation
