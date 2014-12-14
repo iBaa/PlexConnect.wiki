@@ -9,8 +9,8 @@
 * Save ATVSettings.cfg after changes
 
 **Known issues:**
-* missing support for Plex Home
-* no news on subtitles/stacked files replay over v0.4
+* Missing support for Plex Home
+* No news on subtitles/stacked files replay over v0.4
 
 ### [PlexConnect v0.4](https://github.com/iBaa/PlexConnect/releases/tag/v0.4)
 
