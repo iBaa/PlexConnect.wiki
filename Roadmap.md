@@ -6,7 +6,7 @@ If you are a Python developer and want to contribute code then the roadmap below
 ### Things to do...
 
 **Short Term... fix:**
-* support for Plex Home
+* Support for Plex Home
 * Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
 * Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
 
