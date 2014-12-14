@@ -1,16 +1,12 @@
 If you are a Python developer and want to contribute code then the roadmap below may help you identify specific areas for pull requests.
 
-### [PlexConnect v0.4-dev](https://github.com/iBaa/PlexConnect)
-
-* Revamped Audio/Music handling (for iOS>=7.0. That version got a new XML audio player... thanks Beats!)
-* GUI improvements: Fanart, Backgrounds... (needs PIL/Pillow library for Python)
-* Playlists support (video/audio): continuous play, shuffle, also for TVShow/Season/Episodes
-* Save ATVSettings.cfg after changes
+### [PlexConnect v0.5-dev](https://github.com/iBaa/PlexConnect)
 
 
 ### Things to do...
 
 **Short Term... fix:**
+* support for Plex Home
 * Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
 * Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
 
