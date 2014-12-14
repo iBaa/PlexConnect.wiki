@@ -1,4 +1,16 @@
-**Now working towards v0.5 - are we? For beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+**Now working towards v0.6. Yes, there are things to come... For beta-testing grab the latest from [PlexConnect on github](https://github.com/iBaa/PlexConnect).**
+
+### [PlexConnect v0.5](https://github.com/iBaa/PlexConnect/releases/tag/v0.5)
+
+**Major improvements:**
+* Revamped Audio/Music handling (for iOS>=7.0. That version got a new XML audio player... thanks Beats!)
+* GUI improvements: Fanart, Backgrounds... (needs PIL/Pillow library for Python)
+* Playlists support (video/audio): continuous play, shuffle, also for TVShow/Season/Episodes
+* Save ATVSettings.cfg after changes
+
+**Known issues:**
+* missing support for Plex Home
+* no news on subtitles/stacked files replay over v0.4
 
 ### [PlexConnect v0.4](https://github.com/iBaa/PlexConnect/releases/tag/v0.4)
 
