@@ -67,7 +67,7 @@ ADDPATH(key:default)
 ```
 
 ```
-URL(tag)
+URL(key:default:path add-on:query string)
 ```
 
 ```
