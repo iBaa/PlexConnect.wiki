@@ -47,6 +47,15 @@ sudo ./install.bash
 - ``sudo launchctl load /Library/LaunchDaemons/com.plex.plexconnect.bash.plist`` will restart the process.
 - ``sudo launchctl list | grep plexconnect`` indicates whether the process is running (first number, PID) or the return value (error, second number).
 
+### Sidenote: Need to update Python?
+
+I had a good experience following this manual by Wolf Paulus: [Installing / Updating Python on OSX] (http://wolfpaulus.com/jounal/mac/installing_python_osx/) (steps 1 to 5)
+
+Plus an additional step to allow the OSX firewall rule to stick: code sign Python.app - otherwise you might be asked over and over for permission to accept incoming calls. (Source: [Stackoverflow / OSX firewall to permanently remember Python] (http://stackoverflow.com/questions/15936801/how-can-i-permanently-accept-osx-firewall-allow-deny-confirmation-when-running-p))
+```
+sudo codesign -f -s - /System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app
+```
+
 ***
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
