@@ -56,7 +56,7 @@ Plus an additional step to allow the OSX firewall rule to stick: code sign Pytho
 sudo codesign -f -s - /System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app
 ```
 
-Also, for all the scripts located in ```/System/Library/Frameworks/Python.framework/Versions/2.7/bin``` (like ```easy_install```, ```pip```, ...) change the Magic Line to link to your moved python framework:, just adding the leading ```/System```:
+Also, for all the scripts located in ```/System/Library/Frameworks/Python.framework/Versions/2.7/bin``` (like ```easy_install```, ```pip```, ...) change the Magic Line to link to your moved python framework: just adding the leading ```/System```:
 ```
 #!/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python
 ```
