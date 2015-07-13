@@ -45,4 +45,4 @@ So within some limits, you can do with the code whatever you want. However, if y
 
 The software is provided as is. It might work as expected - or not. Just don't blame us.
 
-[Donation]: http://forums.plexapp.com/index.php/topic/80675-donations-donations/
+[Donation]: https://forums.plex.tv/discussion/80675/donations-donations/p1
