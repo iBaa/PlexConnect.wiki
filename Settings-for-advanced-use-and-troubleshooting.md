@@ -82,7 +82,7 @@ ip_plexconnect = 0.0.0.0
 ### Manual override of used WebServer Port
 
 Your aTV will request data from ports 80 (http) as well as 443 (https). Change to port configuration of PlexConnect only if you have other means of handling the requests or port forwarding rules in place.
-See also the forum for the stickies on [OSX server](http://forums.plexapp.com/index.php/topic/71085-a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/) and [Windows server](http://forums.plexapp.com/index.php/topic/70321-running-with-local-dns-server-and-iis/).
+See also the forum for the stickies on [OSX server](https://forums.plex.tv/discussion/71085/a-guide-to-how-i-got-plexconnect-running-on-os-x-server-107/p01) and [Windows server](https://forums.plex.tv/discussion/70321/running-with-local-dns-server-and-iis/p01).
 
 ```
 port_webserver = 80
