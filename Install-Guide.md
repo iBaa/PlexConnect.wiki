@@ -4,7 +4,7 @@ Before you begin...
 - Ensure you have Python 2.7.x installed - eg. OSX 10.7+ has this pre-installed. **(3.x is not supported)**.
 - [Download the latest version of PlexConnect] (https://github.com/iBaa/PlexConnect/archive/master.zip).
 - Ensure your PlexConnect machine has a fixed IP - ie. set an IP reservation on your DHCP master. See this [Lifehacker Guide] (http://lifehacker.com/5822605/how-to-set-up-dhcp-reservations-so-you-never-have-to-check-an-ip-address-again) for additional hints.
-- Ensure a recent [Plex Media Server] (http://www.plexapp.com) is installed, running and has access to all your media.
+- Ensure a recent [Plex Media Server] (https://www.plex.tv) is installed, running and has access to all your media.
 
 
 ### Setup your Host
@@ -34,4 +34,4 @@ Submitting issues...
 - [Report an issue] (https://github.com/iBaa/PlexConnect/wiki/How-to-report-an-issue)
 
 Community help...
-- [The PlexConnect forum] (http://forums.plexapp.com/index.php/forum/136-appletv-plexconnect/)
+- [The PlexConnect forum] (https://forums.plex.tv/categories/appletv-plexconnect)
