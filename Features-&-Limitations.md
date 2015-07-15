@@ -47,16 +47,11 @@ Prerequisite
 - iOS6.0 or later
 - PIL/Pillow installed for merging fanart with gradient templates.
 
-### MyPlex
+### MyPlex & Plex Home
 
 - provides client authentication when poking your PMS
 - browse shared libraries, show shared content
 
 Limitation
 - no fast user switching
-- no sign in by 4-digit-id
-
-### Plex Home
-
-Limitation
-- big one... currently not supported at all :-(
+- no support for 4-digit myPlex sign in
