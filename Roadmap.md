@@ -2,11 +2,18 @@ If you are a Python developer and want to contribute code then the roadmap below
 
 ### [PlexConnect v0.5-dev](https://github.com/iBaa/PlexConnect)
 
+### Done
+
+* Plex Home
+* Global Search
+* XML template structure rework (under the hood)
+* Tabbed playlist
+* Media Badges in preplay screen
 
 ### Things to do...
 
 **Short Term... fix:**
-* Support for Plex Home
+* PMS SSL/encryption
 * Subtitle renderer: sync issue after RW/FF/jumping in the file - currently blaming PMS/transcoder?!?
 * Stacked files: resume into subsequent parts - aTV's "playlist" doesn't seem to support that.
 
