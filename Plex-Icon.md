@@ -7,6 +7,7 @@ Want to replace the hijacked app icon with a Plex icon ? Follow this procedure:
    5. Now the icon should show up and its all done you can now reconnect the internet
 
 Icons you can intercept
+```
 'www.icloud.com': 'iMovieNewAuth',
 'atv.hbogo.com': 'vega',
 'atv.qello.com': 'qello',
@@ -52,3 +53,4 @@ Icons you can intercept
 'aptve-fx.foxneodigital.com': 'com.fxnow.appletv',
 'festival.itunes.apple.com': 'com.festival.appletv',
 's.aolcdn.com': 'com.aolon.appletv'
+```
