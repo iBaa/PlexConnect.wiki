@@ -11,14 +11,14 @@ It is not possible to change icon names but you can change one icon image. This 
 
 ### What if I want to intercept another app and not trailers ?
 
-You can do it, but before running the above procedure you need to edit `Settings.cfg`. Here is an example:
+You can do it, but before running the above procedure you need to edit `Settings.cfg` an restart PlexConnect. Here is an example:
 ```
 intercept_atv_icon = True
 icon = wsj
 hosttointercept = video-api-secure.wsj.com
 certfile = /share/PlexConnect/certificates/marketwatch.pem
 ```
-Restart PlexConnect so that changes in `Settings.cfg` are applied, and then run the above procedure. These are the icons that you can can intercept:
+These are the icons that you can can intercept:
 ```
 'www.icloud.com': 'iMovieNewAuth',
 'atv.hbogo.com': 'vega',
