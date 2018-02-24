@@ -1,6 +1,6 @@
 ### Want to replace the hijacked app icon with a Plex icon ?
 
-It is not possible to change icon names but you can change one icon image. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
+It is not possible to change icon names but you can change the icon image of the intercepted app. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
 
    1. Unplug Internet cable from your modem/router, otherwise ATV will pull the icon from apple site
    2. On your ATV go to general and reset to factory settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
