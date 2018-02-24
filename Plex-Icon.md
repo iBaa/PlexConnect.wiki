@@ -1,13 +1,6 @@
 ### Want to replace the hijacked app icon with a Plex icon ?
 
-It is not possible to change icon names, but you can change icon image. This should be consistent with other parameters in `Settings.cfg`, for example:
-```
-intercept_atv_icon = True
-icon = wsj
-hosttointercept = video-api-secure.wsj.com
-certfile = /share/PlexConnect/certificates/marketwatch.pem
-```
-Restart PlexConnect so that changes in `Settings.cfg` are applied, and then:
+It is not possible to change icon names but you can change one icon image. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
 
    1. Unplug Internet cable from your modem/router, otherwise ATV will pull the icon from apple site
    2. On your ATV go to general and reset to factory settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
@@ -16,7 +9,16 @@ Restart PlexConnect so that changes in `Settings.cfg` are applied, and then:
    5. Connect internet cable to your modem/router. After some seconds all icons will appear, including the Plex icon
    6. Update remaining ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates (al this has been cleared by the reset process)
 
-Icons you can intercept
+### What if I want to intercept another app and not trailers ?
+
+You can do it, but before running the above procedure you need to edit `Settings.cfg`. Here is an example:
+```
+intercept_atv_icon = True
+icon = wsj
+hosttointercept = video-api-secure.wsj.com
+certfile = /share/PlexConnect/certificates/marketwatch.pem
+```
+Restart PlexConnect so that changes in `Settings.cfg` are applied, and then run the above procedure. These are the icons that you can can intercept:
 ```
 'www.icloud.com': 'iMovieNewAuth',
 'atv.hbogo.com': 'vega',
