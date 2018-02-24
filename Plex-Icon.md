@@ -2,7 +2,7 @@ Want to replace the hijacked app icon with a Plex icon ? Follow this procedure:
 
    1. Disconnect Internet cable from your modem/router This is critical or it will pull the icon from apple
    2. On your ATV go to general and reset to factory settings
-   3. Setup your ATV, and in DNS Settings put PlexConnect's dns server
+   3. Setup language and LAN settings. In DNS Settings put PlexConnect's dns server
    4. Reboot the ATV and the icon should show up
    5. Reconnect internet cable to your router
    6. Update ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates
