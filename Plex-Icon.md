@@ -18,7 +18,7 @@ icon = wsj
 hosttointercept = video-api-secure.wsj.com
 certfile = /share/PlexConnect/certificates/marketwatch.pem
 ```
-These are the icons that you can can intercept:
+These are the hosts/icons that you can can intercept:
 ```
 'www.icloud.com': 'iMovieNewAuth',
 'atv.hbogo.com': 'vega',
