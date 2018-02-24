@@ -27,7 +27,7 @@ port_pms = 32400
 
 ## Plex Icon
 
-When you decide to hijack a certain ATV application (such as trailers) to access Plex instead, the main ATV menu continues to use the original name and icon. If you want you can replace the icon with a Plex one following [this procedure](https://github.com/iBaa/PlexConnect/wiki/Plex-Icon). Unfortunately it's not possible to chage its name to Plex.
+When you decide to hijack a certain ATV application (such as trailers) to access Plex the main ATV menu continues to use the original name and icon. If may replace the icon with a Plex one following [this procedure](https://github.com/iBaa/PlexConnect/wiki/Plex-Icon). Unfortunately it's not possible to chage its name to Plex.
 
 ## DNSServer
 ### Disabling the PlexConnect DNS server to use your own
