@@ -7,7 +7,7 @@ It is not possible to change icon names but you can change one icon image. This 
    3. Setup DNS Settings to use PlexConnect's IP address
    4. Reboot the ATV and only two icons apear (`Computers` and `Settings`)
    5. Connect internet cable to your modem/router. After some seconds all icons will appear, including the Plex icon
-   6. Update remaining ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates (al this has been cleared by the reset process)
+   6. Update remaining ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates (all this was cleared by the reset process)
 
 ### What if I want to intercept another app and not trailers ?
 
