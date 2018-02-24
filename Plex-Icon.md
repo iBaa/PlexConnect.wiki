@@ -7,6 +7,8 @@ Want to replace the hijacked app icon with a Plex icon ? Follow this procedure:
    5. Reconnect internet cable to your router. Now all icons will appear, including the Plex icon
    6. Update ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates
 
+It is not possible to change the name of the icon.
+
 Icons you can intercept
 ```
 'www.icloud.com': 'iMovieNewAuth',
