@@ -14,7 +14,7 @@ It is not possible to change icon names but you can change one icon image. This 
 You can do it, but before running the above procedure you need to edit `Settings.cfg` an restart PlexConnect. Here is an example:
 ```
 intercept_atv_icon = True
-icon = wsj
+icon = com.wsjlive.appletv.v2
 hosttointercept = video-api-secure.wsj.com
 certfile = /share/PlexConnect/certificates/marketwatch.pem
 ```
