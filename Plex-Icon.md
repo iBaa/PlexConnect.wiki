@@ -1,14 +1,17 @@
 Want to replace the hijacked app icon with a Plex icon ? Follow this procedure:
 
-   1. Disconnect Internet cable from your modem/router This is critical or it will pull the icon from apple
-   2. On your ATV go to general and reset to factory settings
-   3. Setup language and LAN settings. In DNS Settings put PlexConnect's dns server
-   4. Reboot the ATV and only two icons apear (Computers and Settings)
-   5. Reconnect internet cable to your router. Now all icons will appear, including the Plex icon
-   6. Update ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates
+   1. Unplug Internet cable from your modem/router, otherwise ATV will pull the icon from apple site
+   2. On your ATV go to general and reset to factory settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
+   3. Setup DNS Settings to use PlexConnect's IP address
+   4. Reboot the ATV and only two icons apear (`Computers` and `Settings`)
+   5. Connect internet cable to your modem/router. After some seconds all icons will appear, including the Plex icon
+   6. Update remaining ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates (al this has been cleared by the reset process)
 
-It is not possible to change the name of the icon.
-
+It is not possible to change the name of the icon, but you can specify which app will have it's icon replaced by the Plex one, for example:
+```
+intercept_atv_icon = True
+icon = wsj
+```
 Icons you can intercept
 ```
 'www.icloud.com': 'iMovieNewAuth',
