@@ -7,7 +7,7 @@ Want to replace the hijacked app icon with a Plex icon ? Follow this procedure:
    5. Connect internet cable to your modem/router. After some seconds all icons will appear, including the Plex icon
    6. Update remaining ATV settings (displayed apps, dolby, time zone, bluetooth pairings, atv name, etc) and load certificates (al this has been cleared by the reset process)
 
-It is not possible to change the name of the icon, but you can specify which app will have it's icon replaced by the Plex one. This should be consistent with other parameters in `Settings.cfg`, for example:
+It is not possible to change icon's name, but you can specify which app will have it's icon replaced by the Plex one. This should be consistent with other parameters in `Settings.cfg`, for example:
 ```
 intercept_atv_icon = True
 icon = wsj
