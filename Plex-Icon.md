@@ -11,7 +11,7 @@ It is not possible to change icon names but you can change the icon image of the
 
 ### What if I want to intercept another app and not trailers ?
 
-You can do it, but before running the above procedure you need to edit `Settings.cfg` an restart PlexConnect. Here is an example:
+You can do it, but before running the above procedure you need to edit `Settings.cfg` and restart PlexConnect. Here is an example:
 ```
 intercept_atv_icon = True
 icon = com.wsjlive.appletv.v2
