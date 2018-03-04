@@ -4,9 +4,9 @@ PlexConnect launches two services by default:
 
 If you install PlexConnect in a device where another service is listening to any of these ports, PlexConnect will not start with the default parameters. Here is what you can do:
 ### Port 53
-A DNS server is already running, you need to find the process disable it.
-
-If you are running Ubuntu check [this](http://www.ubuntugeek.com/how-to-disable-dnsmasq-in-ubuntu-12-04precise.html) for specific information about dnsmasq and how to disable it.
+A DNS server is already running. You have two options:
+1. If you don't need this DNS service, then disable it (in Ubuntu check [this](http://www.ubuntugeek.com/how-to-disable-dnsmasq-in-ubuntu-12-04precise.html) for specific information about dnsmasq and how to disable it)
+2. If you need it, then parametrize it to route `trailers.apple.com` and `atv.plexconnect` disable PlexConnect's DNS service (using the `enable_dnsserver = False` parameter in `Settings.cfg`)
 
 ### Port 80
 A program is already using port 80, you either need to **disable it** or **change the port** it is using.
