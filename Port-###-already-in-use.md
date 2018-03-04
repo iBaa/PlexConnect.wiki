@@ -25,6 +25,7 @@ These are likely candidates:
 - Apache
 - Nginx
 - Skype
+
 Some of these programs can be disabled, others (such as NAS web UI's) can be parametrized to use different ports, but when Apache or Ngingx are used it's often necessary to establish reverse proxy rules.
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
