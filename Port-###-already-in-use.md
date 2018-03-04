@@ -1,6 +1,7 @@
 PlexConnect launches two services by default:
 1. DNS - intercepts DNS requests from ATV, routes `trailers` requests to the WebServer and the rest to a real DNS (`ip_pms=` parameter in `Settings.cfg`). This service requires port 53 (by default)
 2. WebServer - receives `trailers` requests from ATV and processes them. This service requires ports 80 and 443 (by default)
+
 If you install PlexConnect in a device where another service is listening to any of these ports, PlexConnect will not start with the default parameters. Here is what you can do:
 ### Port 53
 A DNS server is already running, you need to find the process disable it.
