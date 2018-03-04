@@ -17,6 +17,7 @@ If a program is already using port 80 (or ports 80 and 443) there are three opti
 To identify which programs are using these ports you need to open a command line and give one of these commands:
 - Windows `netstat`
 - Linux, OSX, and most NAS `lsof -i -P`
+
 These are likely candidates:
 - WWW Publishing Service (Windows 10)
 - Web server, including Internet sharing (OSX, Windows, Linux, NAS)
