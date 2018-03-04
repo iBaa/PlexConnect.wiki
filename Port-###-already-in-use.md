@@ -2,42 +2,30 @@ PlexConnect launches two services by default:
 1. DNS - intercepts DNS requests from ATV, routes `trailers` requests to the WebServer and the rest to a real DNS (`ip_pms=` parameter in `Settings.cfg`). This service requires port 53 (by default)
 2. WebServer - receives `trailers` requests from ATV and processes them. This service requires ports 80 and 443 (by default)
 
-If you install PlexConnect in a device where another service is listening to any of these ports, PlexConnect will not start with the default parameters. Here is what you can do:
+If you install PlexConnect in a device where another service is listening to any of these ports, PlexConnect will not start with the default parameters. One possible solution is to install a docker version of PlexConnect (such as https://hub.docker.com/r/izzno/plexconnect/) so that you don't have port conflicts, but there are other options:
 ### Port 53
 A DNS server is already running. You have two options:
 1. If you don't need this DNS service, then disable it (in Ubuntu check [this](http://www.ubuntugeek.com/how-to-disable-dnsmasq-in-ubuntu-12-04precise.html) for specific information about dnsmasq and how to disable it)
-2. If you need it, then parametrize it to route `trailers.apple.com` and `atv.plexconnect` disable PlexConnect's DNS service (using the `enable_dnsserver = False` parameter in `Settings.cfg`)
+2. If you need it, then parametrize it to route `trailers.apple.com` and `atv.plexconnect` to the IP where PlexConnect is listening, and disable PlexConnect's DNS service (using the `enable_dnsserver = False` parameter in `Settings.cfg`)
 
-### Port 80
-A program is already using port 80, you either need to **disable it** or **change the port** it is using.
+### Ports 80 and 443
+If a program is already using port 80 (or ports 80 and 443) there are three options:
+1. Disable it
+2. Run it on different ports
+3. Run PlexConnect's WebService on different ports (such as 81/444) and establish reverse proxy rules
 
-**The likely candidates:**
-
-* **OSX:** Web server (including Internet sharing being on)
-
-* **Windows:** IIS or other web server  (NB also check windows activation services in services)
-
-* **Linux:** Web server
-
-* **NAS:** Web server (often for web management of the NAS; in this case look to change the port it uses)
-
-
-**Other programs that may cause you problems with port 80:**
-
-* **Skype** can sometimes hog port 80, go into the advanced connection preferences and disable "use port 80".
-
-* We have had one report of a program hogging port 80 but not showing up using the above because it did not open ports per se, instead it was capturing traffic on port 80 for development testing (a standard user is unlikely to come across this).
-
-**How to find out what program is using port 80:**
-
-* **OSX:** Enter the following (without the quotes) in the terminal "sudo lsof -i -P" and look to see in the output what is using port 80 
-
-* **Windows:** Use the netstat tool in the windows command prompt to let you know which application is already using port 80.
-
-### Port 443
-A process is bound to port 443. You need to find the process disable it.
-
-***
+To identify which programs are using these ports you need to open a command line and give one of these commands:
+- Windows `netstat`
+- Linux, OSX, and most NAS `lsof -i -P`
+These are likely candidates:
+- WWW Publishing Service (Windows 10)
+- Web server, including Internet sharing (OSX, Windows, Linux, NAS)
+- IIS (Windows)
+- Web management UI (NAS)
+- Apache
+- Nginx
+- Skype
+Some of these programs can be disabled, others (such as NAS web UI's) can be parametrized to use different ports, but when Apache or Ngingx are used it's often necessary to establish reverse proxy rules.
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
 
