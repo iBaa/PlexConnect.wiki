@@ -57,4 +57,4 @@ This is done using the `hosttointercept =` parameter in **Settings.cfg**. For ex
 - Generate certificates using the procedure for [OSX](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates) replacing `-subj "/C=US/CN=trailers.apple.com"` with `-subj "/C=US/CN=kortv.com"`
 - Load certificates in the ATV using the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
 
-If you give the certificates another name, such as **kortv.pem** **kortv.cer** and **kortv.key**, you need to update `certfile` parameter in `Settings.cfg` accordingly. In this case you also need to modify reverse proxy rules (only if you are using them).
+If you give the certificates another name, such as **kortv.pem** **kortv.cer** and **kortv.key**, you need to update `certfile` parameter in `Settings.cfg` accordingly. In this case you also need to modify [reverse proxy rules](https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use) (only if you are using them).
