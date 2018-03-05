@@ -18,5 +18,4 @@
 
 ### Developers
 * **[XMLConverter Mini Language Reference](https://github.com/iBaa/PlexConnect/wiki/XMLConverter-Mini-Language)**
-* **[Roadmap (obsolete)](https://github.com/iBaa/PlexConnect/wiki/Roadmap)**
 * **[License](https://github.com/iBaa/PlexConnect/wiki/Licensing-terms)**
