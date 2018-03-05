@@ -55,4 +55,4 @@ Basically you need to:
 This is done using the `hosttointercept =` parameter in **Settings.cfg**. For example, if you want to intercept **Kor TV** you will code `hosttointercept = kortv.com`
 ### Generate certificates for it
 - To generate certificates use the procedure described here replacing **trailers.apple.com** with **kortv.com**
-- To load certificates use the procedure described here replacing **trailers.apple.com** with **kortv.com**
+- To load certificates use the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
