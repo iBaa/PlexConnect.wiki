@@ -1,4 +1,19 @@
-PlexConnect intercepts **Trailers** by default but you can opt to intercept other Apps. This is the list:
+PlexConnect intercepts **Trailers** by default but you can opt to intercept other Apps (see laist at the end). Basically you need to:
+1. Specify which App is intercepted
+2. Generate certificates for it
+3. (optionally) Replace its icon with the Plex icon
+
+The following examples assume that you are intercepting KorTV.
+### Specify which App is intercepted
+This is done using the `hosttointercept = kortv.com` parameter in **Settings.cfg**.
+### Generate certificates for it
+- Generate certificates using the procedure for [OSX](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates) replacing `-subj "/C=US/CN=trailers.apple.com"` with `-subj "/C=US/CN=kortv.com"`
+- Load certificates in the ATV using the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
+
+If you give the certificates another name, such as **kortv.pem** **kortv.cer** and **kortv.key**, you need to update `certfile` parameter in `Settings.cfg` accordingly. In this case you also need to modify [reverse proxy rules](https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use) (only if you are using them).
+### Replace App icon with Plex icon
+Edit `Settings.cfg` so that `icon = com.wkntv.appletv` and then follow [this procedure](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon).
+### List of Apps that can be intercepted
 ```
 'www.icloud.com': 'iMovieNewAuth'
 'atv.hbogo.com': 'vega'
@@ -46,18 +61,5 @@ PlexConnect intercepts **Trailers** by default but you can opt to intercept othe
 'festival.itunes.apple.com': 'com.festival.appletv'
 's.aolcdn.com': 'com.aolon.appletv'
 ```
-Basically you need to:
-1. Specify which App is intercepted
-2. Generate certificates for it
-3. (optionally) Replace its icon with the Plex icon
-
-The following examples assume that you are intercepting KorTV.
-### Specify which App is intercepted
-This is done using the `hosttointercept = kortv.com` parameter in **Settings.cfg**.
-### Generate certificates for it
-- Generate certificates using the procedure for [OSX](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates) replacing `-subj "/C=US/CN=trailers.apple.com"` with `-subj "/C=US/CN=kortv.com"`
-- Load certificates in the ATV using the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
-
-If you give the certificates another name, such as **kortv.pem** **kortv.cer** and **kortv.key**, you need to update `certfile` parameter in `Settings.cfg` accordingly. In this case you also need to modify [reverse proxy rules](https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use) (only if you are using them).
-### Replace App icon with Plex icon
-Edit `Settings.cfg` so that `icon = com.wkntv.appletv` and then follow [this procedure](https://github.com/iBaa/PlexConnect/wiki/Changing-the-Trailer-app-icon).
+- The first value of each line goes into `hosttointercept = ` and is also used to generate certificates
+- The second value of each line goes into `icon = `
