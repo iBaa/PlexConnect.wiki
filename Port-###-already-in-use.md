@@ -72,7 +72,47 @@ Here is a nginx .conf file that you can adapt:
         }
     }
 ```
+Here are two apache vhost.conf files that you can adapt:
+```
+<IfModule !proxy_module>
+LoadModule proxy_module modules/mod_proxy.so
+</IfModule>
+<IfModule !proxy_http_module>
+LoadModule proxy_http_module modules/mod_proxy_http.so
+</IfModule>
 
+NameVirtualHost *:80
+
+<VirtualHost *:80>
+    ServerName trailers.apple.com
+    ProxyPreserveHost On
+    AllowEncodedSlashes NoDecode
+    ProxyPass / http://192.168.1.170:81/ nocanon
+    ProxyPassReverse / http://192.168.1.170:81/
+</VirtualHost>
+```
+```
+<IfModule !proxy_module>
+LoadModule proxy_module modules/mod_proxy.so
+</IfModule>
+<IfModule !proxy_http_module>
+LoadModule proxy_http_module modules/mod_proxy_http.so
+</IfModule>
+
+NameVirtualHost *:443
+
+<VirtualHost *:443>
+    ServerName trailers.apple.com
+    SSLEngine On
+    SSLProxyEngine On
+    SSLCertificateFile /usr/local/plexconnect/etc/certificates/trailers.cer
+    SSLCertificateKeyFile /usr/local/plexconnect/etc/certificates/trailers.key
+    ProxyRequests Off
+    ProxyPreserveHost On
+    ProxyPass / https://192.168.1.170:444/
+    ProxyPassReverse / https://192.168.1.170:444/
+</VirtualHost>
+```
 
 [Return to Install Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide)
 
