@@ -1,4 +1,4 @@
-PlexConnect intercepts `trailers` by default but you can opt to intercept other Apps. This is the list:
+PlexConnect intercepts **Trailers** by default but you can opt to intercept other Apps. This is the list:
 ```
 'www.icloud.com': 'iMovieNewAuth'
 'atv.hbogo.com': 'vega'
@@ -46,3 +46,13 @@ PlexConnect intercepts `trailers` by default but you can opt to intercept other 
 'festival.itunes.apple.com': 'com.festival.appletv'
 's.aolcdn.com': 'com.aolon.appletv'
 ```
+Basically you need to:
+1. Specify which App is intercepted
+2. Generate certificates for it
+3. (optionally) Replace its icon with the Plex icon
+
+### Specify which App is intercepted
+This is done using the `hosttointercept =` parameter in **Settings.cfg**. For example, if you want to intercept **Kor TV** you will code `hosttointercept = kortv.com`
+### Generate certificates for it
+- To generate certificates use the procedure described here replacing **trailers.apple.com** with **kortv.com**
+- To load certificates use the procedure described here replacing **trailers.apple.com** with **kortv.com**
