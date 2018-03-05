@@ -1,4 +1,4 @@
-PlexConnect intercepts **Trailers** by default but you can opt to intercept other Apps (see laist at the end). Basically you need to:
+PlexConnect intercepts **Trailers** by default but you can intercept another App instead (see list at the bottom). Basically you need to:
 1. Specify which App is intercepted
 2. Generate certificates for it
 3. (optionally) Replace its icon with the Plex icon
