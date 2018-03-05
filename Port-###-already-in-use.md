@@ -29,16 +29,16 @@ These are likely candidates:
 
 Some of these programs can be disabled, others (such as NAS web UI's) can be parametrized to use different ports, but when Apache or Ngingx are used it's often necessary to establish reverse proxy rules.
 
-Here is a nginx .conf file (you need to change the path to the certificate file):
+Here is a nginx .conf file that you can adapt for your case:
 ```
     server {
         listen 443 ssl;
         listen [::]:443 ssl;
 
-        server_name %pc_host_name%;
+        server_name trailers.apple.com;
 
-        ssl_certificate /usr/local/plexconnect/etc/certificates/%cert_name%.pem;
-        ssl_certificate_key /usr/local/plexconnect/etc/certificates/%cert_name%.key;
+        ssl_certificate /usr/local/plexconnect/etc/certificates/trailers.pem;
+        ssl_certificate_key /usr/local/plexconnect/etc/certificates/trailers.key;
 
         location / {
             proxy_set_header        Host                $host;
@@ -48,7 +48,7 @@ Here is a nginx .conf file (you need to change the path to the certificate file)
             proxy_intercept_errors  on;
             proxy_http_version      1.1;
 
-            proxy_pass https://%pc_ip_nas%:444;
+            proxy_pass https://192.168.1.170:444;
 
         }
     }
@@ -57,7 +57,7 @@ Here is a nginx .conf file (you need to change the path to the certificate file)
         listen 80;
         listen [::]:80;
 
-        server_name %pc_host_name%;
+        server_name trailers.apple.com;
 
         location / {
             proxy_set_header        Host                $host;
@@ -67,7 +67,7 @@ Here is a nginx .conf file (you need to change the path to the certificate file)
             proxy_intercept_errors  on;
             proxy_http_version      1.1;
 
-            proxy_pass http://%pc_ip_nas%:81;
+            proxy_pass http://192.168.1.170:81;
 
         }
     }
