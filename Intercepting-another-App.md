@@ -51,8 +51,9 @@ Basically you need to:
 2. Generate certificates for it
 3. (optionally) Replace its icon with the Plex icon
 
+The following examples assume that you are intercepting KorTV.
 ### Specify which App is intercepted
-This is done using the `hosttointercept =` parameter in **Settings.cfg**. For example, if you want to intercept **Kor TV** you will code `hosttointercept = kortv.com`
+This is done using the `hosttointercept = kortv.com` parameter in **Settings.cfg**.
 ### Generate certificates for it
 - Generate certificates using the procedure for [OSX](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates) replacing `-subj "/C=US/CN=trailers.apple.com"` with `-subj "/C=US/CN=kortv.com"`
 - Load certificates in the ATV using the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
