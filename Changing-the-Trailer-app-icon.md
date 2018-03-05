@@ -1,4 +1,5 @@
-### For jailbroken ATVs please see the "/support/aTV_jailbreak" folder within the PlexConnect folder.
+### For jailbroken ATVs
+Please see the "/support/aTV_jailbreak" folder within the PlexConnect folder.
 
 ### For non-jailbroken ATVs
 It is not possible to change icon names but you can change the icon image of the intercepted app. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
