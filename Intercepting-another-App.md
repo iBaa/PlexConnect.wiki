@@ -1,11 +1,11 @@
 PlexConnect intercepts **Trailers** by default but you can intercept another App instead (see list at the bottom). Basically you need to:
-1. Specify which App is intercepted
+1. Decide which App is intercepted
 2. Generate certificates for it
 3. (optionally) Replace its icon with the Plex icon
 
 The following examples assume that you are intercepting KorTV.
-### Specify which App is intercepted
-This is done using the `hosttointercept = kortv.com` parameter in **Settings.cfg**.
+### Decide which App is intercepted
+This is specified using the `hosttointercept = kortv.com` parameter in **Settings.cfg**.
 ### Generate certificates for it
 - Generate certificates using the procedure for [OSX](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates) or [Windows](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates) replacing `-subj "/C=US/CN=trailers.apple.com"` with `-subj "/C=US/CN=kortv.com"`
 - Load certificates in the ATV using the procedure described [here](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
