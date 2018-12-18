@@ -26,6 +26,7 @@ Before you begin...
 
 ### Troubleshooting
 FAQ and (more specific) common issues...
+- Empty libraries: if the ATV is not signed-in to plex.tv you need to authorize the PlexConnect IP, as well as ATV IP, using Plex Media Server network settings 
 - [Frequently Asked Questions] (https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
 - [Port ### already in use] (https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use)
 - [Failed to access certificate] (https://github.com/iBaa/PlexConnect/wiki/Failed-to-access-certificate)
