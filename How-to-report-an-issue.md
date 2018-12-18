@@ -1,4 +1,4 @@
-**Before [posting an issue on the forum](https://forums.plex.tv/categories/appletv-plexconnect) please ensure you first read the FAQ to ensure it is not answered there and then copy and paste this template, filled in, to the forum (without doing this you may get no support from the team):**
+**Before [posting an issue on the forum](https://forums.plex.tv/tags/c/third-party/apps-tools/plexconnect) please ensure you first read the FAQ to ensure it is not answered there and then copy and paste this template, filled in, to the forum (without doing this you may get no support from the team):**
 
 * Your ATV model (2 or 3) and firmware version (found under the ATV settings > general > about > Apple TV software):
 
