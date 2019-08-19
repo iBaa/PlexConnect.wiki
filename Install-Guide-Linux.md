@@ -1,7 +1,7 @@
 ![Linux](https://f.cloud.github.com/assets/5504298/1209641/be5c9304-25ed-11e3-9a6b-fa397d523dc7.png)
 ### Overview
 Because your specific Linux implementation can vary wildly from others, this guide is just a general overview. 
-A fantastic thread by Wilsoncd2 can be found [here] (http://forums.plexapp.com/index.php/topic/71220-linux-install-for-plex-connect/?hl=linux) which may provide ideas for your Linux configuration.
+A fantastic thread by Wilsoncd2 can be found [here] (https://forums.plex.tv/t/linux-install-for-plex-connect/36274/15) which may provide ideas for your Linux configuration.
 
 1. Extract PlexConnect
 2. Create Certificates and install them on the AppleTV and PlexConnect server
