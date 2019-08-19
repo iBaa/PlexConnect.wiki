@@ -7,7 +7,7 @@ sudo ./PlexConnect_daemon.bash status
 sudo ./PlexConnect_daemon.bash stop 
 
 
-Setting the daemon to autostart on different flavours of Linux/*nix may require slightly different approaches, some of these are outlined or linked to below (if you see any errors or additions please message f00b4r on the forums):
+Setting the daemon to autostart on different flavours of Linux/*nix may require slightly different approaches, some of these are outlined or linked to below (if you see any errors or additions please message moody_blue on the forums):
 
 [Ubuntu](https://forums.plex.tv/t/using-plexconnect_daemon/56750)
 
