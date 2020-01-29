@@ -11,4 +11,4 @@ Different users have different requirements, it's up to you to judge what's best
 ### Jailbreaking the AppleTV 3
 This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15)
 
-It is recommended to start with a "clean" situation (ATV reset to factory settings), this can be achieved using a PC with Windows and iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028). This same process can be used to remove the jailbreak.
+It is recommended to start with a "clean" situation (ATV reset to factory settings), this can be done using a PC with Windows and iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028). This same process can be used to remove the jailbreak.
