@@ -21,3 +21,15 @@ First we need to install python:
 bla bla
 bla bla bla
 ```
+
+Next we install PlexConnect:
+```
+bla bla
+bla bla bla
+```
+
+And finally we setup the ATV3 to autorun PlexConnect on boot:
+```
+bla bla
+bla bla bla
+```
