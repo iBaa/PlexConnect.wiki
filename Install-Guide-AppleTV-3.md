@@ -14,7 +14,7 @@ This can be done using the process explained [here](https://kubadownload.com/new
 It is recommended to start with a "clean" situation (ATV reset to factory settings), this can be done in the ATV menus, or using iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028). The later can also be used to remove the jailbreak.
 
 ### Install PlexConnect
-Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine`.
+Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine` (you may change it after the jailbreak).
 First we need to install some prerequisites:
 ```
 bla bla
