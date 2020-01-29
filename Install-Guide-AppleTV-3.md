@@ -15,7 +15,7 @@ It is recommended to start with a "clean" situation (ATV reset to factory settin
 
 ### Install PlexConnect
 Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine` (you may change it after the jailbreak).
-First we need to install some prerequisites:
+First we need to install python:
 ```
 bla bla
 bla bla bla
