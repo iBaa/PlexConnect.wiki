@@ -1,7 +1,5 @@
 ### Setup your aTV
 
-![AppleTV](https://f.cloud.github.com/assets/5504298/1211909/a3824f56-2610-11e3-9524-7373ac18a3b3.png)
-
 - DNS Configuration: [AppleTV on Ethernet] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet) or [AppleTV Wi-Fi] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
 - Certificate Installation: [Network via PlexConnect (preferred)] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet) or [USB / iPhone Configuration Utility] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-USB)
 
