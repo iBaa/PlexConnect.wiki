@@ -8,12 +8,7 @@ But installing PlexConnect in ATV has significant advantages:
 - Installation process is simple and stable. In all other platforms the installation process depends on the version of the operating system, and you have issues with conflicting ports, python version, autorun of startup, generating certs, etc.
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
-### Troubleshooting
-FAQ and (more specific) common issues...
-- Empty libraries: if the ATV is not signed-in to plex.tv you need to authorize the PlexConnect IP, as well as ATV IP, using Plex Media Server network settings 
-- [Frequently Asked Questions] (https://github.com/iBaa/PlexConnect/wiki/FAQ-and-known-issues)
-- [Port ### already in use] (https://github.com/iBaa/PlexConnect/wiki/Port-%23%23%23-already-in-use)
-- [Failed to access certificate] (https://github.com/iBaa/PlexConnect/wiki/Failed-to-access-certificate)
+### Jailbreaking the AppleTV 3
+This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15)
 
-Submitting issues (please do not submit issues in Github)...
-- [Report an issue] (https://forums.plex.tv/tags/c/third-party/apps-tools/plexconnect)
+In case you want to start with a "clean" situation, or want to remove the jailbreak, you can use a PC with Windows and iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028).
