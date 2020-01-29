@@ -15,7 +15,7 @@ Before you begin...
 
 | Apple TV3  | Synology          | QNAP            |
 |:-------------:|:-------------:|:-------------:|
-| [![ATV3](https://user-images.githubusercontent.com/6073615/73379699-a5216180-42ba-11ea-8d12-dc7ea74fe5ca.png)] () | [![Syno](https://user-images.githubusercontent.com/6073615/73380437-f4b45d00-42bb-11ea-8bc3-a754bd930457.png)] () | [![Qnap]()] () |
+| [![ATV3](https://user-images.githubusercontent.com/6073615/73379699-a5216180-42ba-11ea-8d12-dc7ea74fe5ca.png)] () | [![Syno](https://user-images.githubusercontent.com/6073615/73380437-f4b45d00-42bb-11ea-8bc3-a754bd930457.png)] () | [![Qnap](https://user-images.githubusercontent.com/6073615/73380445-f847e400-42bb-11ea-978d-9f2f32a41f69.png)] () |
 
 - [Additional Guides and Reference] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Additional-Guides)
 - [Advanced Settings] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
