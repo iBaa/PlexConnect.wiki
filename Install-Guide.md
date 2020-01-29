@@ -15,7 +15,7 @@ Before you begin...
 
 | Apple TV3  | Synology          | QNAP            |
 |:-------------:|:-------------:|:-------------:|
-| [![Mac]()] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac) | [![Win](https://f.cloud.github.com/assets/5504298/1209640/be5c06c8-25ed-11e3-85a4-5e577f2c4fd6.png)] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows) | [![Linux](https://f.cloud.github.com/assets/5504298/1209641/be5c9304-25ed-11e3-9a6b-fa397d523dc7.png)] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Linux) |
+| [![ATV3]()] () | [![Syno]()] () | [![Qnap]()] () |
 
 - [Additional Guides and Reference] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Additional-Guides)
 - [Advanced Settings] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
