@@ -30,7 +30,7 @@ apt-get install git
 reboot
 ```
 
-Login and install PlexConnect:
+Login to install PlexConnect and certificates:
 ```
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
@@ -38,10 +38,6 @@ dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-
 cp /Applications/PlexConnect/support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
-```
-
-Generate certificates:
-```
 cd /Applications/PlexConnect/assets/certificates/
 openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
 openssl x509 -in iMovie.pem -outform der -out iMovie.cer
