@@ -45,4 +45,9 @@ reboot
 Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
 
 ### A note about certificates
-PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you create your own certs when going to production.
+PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you replace them by your own certs. Here is a possible template:
+```
+openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
+openssl x509 -in iMovie.pem -outform der -out iMovie.cer
+cat iMovie.key >> iMovie.pem
+```
