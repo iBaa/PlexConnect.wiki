@@ -42,6 +42,9 @@ cd /Applications/PlexConnect/assets/certificates/
 openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
 openssl x509 -in iMovie.pem -outform der -out iMovie.cer
 cat iMovie.key >> iMovie.pem
+cd /Applications/PlexConnect/support/aTV_jailbreak/
+./install_atv3.bash
+reboot
 ```
 
 And finally we setup the ATV3:
