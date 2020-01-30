@@ -36,7 +36,7 @@ cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
 dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
 cp /Applications/PlexConnect/support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
-cp /Applications/PlexConnect/support/aTV_jailbreak/iMovie.*
+cp /Applications/PlexConnect/support/aTV_jailbreak/iMovie.* /Applications/PlexConnect/assets/certificates/
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
 cd /Applications/PlexConnect/support/aTV_jailbreak/
