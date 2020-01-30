@@ -33,6 +33,7 @@ Loging and install PlexConnect:
 ```
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
+dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
 ```
 
 And finally we setup the ATV3 to autorun PlexConnect on boot:
