@@ -25,6 +25,8 @@ First we need to install some prerequisites:
 apt-get update
 apt-get upgrade
 apt-get install python
+apt-get install git
+reboot
 ```
 
 Next we install PlexConnect:
