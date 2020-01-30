@@ -5,7 +5,8 @@ PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
 - When the ATV becomes unstable (this can happen for unknown reasons) the reset process is harder. You have to reset the ATV with iTunes (not with the ATV menu) and repeat the jailbreak process
 
 But installing PlexConnect in ATV has significant advantages:
-- The ATV will be autonomous: You will be able to run PlexConnect, YouTube, Netflix, etc. without the need to have a separate computer to run PlexConnect. You can even use it remotely
+- The ATV will be autonomous: You will be able to run PlexConnect, YouTube, Netflix, etc. without the need to have a separate computer to run PlexConnect
+- You can use the ATV remotely
 - Installation process is simple and stable. In all other platforms the installation process depends on the version of the operating system, and you have issues with conflicting ports, python version, autorun of startup, generating certs, etc.
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
