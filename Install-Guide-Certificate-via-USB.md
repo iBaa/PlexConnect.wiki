@@ -8,3 +8,6 @@
 - An icon for the ATV will appear; right click it and choose "Add Profile"
 - Browse to the profile saved in step 5
 - Apply everything and disconnect from USB
+
+## What about Windows users ?
+You may try the [iPhone Configuration Utility](https://softfamous.com/iphone-configuration-utility/)
