@@ -1,1 +1,1 @@
-© 2013 PlexConnect Team
+© 2020 PlexConnect Team
