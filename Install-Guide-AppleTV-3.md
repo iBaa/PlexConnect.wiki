@@ -20,7 +20,7 @@ Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is 
 
 The following process assumes that you are going to use the **iMovies** app icon to call PlexConnect.
 
-First we need to install some prerequisites:
+Login and install some prerequisites:
 ```
 apt-get update
 apt-get upgrade
@@ -29,10 +29,10 @@ apt-get install git
 reboot
 ```
 
-Next we install PlexConnect:
+Loging and install PlexConnect:
 ```
 cd /Applications/
-
+git clone git://github.com/iBaa/PlexConnect.git
 ```
 
 And finally we setup the ATV3 to autorun PlexConnect on boot:
