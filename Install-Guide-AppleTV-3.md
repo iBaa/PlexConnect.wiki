@@ -20,16 +20,17 @@ Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is 
 
 The following process assumes that you are going to use the **iMovies** app icon to call PlexConnect.
 
-First we need to install python:
+First we need to install some prerequisites:
 ```
 apt-get update
 apt-get upgrade
 apt-get install python
 ```
 
-Next we install PlexConnect + python update:
+Next we install PlexConnect:
 ```
-cd /Applications
+cd /Applications/
+
 ```
 
 And finally we setup the ATV3 to autorun PlexConnect on boot:
