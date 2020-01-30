@@ -34,6 +34,10 @@ Loging and install PlexConnect:
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
 dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
+cd /Applications/PlexConnect/assets/certificates/
+openssl req -new -nodes -newkey rsa:2048 -out iMovies.pem -keyout iMovies.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
+openssl x509 -in iMovies.pem -outform der -out iMovies.cer
+cat iMovies.key >> iMovies.pem
 ```
 
 And finally we setup the ATV3 to autorun PlexConnect on boot:
