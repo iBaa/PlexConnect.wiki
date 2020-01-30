@@ -51,3 +51,4 @@ openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x50
 openssl x509 -in iMovie.pem -outform der -out iMovie.cer
 cat iMovie.key >> iMovie.pem
 ```
+Do not use the ATV3 to generate certificates. They will not work.
