@@ -38,10 +38,6 @@ dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-
 cp /Applications/PlexConnect/support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
-cd /Applications/PlexConnect/assets/certificates/
-openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
-openssl x509 -in iMovie.pem -outform der -out iMovie.cer
-cat iMovie.key >> iMovie.pem
 cd /Applications/PlexConnect/support/aTV_jailbreak/
 ./install_atv3.bash
 reboot
