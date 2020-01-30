@@ -52,3 +52,12 @@ openssl x509 -in iMovie.pem -outform der -out iMovie.cer
 cat iMovie.key >> iMovie.pem
 ```
 Do not use the ATV3 to generate certificates. They will not work.
+
+### How to update PlexConnect
+Login the ATV3 and give following commands:
+```
+cd /Applications/PlexConnect/
+launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.bash.plist
+git pull
+launchctl load /Library/LaunchDaemons/com.plex.plexconnect.bash.plist
+```
