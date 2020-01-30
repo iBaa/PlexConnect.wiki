@@ -21,14 +21,14 @@ The following process assumes that you are going to use the **iMovies** app icon
 
 First we need to install python:
 ```
-bla bla
-bla bla bla
+apt-get update
+apt-get upgrade
+apt-get install python
 ```
 
-Next we install PlexConnect:
+Next we install PlexConnect + python update:
 ```
-bla bla
-bla bla bla
+cd /Applications
 ```
 
 And finally we setup the ATV3 to autorun PlexConnect on boot:
