@@ -30,7 +30,7 @@ apt-get install git
 reboot
 ```
 
-Login to install PlexConnect and certificates:
+Login to install PlexConnect and generate certificates:
 ```
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
