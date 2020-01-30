@@ -30,12 +30,13 @@ apt-get install git
 reboot
 ```
 
-Login to install PlexConnect and generate certificates:
+Login to install PlexConnect and certificates:
 ```
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
 dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
 cp /Applications/PlexConnect/support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
+cp /Applications/PlexConnect/support/aTV_jailbreak/iMovie.*
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
 cd /Applications/PlexConnect/support/aTV_jailbreak/
@@ -43,8 +44,4 @@ cd /Applications/PlexConnect/support/aTV_jailbreak/
 reboot
 ```
 
-And finally we setup the ATV3:
-```
-bla bla
-bla bla bla
-```
+Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
