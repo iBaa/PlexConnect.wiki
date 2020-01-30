@@ -45,4 +45,4 @@ reboot
 Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
 
 ### A note about certificates
-PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you create your own certs to replace them.
+PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you create your own certs when going to production.
