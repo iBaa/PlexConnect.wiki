@@ -42,7 +42,7 @@ cd /Applications/PlexConnect/support/aTV_jailbreak/
 reboot
 ```
 
-Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet)
+Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet) and use PlexConnect. It is **highly recommended** that you login PlexConnect to https://plex.tv to benefit from secure connections and Plex Pass. If not you have to authorize the ip used by the ATV3 to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
 
 ### A note about certificates
 PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you replace them by your own certs. Here is a possible template:
