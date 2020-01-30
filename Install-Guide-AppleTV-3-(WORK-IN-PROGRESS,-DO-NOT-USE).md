@@ -3,6 +3,7 @@ PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
 - ATV's do not have fast processors. Computing intensive tasks (such as image rendering) can take longer in the ATV than in a separate, more powerfull, computer. If you have a large Plex library and you are satisfied with PlexConnect installed in a separate computer think twice before moving to a jailbreak situation
 - python for ATV does not include PIL/pillow, therefore you cannot use fanart
 - When the ATV becomes unstable (this can happen for unknown reasons) and you decide to reset the ATV to factory settings you can't use the ATV menus. You need iTunes and a USB cable. After the reset you may decide to jailbreak the ATV again, or not
+- It's not possible to load the Plex icon after jailbreaking the ATV. But if your ATV has the Plex icon before the jailbreak it will "survive" the jailbreak process
 
 But installing PlexConnect in ATV has significant advantages:
 - The ATV will be autonomous: You will be able to use PlexConnect, YouTube, Netflix, etc. locally or remotely without the need to have a separate computer to run PlexConnect
@@ -39,9 +40,9 @@ dpkg -i /Applications/PlexConnect/support/aTV_jailbreak/python_2.7.6-3_iphoneos-
 Generate certificates:
 ```
 cd /Applications/PlexConnect/assets/certificates/
-openssl req -new -nodes -newkey rsa:2048 -out iMovies.pem -keyout iMovies.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
-openssl x509 -in iMovies.pem -outform der -out iMovies.cer
-cat iMovies.key >> iMovies.pem
+openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
+openssl x509 -in iMovie.pem -outform der -out iMovie.cer
+cat iMovie.key >> iMovie.pem
 ```
 
 And finally we setup the ATV3:
