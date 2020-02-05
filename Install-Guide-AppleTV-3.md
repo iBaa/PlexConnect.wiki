@@ -17,7 +17,7 @@ This can be done using the process explained [here](https://kubadownload.com/new
 It is recommended to start with a "clean" situation (ATV reset to factory settings), this can be done in the ATV menus, or using iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028). The later can also be used to remove the jailbreak.
 
 ### Install PlexConnect to acess Plex via the iMovie Theater icon
-This install process uses `Trailers`. In order to avoid any interference it is recommended to setup PlexConnect to not use trailers. In the following instructions PlexConnect is parametrized to use `iMovie Theater` instead.
+In order to avoid any interference with the jailbreak process it is recommended to setup PlexConnect to not use trailers. Using the following instructions PlexConnect will be installed to use `iMovie Theater` instead.
 
 Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine` (you may change it after the jailbreak).
 
