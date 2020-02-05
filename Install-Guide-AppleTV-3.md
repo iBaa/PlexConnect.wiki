@@ -11,7 +11,7 @@ Installing PlexConnect in ATV has significant advantages:
 
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
-The following process assumes that you are going to use `iMovie Theater` (and not trailers) to invoke PlexConnect. This is to avoid conflict with the jailbreak process. If you opt to use another app (such as WSJ Video) some changes are needed.
+The following process assumes that you are going to use `iMovie Theater` (and not trailers) to call PlexConnect. This is to avoid conflict with the jailbreak process. If you opt to use another app (such as WSJ Video) some changes are needed.
 
 ### Jailbreaking the AppleTV 3
 This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15).
