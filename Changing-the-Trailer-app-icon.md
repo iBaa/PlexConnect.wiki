@@ -1,5 +1,7 @@
 ### For jailbroken ATVs
-Please see the "/support/aTV_jailbreak" folder within the PlexConnect folder.
+For ATV2, prior to iOS 5.3, please see the "/support/aTV_jailbreak" folder within the PlexConnect folder.
+
+For ATV2 (later than 5.3) or ATV3, you need to remove the jailbreak, follow the process for non-jailbroken ATVs, and then jailbreak the ATV. The Plex icon "survives" the jailbreak process.
 
 ### For non-jailbroken ATVs
 It is not possible to change icon names but you can change the icon image of the intercepted app. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
