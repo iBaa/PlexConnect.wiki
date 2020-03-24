@@ -38,8 +38,8 @@ dpkg -i support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
 rm support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
 cp support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
 cp support/aTV_jailbreak/iMovie.* assets/certificates/
-cd assets/icons/icon\@720.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@720.png
-cd assets/icons/icon\@1080.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@1080.png
+cp assets/icons/icon\@720.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@720.png
+cp assets/icons/icon\@1080.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@1080.png
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
 cd support/aTV_jailbreak/
