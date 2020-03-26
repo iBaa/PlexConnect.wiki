@@ -65,7 +65,5 @@ Login the ATV3 and give following commands:
 cd /Applications/PlexConnect/
 launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.bash.plist
 git pull
-rm support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
-chmod +x support/aTV_jailbreak/install_atv3.bash
 launchctl load /Library/LaunchDaemons/com.plex.plexconnect.bash.plist
 ```
