@@ -43,7 +43,6 @@ cp assets/icons/icon\@1080.png /private/var/mobile/Library/Caches/AppleTV/MainMe
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
 cd support/aTV_jailbreak/
-chmod +x install_atv3.bash
 ./install_atv3.bash
 reboot
 ```
