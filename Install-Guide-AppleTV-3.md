@@ -42,6 +42,10 @@ cp assets/icons/icon\@720.png /private/var/mobile/Library/Caches/AppleTV/MainMen
 cp assets/icons/icon\@1080.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@1080.png
 echo '## PlexConnect managed app' >> /etc/hosts
 echo '127.0.0.1 www.icloud.com' >> /etc/hosts
+echo '## Avoid firmware update' >> /etc/hosts
+echo '127.0.0.1 mesu.apple.com' >> /etc/hosts
+echo '127.0.0.1 appldnld.apple.com' >> /etc/hosts
+echo '127.0.0.1 appldnld.apple.com.edgesuite.net' >> /etc/hosts
 cd support/aTV_jailbreak/
 ./install_atv3.bash
 reboot
