@@ -13,7 +13,7 @@ Different users have different requirements, it's up to you to judge what's best
 ### Jailbreaking the AppleTV 3
 This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15) but only if your ATV3 uses firmware 7.4.
 
-You need to start with ATV firmware 7.4. The jailbreak process does not work (yet) on 7.5.
+You can download iOS 7.4 from [here](https://ipsw.me/product/AppleTV), if needed (it's the Sept/2019 version). The jailbreak process does not work (yet) on 7.5 so if you are using the latest iOS you need to revert it to 7.4.
 
 ### Install PlexConnect to acess Plex via the iMovie Theater icon
 In order to avoid any interference with the jailbreak process it is recommended to setup PlexConnect to not use trailers. Using the following instructions PlexConnect will be installed to use `iMovie Theater` instead.
