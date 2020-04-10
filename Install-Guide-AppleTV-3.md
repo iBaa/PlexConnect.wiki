@@ -2,7 +2,7 @@
 PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
 - ATV's do not have fast processors. Computing intensive tasks (such as image rendering) can take longer in the ATV than in a separate, more powerfull, computer. If you have a large Plex library and you are satisfied with PlexConnect installed in a separate computer think twice before moving to a jailbreak situation
 - python for ATV does not include PIL/pillow, therefore you can't use fanart
-- When the ATV becomes unstable (this can happen for unknown reasons) and you decide to reset the ATV to factory settings you can't use the ATV menus. You need iTunes and a USB cable. After the reset you may decide to jailbreak the ATV again, or not
+- When the ATV becomes unstable (this can happen for unknown reasons) and you decide to reset the ATV to factory settings you can't use the ATV menus. You need one USB cable and an appropriate tool, such as iTunes. After the reset you may decide to jailbreak the ATV again, or not.
 
 Installing PlexConnect in ATV has significant advantages:
 - There is no need to have a separate computer to run PlexConnect. The ATV will be autonomous and you will be able to use PlexConnect, YouTube, Netflix, etc. either locally or remotely
@@ -11,7 +11,7 @@ Installing PlexConnect in ATV has significant advantages:
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
 ### Jailbreaking the AppleTV 3
-Please check if your ATV3 is at firmare 7.4 level. If not, you can download it from [here](https://ipsw.me/product/AppleTV) (it's the Sept/2019 version). To install in the ATV3 you need one USB cable and an appropriate tool, such as iTunes.
+Please check if your ATV3 is at firmare 7.4 level. If not, you can download it from [here](https://ipsw.me/product/AppleTV) (it's the Sept/2019 version). To install it in the ATV3 you need one USB cable and an appropriate tool, such as iTunes.
 
 After loading iOS 7.4 you can jailbreak using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15).
 
