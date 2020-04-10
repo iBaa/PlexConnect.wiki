@@ -11,7 +11,7 @@ Installing PlexConnect in ATV has significant advantages:
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
 ### Jailbreaking the AppleTV 3
-This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15).
+This can be done using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (no need to install more apps, just follow the process up to step 15) but only if your ATV3 uses firmware 7.4.
 
 It is recommended to start with a "clean" situation (ATV reset to factory settings), this can be done in the ATV menus, or using iTunes to [reset the ATV to factory settings](https://support.apple.com/en-au/HT203028). The later can also be used to remove the jailbreak.
 
