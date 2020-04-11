@@ -33,21 +33,8 @@ Login to install PlexConnect and certificates:
 ```
 cd /Applications/
 git clone git://github.com/iBaa/PlexConnect.git
-cd PlexConnect/
-dpkg -i support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
-rm support/aTV_jailbreak/python_2.7.6-3_iphoneos-arm.deb
-cp support/aTV_jailbreak/Settings_atv3.cfg Settings.cfg
-cp support/aTV_jailbreak/iMovie.* assets/certificates/
-cp assets/icons/icon\@720.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@720.png
-cp assets/icons/icon\@1080.png /private/var/mobile/Library/Caches/AppleTV/MainMenu/iMovieNewAuth\@1080.png
-echo '## PlexConnect managed app' >> /etc/hosts
-echo '127.0.0.1 www.icloud.com' >> /etc/hosts
-echo '## Avoid firmware update' >> /etc/hosts
-echo '127.0.0.1 mesu.apple.com' >> /etc/hosts
-echo '127.0.0.1 appldnld.apple.com' >> /etc/hosts
-echo '127.0.0.1 appldnld.apple.com.edgesuite.net' >> /etc/hosts
-cd support/aTV_jailbreak/
-./install_atv3.bash
+cd PlexConnect/support/aTV_jailbreak/
+./inst_atv3.sh
 reboot
 ```
 
