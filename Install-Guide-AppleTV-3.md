@@ -31,7 +31,7 @@ reboot
 
 Login to install PlexConnect and certificates:
 ```
-cd /Applications/support/aTV_jailbreak/
+cd /Applications/PlexConnect/support/aTV_jailbreak/
 git clone git://github.com/iBaa/PlexConnect.git
 cd PlexConnect/support/aTV_jailbreak/
 ./inst_atv3.sh
