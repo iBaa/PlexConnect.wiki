@@ -1,5 +1,5 @@
 ### Warning
-From Oct 1, 2020 onwards login to plex.tv requires TLS 1.1, and in tuen this requires python 2.7.9 or higher. The python version available for Apple TV2/3 is at level 2.7.6. Therefore, if you jailbreak ATV3 to install PlexConnect, you are limited to local/GDM communication.
+From Oct 1, 2020 onwards login to plex.tv requires TLS 1.1, and in turn this requires python 2.7.9 or higher. The python version available for Apple TV2/3 is at level 2.7.6. Therefore, if you jailbreak ATV3 to install PlexConnect, you are limited to local/GDM communication.
 
 ### Overview
 PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
