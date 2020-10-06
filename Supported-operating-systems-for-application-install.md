@@ -3,7 +3,7 @@
 * OSX 10.6 through 10.9
 * Windows XP, Vista, 7 and 8
 * Windows Home Server 2011 (WHS2011)
-* iOS running on a jailbroken ATV2
+* iOS running on a jailbroken ATV2 or ATV3
 
 ### **Unsupported but known to work**
 
