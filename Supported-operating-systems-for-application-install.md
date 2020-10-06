@@ -5,6 +5,8 @@
 * Windows Home Server 2011 (WHS2011)
 * iOS running on a jailbroken ATV2 or ATV3
 
+If you want to login PlexConnect to plex.tv, python 2.7.9 is the minimum version.
+
 ### **Unsupported but known to work**
 
 * OSX Server
