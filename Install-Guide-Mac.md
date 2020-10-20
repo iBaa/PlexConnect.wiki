@@ -2,7 +2,7 @@
 
 ### Basic Setup
 
-1. **Extract the PlexConnect archive** you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/V0.6.tar.gz). We recommend extracting the folder, then dragging the extracted folder to "Applications".
+1. **Extract the PlexConnect archive** you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/V0.7.1.tar.gz). We recommend extracting the folder, then dragging the extracted folder to "Applications".
 
 2. **Generate the SSL Certificates** by following the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
