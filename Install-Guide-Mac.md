@@ -8,7 +8,7 @@
 
 3. **Run PlexConnect** by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
 ```
-sudo "/Applications/PlexConnect-master/PlexConnect.py"
+sudo "/Applications/PlexConnect/PlexConnect.py"
 ```
    Provide your Administrator password to complete PlexConnect startup.
 
@@ -22,7 +22,7 @@ sudo "/Applications/PlexConnect-master/PlexConnect.py"
 
    For manual configuration and advanced features see the [Advanced Settings page.] (https://github.com/iBaa/PlexConnect/wiki/Settings-for-advanced-use-and-troubleshooting)
 
-> This guide assumes you copied the PlexConnect-master folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
+> This guide assumes that you've copied the PlexConnect folder to the /Applications folder when you installed PlexConnect. Any other directory is just as fine...
 
 ***
 
