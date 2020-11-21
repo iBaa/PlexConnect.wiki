@@ -1,6 +1,6 @@
 ![Win](https://f.cloud.github.com/assets/5504298/1209640/be5c06c8-25ed-11e3-85a4-5e577f2c4fd6.png)
 ### Overview
-1. Install Python 2.7.X
+1. Install Python 2.7.18
 2. Extract and run PlexConnect
 3. Create Certificates and install them on the AppleTV
 4. Run PlexConnect
@@ -9,7 +9,7 @@
 
 ### Guide
 
-1. **Download Python** 2.7.X Windows Installer [here](http://www.python.org/download/) and install it.
+1. **Download Python** 2.7.18 Windows Installer [here](https://www.python.org/downloads/release/python-2718/) and install it.
 
    **NOTE:** Please ensure the correct version is installed, PlexConnect will not work with Python 3.X.
 
