@@ -13,7 +13,7 @@
 
    **NOTE:** PlexConnect will not work with Python 3.X
 
-2. **Extract the PlexConnect archive** from the [latest release](https://github.com/iBaa/PlexConnect/releases/latest). We recommend extracting it to "C:\Program Files"; if you use either of these folders and are running Windows 7 or later ensure that the directory has the correct read/write permissions.
+2. **Extract the PlexConnect archive** from the [latest release](https://github.com/iBaa/PlexConnect/releases/latest). We recommend extracting it to "C:\Program Files"; if you are running Windows 7 or later ensure that the directory has the correct read/write permissions.
 
 3. **Generate the SSL Certificates** by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
 
