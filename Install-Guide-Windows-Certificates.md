@@ -11,7 +11,7 @@ This guide shows only the iPhone Configuration Utility method. To see the Apple 
 ### Create the Certificate
 1) Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (choose the Win64 light version)
 2) Open a CMD window with admin priviledge
-3) Navigate to the PlexConnec `assets\certificates` folder
+3) Navigate to the PlexConnect `assets\certificates` folder
 
 Then run the following commands:
 > "C:\Program Files\OpenSSL-Win64\bin\openssl.exe" req -new -nodes -newkey rsa:2048 -out trailers.pem -keyout trailers.key -x509 -days 7300 -subj "/C=US/CN=trailers.apple.com" -config "C:\Program Files\Common Files\SSL\openssl.cnf"
