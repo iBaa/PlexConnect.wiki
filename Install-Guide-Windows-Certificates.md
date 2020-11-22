@@ -23,7 +23,7 @@ Next run this:
 And finally run this (the word “type” is part of the command, paste this entire command into your cmd prompt)
 > type trailers.key >> trailers.pem
 
-3 files should now be in `assets\certificates`
+Certificates should now be in `assets\certificates`
 
 ***
 
