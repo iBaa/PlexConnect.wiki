@@ -23,8 +23,8 @@
 
 3. **Generate the SSL Certificates** by following the [Windows Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Windows-Certificates).
 
-4. **Run PlexConnect** by double-clicking "PlexConnect.py" from your installed folder.
-   Upon first run, Windows will prompt you for firewall exceptions - Click "Allow Access"
+4. **Run PlexConnect** Open a CMD window with admin priviledge, navigate to `PlexConnect` folder and execute "PlexConnect.py".
+   Upon first run, Windows may (or may not) prompt you for firewall exceptions - Click "Allow Access"
 
    ![Windows Firewall](https://f.cloud.github.com/assets/5504298/1209554/ff6cbd30-25eb-11e3-93ce-a839ea124879.png)
    
