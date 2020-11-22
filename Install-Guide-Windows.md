@@ -9,9 +9,13 @@
 
 ### Guide
 
-1. **Download Python** 2.7.18 Windows Installer [here](https://www.python.org/downloads/release/python-2718/) and install it.
+1. **Download Python** 2.7.18 Windows Installer [here](https://www.python.org/downloads/release/python-2718/) and install it. PlexConnect will not work with Python 3.X
 
-   **NOTE:** PlexConnect will not work with Python 3.X
+   **Optional:** To enable fanart support you need to install Pillow:
+
+a) Open a CMD window with admin priviledge
+b) Navigate tp `C:\Python27`
+c) Give following command `python -m pip install Pillow`
 
 2. **Extract the PlexConnect archive** from the [latest release](https://github.com/iBaa/PlexConnect/releases/latest). We recommend extracting it to "C:\Program Files"; if you are running Windows 7 or later ensure that the directory has the correct read/write permissions.
 
