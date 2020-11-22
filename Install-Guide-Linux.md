@@ -11,7 +11,7 @@ A fantastic thread by Wilsoncd2 can be found [here] (https://forums.plex.tv/t/li
 
 ### Guide
 
-1. **Extract the PlexConnect** archive you [downloaded earlier] (https://github.com/iBaa/PlexConnect/archive/V0.6.tar.gz). Place the folder in a location of your choosing. A good default path is "/usr/local/lib/PlexConnect".
+1. **Extract the PlexConnect archive** from the [latest release](https://github.com/iBaa/PlexConnect/releases/latest). Place the folder in a location of your choosing. A good default path is "/usr/local/lib/PlexConnect".
 
 2. **Generate the SSL Certificates**.  
    Use the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
