@@ -9,7 +9,7 @@ This guide shows only the iPhone Configuration Utility method. To see the Apple 
 ***
 
 ### Create the Certificate
-1) Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (choose the WIn64 light version)
+1) Download and install [OpenSSL] (http://slproweb.com/products/Win32OpenSSL.html) (choose the Win64 light version)
 2) Open a CMD window with admin priviledge
 3) Navigate to the PlexConnec `assets\certificates` folder
 
