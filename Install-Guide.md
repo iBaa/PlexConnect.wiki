@@ -27,6 +27,7 @@ Before you begin...
 
 - DNS Configuration: [AppleTV on Ethernet] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Ethernet) or [AppleTV Wi-Fi] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-AppleTV-Wifi)
 - Certificate Installation: [Network via PlexConnect (preferred)] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet) or [USB / iPhone Configuration Utility] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-USB)
+- PlexConnect parametrization: open `trailers` (no plex libraries will be shown) and navigate to the right until `Settings`. Then login with your plex account
 
 ### Troubleshooting
 FAQ and (more specific) common issues...
