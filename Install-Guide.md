@@ -29,6 +29,8 @@ Before you begin...
 - Certificate Installation: [Network via PlexConnect (preferred)] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet) or [USB / iPhone Configuration Utility] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-USB)
 - PlexConnect parametrization: open `trailers` (no plex libraries will be shown) and navigate to the right until `Settings`. Then login with your plex account
 
+After these actions libraries should be visible. If not please read [Q7 in the forum](https://forums.plex.tv/t/plexconnect-faqs/210620#Q7)
+
 ### Troubleshooting
 FAQ and (more specific) common issues...
 - Empty libraries: if the ATV is not signed-in to plex.tv you need to authorize the PlexConnect IP, as well as ATV IP, using Plex Media Server network settings 
