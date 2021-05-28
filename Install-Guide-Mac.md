@@ -8,6 +8,7 @@
 
 3. **Run PlexConnect** by first opening a terminal window (Applications -> Utilities -> Terminal), then type the following: 
 ```
+export PYTHONHTTPSVERIFY=0
 sudo "/Applications/PlexConnect/PlexConnect.py"
 ```
    Provide your Administrator password to complete PlexConnect startup.
