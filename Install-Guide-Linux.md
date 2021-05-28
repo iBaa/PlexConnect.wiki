@@ -17,6 +17,7 @@ A fantastic thread by Wilsoncd2 can be found [here] (https://forums.plex.tv/t/li
    Use the [Mac Certificate Guide] (https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Mac-Certificates).
 
 3. **Run PlexConnect** by first opening a terminal window, cd to your install path, then type the following: 
+> export PYTHONHTTPSVERIFY=0
 > sudo ./PlexConnect.py
 
    Provide your Administrator password to complete PlexConnect startup.
