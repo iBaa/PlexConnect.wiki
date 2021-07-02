@@ -6,7 +6,7 @@ For ATV2 (later than 5.3) or ATV3, you need to remove the jailbreak, follow the 
 ### For non-jailbroken ATVs
 It is not possible to change icon names but you can change the icon image of the intercepted app. This should be consistent with other parameters in `Settings.cfg`. By default `trailers` and its icon are intercepted. This is the procedure:
 
-   1. Parametrize `Settings.cfg` with the icon name to intercept. Use [this table](https://github.com/iBaa/PlexConnect/wiki/Intercepting-another-App)
+   1. Parametrize `Settings.cfg` with the icon name to intercept. Use [this table](https://github.com/iBaa/PlexConnect/wiki/Intercepting-another-App#list-of-apps-that-can-be-intercepted)
    2. Unplug Internet cable from your modem/router, otherwise ATV will pull the icon from apple site
    3. On your ATV go to general and reset to factory settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
    4. Setup DNS Settings to use PlexConnect's IP address
