@@ -3,7 +3,6 @@
 We all want the pleasure of Plex on the big screen - in this case driven by an AppleTV, unfortunately:
 
 * there is no App Store for the AppleTV.
-* it is not currently possible to jailbreak the AppleTV3
 * only certain firmwares on the AppleTV2 have an untethered jailbreak
 * it is not possible to move between AppleTV2 firmwares unless the user has previously used a tool to specifically save unique signatures for their device
 
