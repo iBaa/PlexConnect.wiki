@@ -8,7 +8,7 @@ It is not possible to change icon names but you can change the icon image of the
 
    1. Parametrize `Settings.cfg` with the icon name to intercept. Use [this table](https://github.com/iBaa/PlexConnect/wiki/Intercepting-another-App#list-of-apps-that-can-be-intercepted)
    2. Unplug Internet cable from your modem/router, otherwise ATV will pull the icon from apple site
-   3. On your ATV go to general and reset to factory settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
+   3. On your ATV go to general and Reset all Settings. The ATV will reboot, and after setting language and other parameters, you will be presented with a screen with just `Computers` and `Settings` on it
    4. Setup DNS Settings to use PlexConnect's IP address
    5. Reboot the ATV and only two icons apear (`Computers` and `Settings`)
    6. Connect internet cable to your modem/router. After some seconds all icons will appear, including the Plex icon
