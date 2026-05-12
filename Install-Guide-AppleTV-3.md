@@ -13,15 +13,8 @@ Installing PlexConnect in ATV has significant advantages:
 
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
-### Jailbreaking the AppleTV 3
-Please check if your ATV3 is at firmare 7.4 level or higher.
-
-After loading iOS 7.4 you can jailbreak using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (do not install more apps because the ATV may become unstable, just follow the process up to step 15).
-
-### Install PlexConnect to acess Plex via the Kortv icon
-Apple removed the trailers app which was intercepted by PlexConnect in the past. Use the following instructions to intercept `KORTV` instead.
-
-Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine` (you may change it after the jailbreak).
+### Install PlexConnect
+Apple removed the trailers app which was intercepted by PlexConnect in the past. Use another app instead.
 
 Login and install some prerequisites:
 ```
@@ -43,7 +36,7 @@ reboot
 
 Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet). If certificates are not properly loaded you will see a 'no available' message when trying to access Plex.
 
-To use PlexConnect it's **highly recommended** that you login PlexConnect to https://plex.tv to benefit from secure connections, Plex Pass, and be able to access remote Plex servers. If not you have to authorize the ip used by the ATV3 to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
+You have to authorize the ip used by the ATV3 to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
 
 ### A note about certificates
 PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you replace them by your own certs. Here is a possible template:
