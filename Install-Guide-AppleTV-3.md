@@ -14,7 +14,7 @@ Installing PlexConnect in ATV has significant advantages:
 Different users have different requirements, it's up to you to judge what's best for your installation.
 
 ### Jailbreaking the AppleTV 3
-Please check if your ATV3 is at firmare 7.4 level. If not, you can download it from [here](https://ipsw.me/product/AppleTV) (it's the Sept/2019 version). To install it in the ATV3 you need one USB cable and an appropriate tool, such as iTunes.
+Please check if your ATV3 is at firmare 7.4 level or higher.
 
 After loading iOS 7.4 you can jailbreak using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (do not install more apps because the ATV may become unstable, just follow the process up to step 15).
 
