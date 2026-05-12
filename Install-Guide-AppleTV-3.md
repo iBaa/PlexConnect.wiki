@@ -1,19 +1,13 @@
-### Warning
-From Oct 1, 2020 onwards login to plex.tv requires TLS 1.1, and in turn this requires python 2.7.9 or higher. The python version available for Apple TV2/3 is at level 2.7.6. Therefore, if you jailbreak ATV3 to install PlexConnect you are limited to local/GDM communication.
-
 ### Overview
 PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
-- ATV's do not have fast processors. Computing intensive tasks (such as image rendering) can take longer in the ATV than in a separate, more powerfull, computer. If you have a large Plex library and you are satisfied with PlexConnect installed in a separate computer think twice before moving to a jailbreak situation
+- You cannot login in your Plex account, therefore you cannot access libraries shared with you
+- ATV's do not have fast processors. Your media should be coded so that that transcoding is not necessary because the ATV has not enough speed for that
 - python for ATV does not include PIL/pillow, therefore you can't use fanart
-- When the ATV becomes unstable (this can happen for unknown reasons) and you decide to reset the ATV to factory settings you can't use the ATV menus. You need one USB cable and an appropriate tool, such as iTunes. After the reset you may decide to jailbreak the ATV again, or not
+- the ATV can become unstable and needs frequent restart
 
-Installing PlexConnect in ATV has some advantages:
-- There is no need to have a separate computer to run PlexConnect
-- Installation process is stable. In all other platforms PlexConnect's installation process can be impacted by new operating system versions. Issues such as conflicting tcp ports, python version, autorun at boot, and generating certificates are among the known issues that have occurred in the past
+Installing PlexConnect in ATV's should be done only when you can't install it on the computer running Plex server.
 
-Different users have different requirements, it's up to you to judge what's best for your installation.
-
-### Install PlexConnect
+### Install PlexConnect in the ATV
 Apple removed the trailers app which was intercepted by PlexConnect in the past. Use another app instead.
 
 Login and install some prerequisites:
