@@ -7,7 +7,7 @@ PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
 Installing PlexConnect in ATV's should be done only when you can't install it on the computer running Plex server.
 
 ### Install PlexConnect in the ATV
-Apple removed the trailers app which was intercepted by PlexConnect in the past. Use another app instead.
+Apple removed the trailers app which was intercepted by PlexConnect in the past, and is still parametrized as the default. Use another app instead.
 
 Login and install some prerequisites:
 ```
