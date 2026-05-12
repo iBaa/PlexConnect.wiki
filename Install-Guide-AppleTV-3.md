@@ -31,15 +31,18 @@ You have to authorize the ip used by the ATV3 to access Plex Media Server as exp
 
 ### A note about certificates
 PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you replace them by your own certs. Here is a possible template:
+
 ```
 openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
 openssl x509 -in iMovie.pem -outform der -out iMovie.cer
 cat iMovie.key >> iMovie.pem
 ```
+
 Do not use the ATV3 to generate certificates. They will not work.
 
 ### How to update PlexConnect
 Login the ATV3 and give following commands:
+
 ```
 cd /Applications/PlexConnect/
 launchctl unload /Library/LaunchDaemons/com.plex.plexconnect.bash.plist
