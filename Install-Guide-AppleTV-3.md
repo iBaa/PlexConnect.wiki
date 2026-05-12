@@ -1,9 +1,8 @@
 ### Overview
 PlexConnect can be installed in jailbroken ATV2's and ATV3's. However:
-- You cannot login in your Plex account, therefore you cannot access libraries shared with you
-- ATV's do not have fast processors. Your media should be coded so that that transcoding is not necessary because the ATV has not enough speed for that
+- You cannot login in your Plex account, therefore you can only access your local Plex server, and without any of the Plex pass features
 - python for ATV does not include PIL/pillow, therefore you can't use fanart
-- the ATV can become unstable and needs frequent restart
+- the ATV can become unstable and need frequent restarts
 
 Installing PlexConnect in ATV's should be done only when you can't install it on the computer running Plex server.
 
