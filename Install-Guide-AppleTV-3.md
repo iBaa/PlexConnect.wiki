@@ -18,8 +18,8 @@ Please check if your ATV3 is at firmare 7.4 level or higher.
 
 After loading iOS 7.4 you can jailbreak using the process explained [here](https://kubadownload.com/news/jailbreak-apple-tv-3) (do not install more apps because the ATV may become unstable, just follow the process up to step 15).
 
-### Install PlexConnect to acess Plex via the iMovie Theater icon
-In order to avoid any interference with the jailbreak process it is recommended to setup PlexConnect to not use trailers. Using the following instructions PlexConnect will be installed to use `iMovie Theater` instead.
+### Install PlexConnect to acess Plex via the Kortv icon
+Apple removed the trailers app which was intercepted by PlexConnect in the past. Use the following instructions to intercept `KORTV` instead.
 
 Take note of AppleTV-IP's address, you will need it to login via SSH. Userid is `root` and default password is `alpine` (you may change it after the jailbreak).
 
