@@ -34,7 +34,7 @@ Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wik
 You have to authorize the ip used by the ATV to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
 
 ### A note about certificates
-PlexConnect now includes sample certificates that can be used to parametrize and test the ATV. It is suggested that you replace them by your own certs. Here is a possible template:
+You need to generate your own certs. Here is an example:
 
 ```
 openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
