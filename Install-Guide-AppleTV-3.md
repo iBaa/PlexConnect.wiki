@@ -1,7 +1,7 @@
 ### Overview
 The main reason to have PlexConnect installed in a jailbroken ATV was to have a portable device that could access Plex servers remotely. But when Plex implemented TLS 1.1 this capability vanished because the python version that can be installed in the ATV does not support TLS 1.1.
 
-Therefore, if PlexConnect is installed in a jailbroken ATV, its capabilities are far smaller than having PlexConnect installed elsewhere.
+Therefore, if PlexConnect is installed in a jailbroken ATV, its capabilities are less powerfull than having PlexConnect installed elsewhere.
 
 But if you still want to install PlexConnect in jailbroken ATV2 please note that:
 - You cannot login in your Plex account, therefore you can only access your local Plex server, and without any of the Plex pass features
