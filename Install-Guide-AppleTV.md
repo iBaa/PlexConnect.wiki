@@ -16,14 +16,14 @@ Login and install some prerequisites:
 apt-get update
 apt-get upgrade
 apt-get install python
-apt-get install git
+apt-get install git (this no longer works. Use filezilla instead)
 reboot
 ```
 
 Login to install PlexConnect:
 ```
 cd /Applications/
-git clone git://github.com/iBaa/PlexConnect.git
+git clone git://github.com/iBaa/PlexConnect.git (this no longer works. Use filezilla instead)
 cd PlexConnect/support/aTV_jailbreak/
 ./inst_atv3.sh
 reboot
