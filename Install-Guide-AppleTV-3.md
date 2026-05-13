@@ -31,10 +31,10 @@ reboot
 
 Then it's time to [install certificates](https://github.com/iBaa/PlexConnect/wiki/Install-Guide-Certificate-via-Ethernet). If certificates are not properly loaded you will see a 'no available' message when trying to access Plex. Apple removed the trailers app which was intercepted by PlexConnect in the past, and is still parametrized as the default. Use another app instead.
 
-You have to authorize the ip used by the ATV3 to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
+You have to authorize the ip used by the ATV to access Plex Media Server as explained [here](https://support.plex.tv/articles/200890058-authentication-for-local-network-access/).
 
 ### A note about certificates
-PlexConnect now includes sample certificates that can be used to parametrize and test the ATV3. It is suggested that you replace them by your own certs. Here is a possible template:
+PlexConnect now includes sample certificates that can be used to parametrize and test the ATV. It is suggested that you replace them by your own certs. Here is a possible template:
 
 ```
 openssl req -new -nodes -newkey rsa:2048 -out iMovie.pem -keyout iMovie.key -x509 -days 7300 -subj "/C=US/CN=www.icloud.com" -config /etc/ssl/openssl.cnf
@@ -42,10 +42,10 @@ openssl x509 -in iMovie.pem -outform der -out iMovie.cer
 cat iMovie.key >> iMovie.pem
 ```
 
-Do not use the ATV3 to generate certificates. They will not work.
+Do not use the ATV to generate certificates. They will not work.
 
 ### How to update PlexConnect
-Login the ATV3 and give following commands:
+Login the ATV and give following commands:
 
 ```
 cd /Applications/PlexConnect/
