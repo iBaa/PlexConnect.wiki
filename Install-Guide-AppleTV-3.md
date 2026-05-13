@@ -3,7 +3,7 @@ The main reason to have PlexConnect installed in a jailbroken ATV was to have a 
 
 Therefore, if PlexConnect is installed in a jailbroken ATV, its capabilities are less powerfull than having PlexConnect installed elsewhere.
 
-But if you still want to install PlexConnect in jailbroken ATV2 please note that:
+But if you still want to install PlexConnect in a jailbroken ATV please note that:
 - You cannot login in your Plex account, therefore you can only access your local Plex server, and without any of the Plex pass features
 - python for ATV does not include PIL/pillow, therefore you can't use fanart
 - the ATV can become unstable and need frequent restarts
