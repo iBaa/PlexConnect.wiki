@@ -23,7 +23,7 @@ reboot
 Login to install PlexConnect:
 ```
 cd /Applications/
-git clone git://github.com/iBaa/PlexConnect.git (this no longer works. Use filezilla instead)
+git clone https://github.com/iBaa/PlexConnect.git (this no longer works. Use filezilla instead)
 cd PlexConnect/support/aTV_jailbreak/
 ./inst_atv3.sh
 reboot
